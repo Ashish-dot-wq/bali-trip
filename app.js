@@ -100,7 +100,7 @@
     if (!r.ok) throw new Error(r.status);
     return r.json();
   }
-  const PLACE_LABEL = { seminyak: "Seminyak", penida: "Nusa Penida", gili: "Gili T", lombok: "Lombok", amed: "Amed", ubud: "Ubud", airport: "Airport" };
+  const PLACE_LABEL = { seminyak: "Seminyak", penida: "Nusa Penida", gili: "Gili T", lombok: "Lombok", amed: "East Bali", ubud: "Ubud", airport: "Airport" };
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
   function ago(iso) {
@@ -153,7 +153,7 @@
   }
 
   // ---------- views ----------
-  const TITLES = { day: "Day by day", table: "Full table", glance: "Trip at a glance", dive: "Two-dive plan", checklist: "Before you go", party: "Party guide", faq: "FAQs", drive: "Driving permit", packing: "Packing list", news: "Local news", drone: "Drone (Avata 2)" };
+  const TITLES = { day: "Day by day", table: "Full table", glance: "Trip at a glance", dive: "Dive plan", checklist: "Before you go", party: "Party guide", faq: "FAQs", drive: "Driving permit", packing: "Packing list", news: "Local news", drone: "Drone (Avata 2)" };
 
   function chipBar(active) {
     const today = tripDayToday();
@@ -237,7 +237,7 @@
     const notes = `
       ${d.tip ? `<div class="note tip"><b>💡 Pro tip</b><p>${linkify(d.tip)}</p></div>` : ""}
       ${d.extras ? `<div class="note opt"><b>➕ Optional</b><p>${linkify(d.extras)}</p></div>` : ""}
-      ${d.day === 5 || d.day === 7 ? `<a class="note link" href="#dive"><b>🤿 Two-dive plan</b><p>How the Gili T and Tulamben dives connect →</p></a>` : ""}`;
+      ${d.day === 4 || d.day === 5 ? `<a class="note link" href="#dive"><b>🤿 Dive plan</b><p>Discover Scuba with Manta Dive on Gili T →</p></a>` : ""}`;
 
     const prev = n > 1 ? TRIP.days[n - 2] : null, next = n < N ? TRIP.days[n] : null;
     const pager = `<nav class="pager" aria-label="Previous and next day">
@@ -337,10 +337,10 @@
     const n = TRIP.diveNote;
     view.innerHTML = `<div class="pad">
       <h1 class="h">${n.title.replace(/^🔑\s*/, "")}</h1>
-      <ol class="steps">${n.points.map((p) => `<li>${p}</li>`).join("")}</ol>
+      <ol class="steps">${n.points.map((p) => `<li>${linkify(p)}</li>`).join("")}</ol>
       <div class="two-btn">
-        <a class="btn" href="#day-5">Day 5 · Gili T dive</a>
-        <a class="btn" href="#day-7">Day 7 · Tulamben dive</a>
+        <a class="btn" href="#day-4">Day 4 · Sign up</a>
+        <a class="btn" href="#day-5">Day 5 · Dive day</a>
       </div>
     </div>`;
   }
@@ -451,7 +451,7 @@
 
   function newsView() {
     const filter = store.get("bali2026-news-filter", "all");
-    const FILTERS = [["all", "All"], ["alerts", "⚠️ Alerts"], ["seminyak", "Seminyak"], ["penida", "Nusa Penida"], ["gili", "Gili T & Lombok"], ["amed", "Amed"], ["ubud", "Ubud"], ["airport", "Airport"]];
+    const FILTERS = [["all", "All"], ["alerts", "⚠️ Alerts"], ["seminyak", "Seminyak"], ["penida", "Nusa Penida"], ["gili", "Gili T & Lombok"], ["amed", "East Bali"], ["ubud", "Ubud"], ["airport", "Airport"]];
     const match = (it) => filter === "all" ? true : filter === "alerts" ? isAlert(it)
       : filter === "gili" ? it.places.some((p) => p === "gili" || p === "lombok") : it.places.includes(filter);
     const render = () => {
@@ -640,7 +640,7 @@
   setInterval(tick, 15000);
 
   // Version label in the menu footer (helps spot a stale cached copy)
-  const BUILD = "Updated 27 Nov, 16:35 UTC";
+  const BUILD = "Updated 3 Dec, 09:23 UTC";
   $("#appVer").textContent = BUILD;
 
   // ---------- offline support ----------

@@ -1,7 +1,7 @@
 {
   "name": "Bali 2026 Itinerary",
   "short_name": "Bali 2026",
-  "description": "Day-by-day plan for Seminyak, Gili T, Amed and Ubud, 18–27 Dec 2026.",
+  "description": "Day-by-day plan for Seminyak, Gili T and Ubud (3 nights each), 18–27 Dec 2026.",
   "id": "/bali-trip/",
   "start_url": "./index.html",
   "scope": "./index.html",

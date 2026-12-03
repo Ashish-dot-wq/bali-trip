@@ -1,21 +1,21 @@
-// Bali 2026 — final itinerary data (single plan)
-// Seminyak 3N → Gili Trawangan 2N → Amed 2N → Ubud 2N  |  Fri 18 Dec – Sun 27 Dec 2026
+// Bali 2026: the 3-3-3 plan (also mirrored at 333/)
+// Seminyak 3N → Gili Trawangan 3N → Ubud 3N  |  Fri 18 Dec – Sun 27 Dec 2026
 //
 // Place links: write {{🏖️ Place Name}} or {{🏖️ Label|search query}} inside an activity.
 // They render as green Google Maps links.
 
 const TRIP = {
-  title: "Master 10-Day Bali Itinerary: Seminyak, Gili T Scuba, Amed & Ubud (Dec 18 – Dec 27, 2026)",
+  title: "The Complete 3-3-3 Bali Itinerary: Seminyak, Gili T & Ubud (Dec 18 – Dec 27, 2026)",
 
-  // Shown as a callout under the itinerary table
+  // Dive plan page (menu → Dive plan)
   diveNote: {
-    title: "🔑 The Two-Dive Plan (Gili T → Tulamben)",
+    title: "🔑 The Dive Plan (Gili T)",
     points: [
-      "<b>Dec 22, Gili T:</b> PADI Discover Scuba Diving (theory, pool, then one open-water boat dive to max 12 m with an instructor).",
-      "<b>Dec 24, Tulamben:</b> a guided repeat dive on the USAT Liberty wreck, still max 12 m and still with a PADI professional, because DSD is not a certification.",
-      "<b>Skipping the pool session:</b> PADI says repeat dives within a couple of weeks can skip theory and pool <i>with the same dive school</i>. <b>A different school will usually ask you to redo the pool session and safety review.</b> So either book both dives with one operator that runs trips in both places, or ask your Tulamben shop in advance and allow ~1 hour for a quick skills review.",
-      "<b>Bring proof:</b> keep your Gili T DSD record / logbook page on your phone to show in Tulamben.",
-      "<b>Flying after diving:</b> the last dive is the morning of Dec 24 and the flight home is Dec 27, about 72 hours later, well past the usual 12–18 hour guideline."
+      "<b>Dec 21, evening:</b> walk into {{🤿 Manta Dive|Manta Dive Gili Trawangan}} on the east strip to register for the next morning. Better still, book all 5 places before the trip, because Christmas week fills up.",
+      "<b>Medical form:</b> everyone fills in a medical questionnaire. Asthma, heart issues or recent ear/sinus problems need a doctor's sign-off, so check before you fly.",
+      "<b>Dec 22:</b> PADI Discover Scuba Diving: theory and pool skills in the morning, then one open-water boat dive to max 12 m at Halik Reef or Turtle Point with an instructor.",
+      "<b>Want a second dive?</b> Ask Manta Dive about a second Discover Scuba dive on Dec 23 with the same shop. It usually skips the pool session because you've just done it there.",
+      "<b>Flying after diving:</b> the last dive is Dec 22 (or Dec 23 if you add one) and the flight home is Dec 27, far beyond the usual 12–18 hour guideline. The fast boat back on Dec 24 is fine too."
     ]
   },
   dates: "Fri 18 Dec – Sun 27 Dec 2026",
@@ -24,47 +24,43 @@ const TRIP = {
 
   stays: [
     { place: "Seminyak", nights: 3, dates: "18–21 Dec" },
-    { place: "Gili Trawangan", nights: 2, dates: "21–23 Dec" },
-    { place: "Amed", nights: 2, dates: "23–25 Dec" },
-    { place: "Ubud", nights: 2, dates: "25–27 Dec" }
+    { place: "Gili Trawangan", nights: 3, dates: "21–24 Dec" },
+    { place: "Ubud", nights: 3, dates: "24–27 Dec" }
   ],
 
   days: [
     {
       day: 1, date: "Fri, Dec 18", base: "Seminyak",
-      title: "Touchdown & Potato Head sunset",
+      title: "Touchdown & Tanah Lot sunset",
       photos: [
         { url: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=70", caption: "Welcome to Bali" },
-        { url: "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=900&q=70", caption: "Golden hour on Seminyak beach" },
-        { url: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=70", caption: "Sunset drinks by the sea" }
+        { url: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=70", caption: "Sunset by the sea" }
       ],
       rows: [
-        ["00:55 AM - 10:15 AM", "Flight: BLR to DPS on IndiGo <b>6E 1605</b>", "Non-stop flight (6 hours 50 minutes). Check-in baggage 20 kg and cabin baggage 7 kg included. Leave home on the night of <b>Thu, Dec 17</b>."],
-        ["10:15 AM - 12:00 PM", "Arrival formalities at {{✈️ Ngurah Rai International Airport}}", "Clear immigration with e-VoA (B213), scan customs QR from All Indonesia Arrival Card, show Bali Tourist Levy voucher, and collect bags."],
-        ["12:00 PM - 01:15 PM", "Private car transfer: DPS Airport to Seminyak", "Pre-booked air-conditioned private car (~12 km, ~40 to 60 minutes depending on mid-day traffic)."],
-        ["01:15 PM - 04:00 PM", "Hotel check-in and rest in Seminyak", "Drop bags, freshen up, and recover from the overnight flight at your Seminyak base."],
-        ["04:30 PM - 07:30 PM", "Sunset drinks at {{🏖️ Potato Head Beach Club|Potato Head Beach Club Seminyak}}", "Oceanfront daybed session overlooking Seminyak Beach with live DJ sets and craft cocktails during golden hour."],
-        ["08:00 PM - 10:00 PM", "Welcome dinner along {{🍽️ Jalan Kayu Aya (Eat Street)|Jalan Kayu Aya Seminyak}}", "Casual upscale Indonesian or contemporary dining in central Seminyak."]
+        ["00:55 AM - 10:15 AM", "Flight: BLR to DPS on IndiGo <b>6E 1605</b>", "Non-stop international flight (6 hours 50 minutes). Baggage: 20 kg check-in, 7 kg cabin. Leave home on the night of <b>Thu, Dec 17</b>."],
+        ["10:15 AM - 12:00 PM", "Arrival formalities at {{✈️ Ngurah Rai International Airport}}", "Clear immigration with e-VoA (B213), scan the customs QR code from the All Indonesia Arrival Card, show the Bali Tourist Levy voucher, and collect bags."],
+        ["12:00 PM - 01:15 PM", "Private car transfer: DPS Airport to Seminyak hotel", "Settle in, unpack, freshen up, and take a quick rest after the overnight flight."],
+        ["03:15 PM - 06:45 PM", "Sunset at {{🌊 Tanah Lot|Tanah Lot Temple}} sea temple", "Private drive from Seminyak to Tanah Lot (17.9 km, ~1 hour 14 minutes). Explore the coastal cliffs and watch the sun set directly behind the offshore rock shrine."],
+        ["07:30 PM - 09:30 PM", "Welcome dinner along {{🍽️ Jalan Kayu Aya (Eat Street)|Jalan Kayu Aya Seminyak}}", "Dine at a casual upscale Indonesian restaurant in central Seminyak."]
       ],
-      tip: "Potato Head daybeds need a minimum spend and go fast in Christmas week. Book a few days ahead.",
+      tip: "Tanah Lot is one of Bali's busiest sunset spots, and Christmas-week traffic on the way back is slow. Leave Seminyak by 3:15 PM. Visitors can't enter the rock shrine itself, and at high tide you can't walk across to it.",
       extras: "Late night: {{🎉 La Favela|La Favela Seminyak}} (till ~3 AM) or {{🌮 Motel Mexicola|Motel Mexicola Seminyak}}."
     },
     {
       day: 2, date: "Sat, Dec 19", base: "Seminyak",
-      title: "Surf, boutiques & Ku De Ta",
+      title: "Beach, boutiques & Uluwatu Kecak",
       photos: [
-        { url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70", caption: "Beach day in Seminyak" },
-        { url: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=70", caption: "Cafe breakfast in Petitenget" },
-        { url: "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=900&q=70", caption: "Sunset at Ku De Ta" }
+        { url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70", caption: "Beach morning in Seminyak" },
+        { url: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=70", caption: "Cafe breakfast" },
+        { url: "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=900&q=70", caption: "Golden hour on the coast" }
       ],
       rows: [
-        ["08:30 AM - 10:00 AM", "Specialty cafe breakfast in Seminyak", "Artisanal coffee and breakfast bowls along Petitenget or Kayu Aya."],
-        ["10:30 AM - 01:00 PM", "Beginner surf lesson at {{🏄 Seminyak Beach}}", "2-hour guided lesson with qualified local instructors covering board handling and wave catching, or beach lounger relaxation."],
-        ["01:30 PM - 04:00 PM", "Boutique shopping and Balinese massage", "Browse local designer boutiques at {{🛍️ Seminyak Village}} followed by a 60-minute Balinese reflexology treatment."],
-        ["05:00 PM - 07:30 PM", "Sunset session at {{🌅 Ku De Ta|Ku De Ta Seminyak}}", "Iconic beachfront venue with relaxed sunset ambient music and cocktails."],
-        ["08:00 PM - 10:00 PM", "Dinner in Petitenget & early rest", "Dine at a local restaurant, then rest early ahead of the 06:30 AM departure for the offshore day trip."]
+        ["08:30 AM - 11:30 AM", "Morning at {{🏄 Seminyak Beach}}", "Specialty cafe breakfast, followed by a beginner surf lesson or a beach lounger session along the sands of Seminyak Beach."],
+        ["11:30 AM - 02:30 PM", "Boutique browsing & Balinese reflexology", "Explore local designer stores at {{🛍️ Seminyak Village}} and enjoy a relaxing 60-minute massage."],
+        ["03:00 PM - 07:30 PM", "{{🛕 Uluwatu Temple}} & Kecak fire dance", "Drive south to the Bukit Peninsula (25.6 km, ~1 hour 10 minutes). Explore Uluwatu Temple on its 70-metre sea cliffs, then watch the Kecak fire dance at 06:00 PM in the open-air cliffside amphitheatre at sunset."],
+        ["08:00 PM - 09:30 PM", "Seafood dinner on the sand at {{🐟 Jimbaran Bay|Jimbaran Bay seafood restaurants}}", "Candlelit fresh grilled fish served right on the beach with gentle waves lapping at your feet."]
       ],
-      tip: "Pack tonight: a small daypack with swimwear, towel, sunscreen, cash, power bank and motion-sickness tablets. Big bags stay in the room.",
+      tip: "Kecak seats sell out in Christmas week, so get tickets early or arrive by ~5 PM. Uluwatu's monkeys snatch sunglasses, hats and phones; keep them in a bag. Sarongs are provided at the gate. Pack a small daypack tonight for Nusa Penida (swimwear, towel, sunscreen, cash, power bank, motion-sickness tablets): the car leaves at 6:30 AM.",
       extras: "Instead of surfing: {{🏖️ Finns Beach Club|Finns Beach Club Canggu}} (~15 min away)."
     },
     {
@@ -76,37 +72,30 @@ const TRIP = {
         { url: "https://images.unsplash.com/photo-1578469550956-0e16b69c6a3d?auto=format&fit=crop&w=900&q=70", caption: "Nusa Penida cliffs" }
       ],
       rows: [
-        ["06:30 AM - 07:15 AM", "Private car: Seminyak to {{🚗 Sanur Port|Sanur Harbour Bali}}", "Early morning transfer (~35 to 45 minutes). Main luggage stays safely in Seminyak room; carry only a small daypack."],
-        ["07:30 AM - 08:30 AM", "Fast boat: Sanur Port to Nusa Penida", "Speedboat crossing across the Badung Strait (~45 minutes). Take motion sickness tablets prior to boarding."],
-        ["09:00 AM - 11:30 AM", "Cliff exploration at {{🦖 Kelingking Beach|Kelingking Beach Nusa Penida}}", "Panoramic view of the world-famous T-Rex shaped limestone promontory from the upper ridge path."],
-        ["12:00 PM - 01:30 PM", "Coastal natural landmarks: {{🌊 Broken Beach|Broken Beach Nusa Penida}} & {{🏊 Angel's Billabong|Angel's Billabong Nusa Penida}}", "Walk around the circular sea arch and look down onto the turquoise tidal pool."],
-        ["01:30 PM - 02:30 PM", "Lunch at a cliffside warung", "Casual local lunch with fresh coconut water between island sightseeing spots."],
-        ["02:45 PM - 04:00 PM", "Snorkeling and swimming at {{🤿 Crystal Bay|Crystal Bay Nusa Penida}}", "Sheltered bay with clear calm water and coral formations; ideal for a refreshing swim."],
-        ["04:30 PM - 05:30 PM", "Return fast boat: Nusa Penida to Sanur Port", "Afternoon crossing back to mainland Bali (~45 minutes)."],
-        ["05:30 PM - 06:45 PM", "Private car: Sanur Port back to Seminyak hotel", "Drive back to your Seminyak base (~35 to 45 minutes) to freshen up."],
-        ["07:30 PM - 09:30 PM", "Relaxed dinner at leisure in Seminyak", "Casual dining near your hotel; pack tonight for the morning transfer to Gili Trawangan."]
+        ["06:30 AM - 07:15 AM", "Private car: Seminyak to {{🚗 Sanur Port|Sanur Harbour Bali}}", "Early morning transfer. Main luggage stays safely in your Seminyak room; carry only a small daypack."],
+        ["07:30 AM - 08:30 AM", "Fast boat: Sanur Port to Nusa Penida", "High-speed catamaran crossing of the Badung Strait (~45 minutes). Take motion-sickness tablets before boarding."],
+        ["09:00 AM - 04:00 PM", "West-coast tour of Nusa Penida", "Private island van to {{🦖 Kelingking Beach|Kelingking Beach Nusa Penida}} (T-Rex headland view), {{🌊 Broken Beach|Broken Beach Nusa Penida}} natural limestone arch, {{🏊 Angel's Billabong|Angel's Billabong Nusa Penida}} tidal pool, a cliffside lunch, and coral snorkelling at {{🤿 Crystal Bay|Crystal Bay Nusa Penida}}."],
+        ["04:30 PM - 06:45 PM", "Return fast boat & transfer to Seminyak", "Fast boat back to Sanur Port, then the car back to Seminyak. Dinner at {{🏖️ Potato Head Beach Club|Potato Head Beach Club Seminyak}}; pack tonight for Gili T."]
       ],
-      tip: "Nusa Penida charges its own island entry fee (IDR 25,000/adult in 2025). Reports say a per-attraction fee at Kelingking, Broken Beach, Angel's Billabong and Crystal Bay started in Aug 2026, collected cashless, so carry a card and some cash. Sunday is the busiest day at Kelingking, and the steep path down to the beach is unsafe after rain. Stick to the viewpoint.",
+      tip: "Nusa Penida charges its own island entry fee (IDR 25,000/adult in 2025). Reports say a per-attraction fee at Kelingking, Broken Beach, Angel's Billabong and Crystal Bay started in Aug 2026, collected cashless, so carry a card and some cash. Sunday is the busiest day at Kelingking, and the steep path down to the beach is unsafe after rain. Stick to the viewpoint. Potato Head daybeds have a minimum spend; book ahead.",
       extras: null
     },
     {
       day: 4, date: "Mon, Dec 21", base: "Gili Trawangan",
-      title: "Fast boat to Gili T & sunset swings",
+      title: "Eka Jaya to Gili T & sunset swings",
       photos: [
         { url: "https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=900&q=70", caption: "Sunset swings on Gili T" },
         { url: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=900&q=70", caption: "Car-free island lanes by bike" },
         { url: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=70", caption: "Beanbags and sunset drinks" }
       ],
       rows: [
-        ["07:00 AM - 08:30 AM", "Private car: Seminyak to {{🚗 Padang Bai Harbour|Padang Bai Harbour Bali}}", "Early morning drive through east Bali (~1 hour 30 minutes) to catch the morning boat departure."],
-        ["08:30 AM - 11:30 AM", "Fast catamaran: Padang Bai to {{🏝️ Gili Trawangan}}", "High-speed multi-engine catamaran across the Lombok Strait (~1 hour 30 minutes to 2 hours 30 minutes by operator). Morning departures offer calmer sea conditions."],
-        ["11:30 AM - 01:00 PM", "Arrival & hotel check-in on Gili T", "Gili Trawangan has zero motorized vehicles. Walk or transfer luggage via bicycle or traditional horse cart (cidomo)."],
-        ["01:00 PM - 02:30 PM", "Beachfront seafood lunch", "Fresh grilled fish lunch with feet in the sand along the east beach strip."],
-        ["03:00 PM - 06:00 PM", "Island perimeter bicycle tour", "Rent a cruiser bicycle (~50,000 IDR / ~₹270) to ride the flat 7 km perimeter of the island."],
-        ["06:00 PM - 07:30 PM", "Sunset swings and cocktails", "Watch the sun dip behind Bali's Mount Agung from the beach swings on the west coast."],
-        ["07:30 PM - 09:30 PM", "Seafood dinner at {{🐟 Gili T Night Market|Gili Trawangan Night Market}}", "Pick fresh snapper, prawns, and chicken satay grilled over coconut husks on the spot."]
+        ["06:30 AM - 08:00 AM", "Private car: Seminyak to {{🚗 Padang Bai Harbour|Padang Bai Harbour Bali}}", "Drive through east Bali (~1 hour 30 minutes), arriving for the 08:00 AM harbour check-in."],
+        ["09:00 AM - 11:30 AM", "{{⛴️ Eka Jaya|Eka Jaya Fast Boat Padang Bai}} fast catamaran to {{🏝️ Gili Trawangan}}", "Large 34-metre aluminium catamaran with electronic stabilisers for a smoother crossing of the Lombok Strait."],
+        ["11:30 AM - 02:00 PM", "Arrival, luggage transfer & beachfront lunch", "Walk or take a horse cart (cidomo) to your resort (Pearl Sunset, Jambuluwuk or Gili Teak), check in, and enjoy seafood on the beach. Gili T has no cars or scooters."],
+        ["03:00 PM - 05:30 PM", "Island perimeter bicycle tour", "Rent a fat-tyre pedal cruiser (~50,000 IDR / ~₹270) and ride the flat 7 km loop around Gili T (e-bikes are banned)."],
+        ["05:30 PM - 08:30 PM", "Sunset swings, beach fire show & dive sign-up", "Watch the sunset from the over-water swings on the west coast, catch the 60-minute fire show at The Gili Beach Bar / Kardia, then walk into {{🤿 Manta Dive|Manta Dive Gili Trawangan}} on the east strip to register for tomorrow's dive."]
       ],
-      tip: "Boat times differ by operator (Eka Jaya, Bluewater, etc.). Confirm the exact departure when booking and book early for Christmas week. Gili T's mains water went out on 3 Sept 2026 and no fix had been reported by late November. Ask your hotel to confirm in writing that it has its own water supply or storage. If it can't, Gili Air (piped water from Lombok, same boats, also good for Discover Scuba) is the easy backup.",
+      tip: "Confirm the Eka Jaya departure when booking and book early for Christmas week. Gili T's mains water went out on 3 Sept 2026 and no fix had been reported by late November. Ask your hotel to confirm in writing that it has its own water supply or storage. If it can't, Gili Air (piped water from Lombok, same boats, also good for Discover Scuba) is the easy backup. Keep tonight light: the dive starts at 8:30 AM.",
       extras: null
     },
     {
@@ -118,81 +107,53 @@ const TRIP = {
         { url: "https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=900&q=70", caption: "West-coast sunset" }
       ],
       rows: [
-        ["08:30 AM - 10:00 AM", "PADI Discover Scuba: Theory & Gear Fitting", "Meet your instructor at a beachfront dive resort on Gili T. Safety briefing, breathing rules, and gear fitting."],
-        ["10:00 AM - 11:30 AM", "PADI Discover Scuba: Pool Skills Training", "Dedicated training pool session practicing regulator clearing, breathing, and buoyancy control."],
-        ["11:30 AM - 12:45 PM", "Lunch & surface interval on Gili T", "Beachfront lunch and hydration before boarding the dive boat."],
-        ["12:45 PM - 02:45 PM", "PADI Discover Scuba: Open Ocean Boat Dive", "Boat dive down to 12 metres at {{🐠 Halik Reef|Halik dive site Gili Trawangan}} or {{🐢 Turtle Point|Turtle Point Gili Trawangan}}. Spot wild green sea turtles, clownfish, and reef sharks with a dedicated PADI instructor."],
-        ["02:45 PM - 03:30 PM", "Debrief & DSD Certificate", "Shower, debrief, log your dive, and receive your official PADI DSD registration."],
-        ["03:30 PM - 05:30 PM", "Afternoon beach downtime & rest", "Relax on the sand, enjoy a fresh coconut, or get a beachside massage."],
-        ["05:30 PM - 07:30 PM", "Sunset drinks on Gili T's west coast", "Acoustic beach music and chilled drinks as the light fades behind Mount Agung."],
-        ["07:30 PM - 09:00 PM", "Beachside barbecue dinner", "Fresh seafood and Indonesian dishes served right on the beach."],
-        ["09:00 PM - 01:00 AM", "Tuesday night party on Gili T", "Weekly party at {{🎉 Jiggy Bar|Jiggy Bar Gili Trawangan}} followed by live reggae on the sand at {{🎶 Sama Sama Reggae Bar|Sama Sama Reggae Bar Gili Trawangan}}."]
+        ["08:30 AM - 11:30 AM", "PADI Discover Scuba: pool training & theory", "Meet your instructor at {{🤿 Manta Dive|Manta Dive Gili Trawangan}}. Learn breathing and equalising, then practise skills in the training pool."],
+        ["11:30 AM - 12:45 PM", "Lunch & surface interval", "Beachfront lunch and hydration before boarding the dive boat."],
+        ["12:45 PM - 02:45 PM", "PADI Discover Scuba: open-ocean boat dive", "Boat dive down to 12 metres at {{🐠 Halik Reef|Halik dive site Gili Trawangan}} or {{🐢 Turtle Point|Turtle Point Gili Trawangan}}. Dive alongside wild green sea turtles, clownfish and reef sharks with a dedicated PADI instructor."],
+        ["02:45 PM - 05:30 PM", "Debrief, certificate & afternoon rest", "Return gear, log the dive, shower, and relax by the resort pool."],
+        ["05:30 PM - Late", "Sunset cocktails & Tuesday night party", "West-coast sunset drinks, beach barbecue dinner, and the weekly Tuesday party at {{🎉 Jiggy Bar|Jiggy Bar Gili Trawangan}} and {{🎶 Sama Sama Reggae Bar|Sama Sama Reggae Bar Gili Trawangan}}."]
       ],
-      tip: "Book the Discover Scuba session in advance for all 5. Everyone fills in a medical questionnaire, and conditions like asthma, heart issues or recent ear/sinus problems need a doctor's sign-off, so check before the trip. No heavy drinking the night before (Dec 21). Gili T's party night moves between bars, so confirm the Tuesday venue locally. Sama Sama has live reggae most nights.",
+      tip: "Book the Discover Scuba session in advance for all 5. Everyone fills in a medical questionnaire, and conditions like asthma, heart issues or recent ear/sinus problems need a doctor's sign-off, so check before the trip. No heavy drinking the night before. Gili T's party night moves between bars, so confirm the Tuesday venue locally.",
       extras: "Not diving? Snorkel {{🐢 Turtle Point|Turtle Point Gili Trawangan}} from the beach while the others dive."
     },
     {
-      day: 6, date: "Wed, Dec 23", base: "Amed",
-      title: "Back to Bali, on to Amed",
+      day: 6, date: "Wed, Dec 23", base: "Gili Trawangan",
+      title: "Sunrise, turtles & night market",
       photos: [
-        { url: "https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?auto=format&fit=crop&w=900&q=70", caption: "Black sand and jukung boats in Amed" },
-        { url: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=70", caption: "Mount Agung above the coast" }
+        { url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70", caption: "A slow island morning" },
+        { url: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=70", caption: "Snorkelling with turtles" },
+        { url: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=70", caption: "Sunset drinks" }
       ],
       rows: [
-        ["07:30 AM - 08:30 AM", "Breakfast & check-out on Gili T", "Walk luggage to the harbour pier for the morning boat back to mainland Bali."],
-        ["09:00 AM - 11:30 AM", "Fast boat: Gili Trawangan to {{🚗 Padang Bai Harbour|Padang Bai Harbour Bali}}", "Morning catamaran crossing back across the Lombok Strait (~1 hour 30 minutes to 2 hours 30 minutes). Sea-level surface transit carries zero decompression risk."],
-        ["11:30 AM - 01:30 PM", "Private car: Padang Bai to {{🏖️ Amed Beach|Amed Beach Bali}}", "Scenic drive north along the coastal road (~55 km, ~1 hour 45 minutes to 2 hours)."],
-        ["01:30 PM - 02:30 PM", "Beachfront warung lunch in Amed", "Casual fresh grilled fish lunch overlooking the black sand bay and outrigger canoes."],
-        ["02:30 PM - 04:00 PM", "Check-in at Amed resort & rest", "Settle into your coastal room overlooking the ocean and Mount Agung."],
-        ["04:30 PM - 06:30 PM", "Traditional jukung sunset sail", "Hire a local wooden outrigger boat to drift along the volcanic coast as Mount Agung glows crimson at dusk."],
-        ["07:00 PM - 09:00 PM", "Quiet dinner in Amed", "Dine at a beachfront warung; the Amed strip is peaceful and winds down by 09:30 PM."]
+        ["05:45 AM - 06:45 AM", "Sunrise at East Beach (Sunrise Beach)", "Watch the sun rise behind Mount Rinjani on Lombok, with orange reflections over the calm morning sea."],
+        ["08:00 AM - 12:00 PM", "Turtle snorkelling & paddleboarding", "Snorkel right off the sand at {{🐢 Turtle Point|Turtle Point Gili Trawangan}} with sea turtles in the shallow coral gardens, or rent a stand-up paddleboard."],
+        ["12:00 PM - 05:30 PM", "Island relaxation & beach massages", "A properly unhurried day: beachside cabana massages, chilled coconuts and no packing rush."],
+        ["06:00 PM - 09:30 PM", "Sunset drinks & {{🐟 Gili T Night Market|Gili Trawangan Night Market}} dinner", "Sunset cocktails at {{🍹 Ombak Sunset|Ombak Sunset Gili Trawangan}}, then grilled snapper, satay skewers and sambal at the night market."]
       ],
-      tip: "Keep your Bali Tourist Levy QR on your phone. You re-enter Bali at Padang Bai and it can be checked. Amed has few ATMs, so withdraw cash before leaving Gili T or Padang Bai.",
-      extras: null
+      tip: "Don't touch or chase the turtles, and wear a rash guard: the midday sun on your back while snorkelling burns fast. Pack tonight: you check out at 8:15 AM for the 9 AM boat.",
+      extras: "Want a second dive? Ask Manta Dive about a second Discover Scuba dive this morning."
     },
     {
-      day: 7, date: "Thu, Dec 24", base: "Amed",
-      title: "USAT Liberty wreck & Christmas Eve",
+      day: 7, date: "Thu, Dec 24", base: "Ubud",
+      title: "Tirta Gangga & Christmas Eve in Ubud",
       photos: [
-        { url: "https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?auto=format&fit=crop&w=900&q=70", caption: "The USAT Liberty wreck, Tulamben" },
-        { url: "https://images.unsplash.com/photo-1682687220063-4742bd7fd538?auto=format&fit=crop&w=900&q=70", caption: "Reef fish around the wreck" },
-        { url: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=70", caption: "Sunset over Jemeluk Bay" }
+        { url: "https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=900&q=70", caption: "Stepping stones at Tirta Gangga" },
+        { url: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=70", caption: "Rice terraces on the way to Ubud" }
       ],
       rows: [
-        ["07:30 AM - 08:00 AM", "Transfer: Amed resort to Tulamben", "~30-minute drive (~13 km) along the coast to Tulamben."],
-        ["08:00 AM - 10:30 AM", "USAT Liberty Wreck Guided Dive / Snorkel", "Explore the 120-metre WWII {{🤿 USAT Liberty Shipwreck|USAT Liberty Shipwreck Tulamben}}, which lies just 30 metres off the pebble shore. A guided repeat Discover Scuba dive to max 12 m (see the Two-Dive Plan below); non-divers snorkel the shallow end of the wreck."],
-        ["10:30 AM - 11:30 AM", "Late breakfast & freshwater pool dip", "Return to your resort for a full breakfast, freshwater rinse, and relaxation."],
-        ["12:00 PM - 01:30 PM", "Fresh seafood lunch in Amed", "Relaxed lunch at an open-air oceanfront cafe."],
-        ["02:30 PM - 04:30 PM", "Snorkel the Japanese Shipwreck at {{🐠 Banyuning Bay|Japanese Shipwreck Banyuning Amed}}", "Direct shore-entry snorkel over a shallow coral-encrusted wreck and vibrant sea fans in a sheltered cove."],
-        ["05:00 PM - 06:30 PM", "Sunset drinks above {{🌅 Jemeluk Bay|Jemeluk Bay viewpoint Amed}}", "Enjoy panoramic views of the curving bay and volcanic peaks from the coastal hill lookout."],
-        ["07:30 PM - 09:30 PM", "Christmas Eve coastal dinner", "Festive evening meal featuring grilled mahi-mahi or tuna with local Balinese spices."]
+        ["08:15 AM - 11:30 AM", "Check-out & Eka Jaya catamaran to {{🚗 Padang Bai Harbour|Padang Bai Harbour Bali}}", "Catch the 09:00 AM catamaran back to mainland Bali, arriving at Padang Bai at 11:30 AM."],
+        ["11:45 AM - 01:15 PM", "Visit {{🏛️ Tirta Gangga|Tirta Gangga Water Palace}} royal water palace", "Short drive north (30 km, ~55 minutes). Walk across stone stepping-pads laid over lotus ponds full of giant golden koi."],
+        ["01:15 PM - 03:45 PM", "Balinese lunch & scenic drive to Ubud", "Traditional Karangasem lunch, then the scenic drive into the central highlands (~63 km, ~2 hours 10 minutes)."],
+        ["03:45 PM - 05:15 PM", "Check in to Ubud jungle resort", "Check in, unpack, and take in the rainforest valley views."],
+        ["05:30 PM - 07:00 PM", "Sunset stroll along {{🌿 Campuhan Ridge Walk|Campuhan Ridge Walk Ubud}}", "Walk the paved hilltop ridge between lush river valleys in the golden evening light."],
+        ["07:30 PM - 10:00 PM", "Christmas Eve dinner in Ubud", "Dine at one of Ubud's celebrated restaurants (e.g. {{🍽️ Locavore NXT|Locavore NXT Ubud}}, {{🍽️ Hujan Locale|Hujan Locale Ubud}}, or {{🦆 Bebek Bengil|Bebek Bengil Ubud}} crispy duck). Reservations recommended."]
       ],
-      tip: "Book the Tulamben dive ahead and tell the shop you did Discover Scuba on Gili T on Dec 22. Wear reef shoes for the pebble entry. Reserve the Christmas Eve dinner in advance.",
-      extras: null
+      tip: "Keep your Bali Tourist Levy QR on your phone; it can be checked at Padang Bai. Have the driver meet you at the harbour. If the boat runs late, skip Tirta Gangga and head straight to Ubud. Book the Christmas Eve dinner now: Locavore NXT fills weeks ahead.",
+      extras: "Short on energy? Skip Campuhan today and do it at sunrise on Dec 25."
     },
     {
       day: 8, date: "Fri, Dec 25", base: "Ubud",
-      title: "Christmas: Tirta Gangga → Ubud",
-      photos: [
-        { url: "https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=900&q=70", caption: "Stepping stones at Tirta Gangga" },
-        { url: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=70", caption: "East Bali rice terraces" }
-      ],
-      rows: [
-        ["08:30 AM - 10:00 AM", "Christmas morning breakfast by the sea", "Unhurried breakfast taking in the morning sea breeze and Mount Agung vistas."],
-        ["10:00 AM - 11:30 AM", "Private car: Amed to {{🏛️ Tirta Gangga|Tirta Gangga Water Palace}}", "Drive through the foothills of Karangasem (~30 km, ~45 minutes)."],
-        ["11:30 AM - 01:00 PM", "Explore Tirta Gangga Water Palace", "Stroll across stone stepping-pads laid out across ponds filled with giant golden koi and tiered fountain gardens."],
-        ["01:00 PM - 02:15 PM", "Balinese lunch in Karangasem", "Traditional lunch overlooking the rice valleys of East Bali."],
-        ["02:15 PM - 03:30 PM", "Scenic drive: Karangasem to Ubud", "Complete the drive to the central highlands (~50 km, ~1 hour 15 minutes; total Amed-Ubud transit is ~80 km)."],
-        ["03:30 PM - 05:00 PM", "Check in to Ubud jungle resort", "Check in, unpack, and take in the rainforest valley surroundings."],
-        ["05:30 PM - 07:00 PM", "Sunset stroll along {{🌿 Campuhan Ridge Walk|Campuhan Ridge Walk Ubud}}", "Paved scenic ridge walk between two river valleys with sweeping highland greenery."],
-        ["07:30 PM - 10:00 PM", "Christmas Day dinner in central Ubud", "Festive holiday dining in Ubud (e.g. {{🍽️ Locavore NXT|Locavore NXT Ubud}}, {{🍽️ Hujan Locale|Hujan Locale Ubud}}, or {{🦆 Bebek Bengil|Bebek Bengil Ubud}} crispy duck). Reservations recommended."]
-      ],
-      tip: "Book the Christmas dinner now. Locavore NXT in particular fills weeks ahead. Ask the driver to wait while you're at Tirta Gangga so you leave straight for Ubud with your bags.",
-      extras: "Short on energy? Skip Campuhan today and do it at sunrise on Dec 26."
-    },
-    {
-      day: 9, date: "Sat, Dec 26", base: "Ubud",
-      title: "Monkeys, rice terraces & holy water",
+      title: "Christmas: monkeys, terraces & holy water",
       photos: [
         { url: "https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?auto=format&fit=crop&w=900&q=70", caption: "Sacred Monkey Forest" },
         { url: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=70", caption: "Tegallalang Rice Terrace" },
@@ -200,14 +161,30 @@ const TRIP = {
         { url: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=70", caption: "Balinese spa" }
       ],
       rows: [
-        ["09:00 AM - 10:30 AM", "Morning walk in {{🐒 Sacred Monkey Forest Sanctuary|Sacred Monkey Forest Sanctuary Ubud}}", "Walk under giant banyan trees among wild Balinese long-tailed macaques and moss-covered ancient temples. Opens ~9 AM."],
-        ["11:00 AM - 01:00 PM", "Explore {{🌾 Tegallalang Rice Terrace|Tegallalang Rice Terrace}}", "Hike along the cascading emerald terraces and visit an organic plantation for coffee and tea tastings."],
-        ["01:15 PM - 02:30 PM", "Valley-view lunch near Tegallalang", "Dine overlooking the palm-fringed rice gorges."],
-        ["03:00 PM - 05:00 PM", "Spiritual cleansing at {{🛕 Tirta Empul Temple|Tirta Empul Temple}}", "Experience the holy water spring temple with stone pools where Balinese come for traditional purification rituals."],
-        ["05:30 PM - 07:00 PM", "Traditional Balinese reflexology & spa", "Relaxing 90-minute herbal massage and body scrub in central Ubud."],
-        ["07:30 PM - 09:30 PM", "Farewell dinner in Ubud", "Final dinner celebrating the trip; pack bags tonight for the morning airport transfer."]
+        ["08:30 AM - 10:30 AM", "{{🐒 Sacred Monkey Forest Sanctuary|Sacred Monkey Forest Sanctuary Ubud}}", "Morning walk under giant banyans and past ancient mossy temples among wild long-tailed macaques."],
+        ["11:00 AM - 01:00 PM", "{{🌾 Tegallalang Rice Terrace|Tegallalang Rice Terrace}} & coffee tasting", "Hike through cascading green rice terraces and visit a hillside plantation for organic coffee and herbal tea tastings."],
+        ["01:15 PM - 02:30 PM", "Valley-view lunch near Tegallalang", "Open-air terrace lunch overlooking the deep, palm-lined rice gorge."],
+        ["02:45 PM - 04:45 PM", "{{🛕 Tirta Empul Temple|Tirta Empul Temple}} holy water spring", "Visit the 10th-century water temple and take part in the traditional Melukat purification ritual in the stone spring pools."],
+        ["05:15 PM - 07:00 PM", "Balinese herbal spa & reflexology", "Relaxing 90-minute traditional herbal massage in central Ubud."],
+        ["07:30 PM - 10:00 PM", "Christmas Day dinner in Ubud", "Festive dinner to celebrate Christmas in the highlands. Book ahead."]
       ],
-      tip: "Monkey Forest: no food, sunglasses or loose items in hands; the macaques grab. Tirta Empul: sarong and sash required (rentable at the gate). If you enter the pools, bring a change of clothes and a towel. Pools can close to visitors on ceremony days.",
+      tip: "Monkey Forest opens around 9 AM. No food, sunglasses or loose items in your hands; the macaques grab. Tirta Empul: sarong and sash required (rentable at the gate). If you enter the pools, bring a change of clothes and a towel. Pools can close to visitors on ceremony days.",
+      extras: null
+    },
+    {
+      day: 9, date: "Sat, Dec 26", base: "Ubud",
+      title: "Batur caldera, waterfalls & art market",
+      photos: [
+        { url: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=70", caption: "Volcano views" },
+        { url: "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=900&q=70", caption: "Jungle waterfall" }
+      ],
+      rows: [
+        ["08:30 AM - 12:30 PM", "{{🌋 Mount Batur caldera & Kintamani|Kintamani Mount Batur viewpoint}}", "Drive north from Ubud (40.8 km, ~1 hour 15 minutes) to the Kintamani rim. Panoramic views of the active Mount Batur crater and Lake Batur, with brunch overlooking the caldera."],
+        ["01:00 PM - 03:30 PM", "Jungle waterfalls: {{💦 Tibumana|Tibumana Waterfall}} or {{💦 Kanto Lampo|Kanto Lampo Waterfall}}", "Swim under cool jungle cascades surrounded by mossy canyon walls."],
+        ["04:00 PM - 06:30 PM", "{{🛍️ Ubud Art Market}} & downtown stroll", "Browse handwoven rattan bags, batik silks and woodcarvings along Jalan Raya Ubud."],
+        ["07:30 PM - 09:30 PM", "Farewell dinner in Ubud", "Final dinner of the trip; pack bags tonight for the morning flight."]
+      ],
+      tip: "Kintamani is cooler (often around 20 °C) and clouds roll in by late morning, so go early and bring a light layer. Waterfall steps are steep and slippery; after heavy rain the water turns brown and swimming may be closed. Haggle at the Art Market: start around half the first price.",
       extras: null
     },
     {
@@ -217,23 +194,22 @@ const TRIP = {
         { url: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=70", caption: "Goodbye, Bali" }
       ],
       rows: [
-        ["06:15 AM - 07:00 AM", "Early breakfast and hotel check-out", "Quick morning breakfast and hotel departure in Ubud."],
-        ["07:00 AM - 08:15 AM", "Private car: Ubud to {{✈️ Ngurah Rai International Airport}}", "Direct south-bound drive (~40 km, ~55 minutes to 1 hour 15 minutes in Sunday morning traffic)."],
-        ["08:15 AM - 11:15 AM", "Check-in, security & immigration at DPS", "Check-in counters open 3 hours before departure. Check in bags (20 kg limit) and clear international security."],
-        ["11:15 AM - 03:15 PM", "Flight: DPS to BLR on IndiGo <b>6E 1606</b>", "Non-stop flight (6 hours 30 minutes) landing at Kempegowda International Airport (BLR) Terminal 2 at 03:15 PM IST."]
+        ["06:45 AM - 08:00 AM", "Private car: Ubud to {{✈️ Ngurah Rai International Airport}}", "Direct south-bound drive (40 km, ~1 hour)."],
+        ["08:15 AM - 11:15 AM", "Check-in, security & immigration at DPS", "Check-in counters open 3 hours before departure. Check in luggage (20 kg limit) and clear international security."],
+        ["11:15 AM - 03:15 PM", "Flight: DPS to BLR on IndiGo <b>6E 1606</b>", "Non-stop flight (6 hours 30 minutes), landing at Kempegowda International Airport (BLR) Terminal 2 at 03:15 PM IST."]
       ],
-      tip: "Weigh bags the night before: 20 kg check-in, 7 kg cabin. The 06:15 AM breakfast is early, so ask the hotel the evening before for a packed breakfast box.",
+      tip: "Weigh bags the night before: 20 kg check-in, 7 kg cabin. Ask the hotel the evening before for a packed breakfast box, since you leave at 6:45 AM.",
       extras: null
     }
   ],
 
   // Party guide (menu → Party guide). Venue nights change often; check locally.
   party: {
-    intro: "Where the nights are, stop by stop. Plan around the early mornings: the Nusa Penida boat (Dec 20), the Gili T dive (Dec 22), the Liberty dive (Dec 24) and the flight home (Dec 27).",
+    intro: "Where the nights are, stop by stop. Plan around the early mornings: the Nusa Penida boat (Dec 20), the Gili T boat (Dec 21), the dive (Dec 22), the boat back (Dec 24) and the flight home (Dec 27).",
     stops: [
       {
         place: "Seminyak", when: "Dec 18–20 · 3 nights", vibe: "Beach clubs at sunset, then clubs that run till ~3 AM.",
-        best: "Best night out: <b>Fri, Dec 18</b> (if the red-eye hasn't flattened you). Keep <b>Dec 19</b> early: the Nusa Penida car leaves at 6:30 AM.",
+        best: "Best night out: <b>Fri, Dec 18</b> (if the red-eye hasn't flattened you). Keep <b>Dec 19</b> early (Uluwatu and Jimbaran, then bed): the Nusa Penida car leaves at 6:30 AM.",
         venues: [
           { name: "Potato Head Beach Club", q: "Potato Head Beach Club Seminyak", tag: "Sunset", text: "Daybeds, oceanfront pool, DJs. Minimum spend on daybeds; book ahead in Christmas week." },
           { name: "Ku De Ta", q: "Ku De Ta Seminyak", tag: "Sunset", text: "Classic beachfront sunset spot with relaxed music and cocktails." },
@@ -243,8 +219,8 @@ const TRIP = {
         ]
       },
       {
-        place: "Gili Trawangan", when: "Dec 21–22 · 2 nights", vibe: "Car-free party island. One bar usually hosts the main party each night, and everyone ends up there.",
-        best: "<b>Mon, Dec 21:</b> keep it light, because the Discover Scuba session starts at 8:30 AM (no diving hungover). <b>Tue, Dec 22</b> is your big night after the dive.",
+        place: "Gili Trawangan", when: "Dec 21–23 · 3 nights", vibe: "Car-free party island. One bar usually hosts the main party each night, and everyone ends up there.",
+        best: "<b>Mon, Dec 21:</b> keep it light, because the Discover Scuba session starts at 8:30 AM (no diving hungover). <b>Tue, Dec 22</b> is your big night after the dive. <b>Wed, Dec 23:</b> a quieter one (often Tir Na Nog), since the boat leaves at 9 AM.",
         venues: [
           { name: "Sama Sama Reggae Bar", q: "Sama Sama Reggae Bar Gili Trawangan", tag: "Most nights", text: "Live reggae band on the sand. A safe bet any night." },
           { name: "Jiggy Bar", q: "Jiggy Bar Gili Trawangan", tag: "Often Tuesday", text: "Some guides list it as the Tuesday party venue. Confirm on the day." },
@@ -255,16 +231,8 @@ const TRIP = {
         note: "The weekly rotation changes. Ask your hotel or look for posters on the main strip that afternoon."
       },
       {
-        place: "Amed", when: "Dec 23–24 · 2 nights", vibe: "Not a party place: sunset drinks, beach warungs, acoustic music, very dark skies for stargazing.",
-        best: "<b>Wed, Dec 23:</b> early night (Liberty dive pickup 7:30 AM). <b>Thu, Dec 24</b> is Christmas Eve: dinner and drinks by the sea.",
-        venues: [
-          { name: "Jemeluk Bay viewpoint", q: "Jemeluk Bay viewpoint Amed", tag: "Sunset", text: "Hilltop lookout over the bay and Mount Agung." },
-          { name: "Beachfront warungs", q: "Amed beach restaurants", tag: "Evenings", text: "Grilled fish, cold Bintang, occasional live acoustic sets. Most close by ~10 PM." }
-        ]
-      },
-      {
-        place: "Ubud", when: "Dec 25–26 · 2 nights", vibe: "Live music bars, cocktail lounges and one proper late spot.",
-        best: "<b>Fri, Dec 25:</b> Christmas dinner, then live music. <b>Sat, Dec 26:</b> farewell night; keep it sensible, you leave the hotel at 7 AM.",
+        place: "Ubud", when: "Dec 24–26 · 3 nights", vibe: "Live music bars, cocktail lounges and one proper late spot.",
+        best: "<b>Thu, Dec 24:</b> Christmas Eve dinner. <b>Fri, Dec 25:</b> Christmas dinner, then live music. <b>Sat, Dec 26:</b> farewell night; keep it sensible, you leave the hotel at 6:45 AM.",
         venues: [
           { name: "CP Lounge", q: "CP Lounge Ubud", tag: "Late", text: "Ubud's best-known late-night spot: live bands, dance floor, pool tables." },
           { name: "Laughing Buddha Bar", q: "Laughing Buddha Bar Ubud", tag: "Live music", text: "Small bar with live jazz/blues most nights." },
@@ -326,11 +294,11 @@ const TRIP = {
       ["nice", "One smarter outfit (beach clubs, Christmas dinners)"],
       ["rain", "Light rain jacket or poncho (December showers)"],
       ["hat", "Cap or hat + sunglasses"],
-      ["sleep", "Something warm for the overnight flight"]
+      ["sleep", "Something warm for the overnight flight and the Kintamani morning"]
     ]},
     { group: "Shoes", items: [
       ["flip", "Flip-flops / sandals"],
-      ["reef", "Reef or water shoes (Tulamben's pebble beach, coral)"],
+      ["reef", "Reef or water shoes (coral, rocky waterfall pools)"],
       ["walk", "Comfortable walking shoes (Nusa Penida, rice terraces)"]
     ]},
     { group: "Beach & water", items: [
@@ -398,15 +366,14 @@ const TRIP = {
       ]},
       { title: "🛕 Temples & sacred sites", items: [
         "<b>Don't fly over or near temples or ceremonies</b> without the temple's or village's permission. Reports mention a Bali regulation with a 5 km zone around sacred sites needing the local banjar's consent (unconfirmed).",
-        "On this trip: <b>Tirta Empul (Day 9)</b> and <b>Tirta Gangga (Day 8)</b>: ask at the ticket desk before flying; expect a no or a fee.",
+        "On this trip: <b>Tanah Lot (Day 1)</b>, <b>Uluwatu (Day 2)</b>, <b>Tirta Gangga (Day 7)</b> and <b>Tirta Empul (Day 8)</b>: ask at the ticket desk before flying; expect a no or a fee.",
         "Some sites allow it for a small donation. <b>Always ask first</b>: fines and confiscation are possible."
       ]},
       { title: "📍 Where it works on this trip", items: [
-        "<b>Seminyak (Days 1–2):</b> inside Ngurah Rai's controlled airspace. <b>Don't fly here.</b>",
+        "<b>Seminyak and Uluwatu (Days 1–2):</b> inside or close to Ngurah Rai's controlled airspace. <b>Don't fly here.</b> Tanah Lot is further out, but it's a temple: ask first.",
         "<b>Nusa Penida (Day 3):</b> the classic drone day: Kelingking, Broken Beach, Angel's Billabong. Very busy and often windy at the cliffs; launch away from crowds and watch for gusts.",
-        "<b>Gili T (Days 4–5):</b> early morning on the north and west beaches before crowds. Sea breeze picks up by midday. Ask your hotel if they have house rules.",
-        "<b>Amed (Days 6–7):</b> sunrise over Jemeluk Bay with Mount Agung behind. Quiet, scenic, low risk. Not over the Tulamben dive site when divers are surfacing.",
-        "<b>Ubud (Days 8–9):</b> Tegallalang rice terraces early morning (some operators ask a small fee); Campuhan Ridge at sunrise. Not over the Monkey Forest temples."
+        "<b>Gili T (Days 4–6):</b> early morning on the north and west beaches before crowds. Sea breeze picks up by midday. Ask your hotel if they have house rules.",
+        "<b>Ubud (Days 7–9):</b> Tegallalang rice terraces early morning (some operators ask a small fee); Campuhan Ridge at sunrise; the Batur caldera from the Kintamani rim (windy, so watch the gusts). Not over the Monkey Forest temples."
       ]},
       { title: "🎮 Avata 2 tips for this trip", items: [
         "<b>Over water, fly conservatively.</b> A sea landing means it's gone. Set Return-to-Home altitude above the cliff tops at Nusa Penida.",
@@ -429,13 +396,13 @@ const TRIP = {
     { q: "How many days do we actually get?", a: "<b>9 nights and about 8½ usable days:</b> the afternoon of Dec 18, eight full days (Dec 19–26), and Dec 27 is just the trip to the airport." },
     { q: "What do we need to enter Indonesia?", a: "Passport valid 6+ months, an <b>e-VoA</b> (IDR 500,000, apply online), the <b>All Indonesia Arrival Card</b> (within 72 h before landing) and the <b>Bali Tourist Levy</b> (IDR 150,000). See the checklist." },
     { q: "How much is the rupiah worth?", a: "Roughly <b>₹1 ≈ IDR 185–190</b>. Quick maths: IDR 100,000 ≈ ₹530, IDR 50,000 ≈ ₹265. Check the rate before you go." },
-    { q: "Cash or card?", a: "Cards work in most Seminyak and Ubud restaurants and shops. Carry <b>cash for Nusa Penida, Gili T and Amed</b>, where ATMs are few. Don't count on UPI; a forex card plus some cash is safest." },
+    { q: "Cash or card?", a: "Cards work in most Seminyak and Ubud restaurants and shops. Carry <b>cash for Nusa Penida and Gili T</b>, where ATMs are few. Don't count on UPI; a forex card plus some cash is safest." },
     { q: "Do restaurants add charges?", a: "Often yes: many add tax and service on top of menu prices (look for \"++\" on the menu). Tipping is not expected but rounding up is appreciated." },
-    { q: "Phone and internet?", a: "Get an <b>eSIM</b> before flying or a Telkomsel SIM at the airport. Coverage is good in Seminyak and Ubud, slower on Gili T and in Amed. This app works offline once opened." },
+    { q: "Phone and internet?", a: "Get an <b>eSIM</b> before flying or a Telkomsel SIM at the airport. Coverage is good in Seminyak and Ubud, slower on Gili T. This app works offline once opened." },
     { q: "How do we get around?", a: "Pre-booked private drivers for every transfer. Grab and Gojek work in Seminyak and Ubud. On Gili T you walk, cycle or take a horse cart; there are no cars or scooters." },
     { q: "Can we drink the tap water?", a: "<b>No.</b> Drink bottled or filtered water and use it to brush your teeth. Ice in established restaurants and bars is generally factory-made." },
-    { q: "What do we wear to temples?", a: "Shoulders covered and a <b>sarong with a sash</b> (rentable at Tirta Empul). If you go into the purification pools, bring a change of clothes and a towel." },
-    { q: "Do we need a diving certificate?", a: "No. The Gili T <b>Discover Scuba</b> session is for beginners: everyone fills in a medical form first. See the Two-dive plan for the Tulamben dive." },
+    { q: "What do we wear to temples?", a: "Shoulders covered and a <b>sarong with a sash</b> (provided at Uluwatu, rentable at Tirta Empul). If you go into the purification pools, bring a change of clothes and a towel." },
+    { q: "Do we need a diving certificate?", a: "No. The Gili T <b>Discover Scuba</b> session is for beginners: everyone fills in a medical form first. See the Dive plan." },
     { q: "What if a boat is cancelled?", a: "December seas can be rough. Operators usually move you to the next sailing. Keep the operator's WhatsApp handy, tell the next hotel, and have travel insurance that covers delays." },
     { q: "What's the weather like?", a: "Hot and humid, about <b>27–31 °C</b>, with short heavy showers, usually in the afternoon. Pack a light rain jacket." },
     { q: "Can we rent scooters?", a: "Only with your Indian licence <b>plus an International Driving Permit that includes motorcycles</b>. See <a href=\"#drive\">Driving permit</a> for the process. Otherwise stick to drivers, Grab and Gojek." },
@@ -447,8 +414,8 @@ const TRIP = {
     { icon: "📄", title: "e-VoA (visa)", text: "Apply online on the official Indonesian immigration site (evisa.imigrasi.go.id) before flying: IDR 500,000 (~₹2,650) per person. Some reports mention a fee rise, so check the portal." },
     { icon: "📱", title: "All Indonesia Arrival Card", text: "Fill in online within 72 hours before landing. It replaced the old customs (e-CD) and health forms; you scan its QR on arrival." },
     { icon: "🌴", title: "Bali Tourist Levy", text: "IDR 150,000 per person via the official Love Bali site. Keep the QR voucher on your phone." },
-    { icon: "📅", title: "Book early (Christmas week)", text: "Fast boats for Dec 20, 21 and 23, private drivers for every transfer, and the Dec 24 / Dec 25 dinners." },
-    { icon: "💵", title: "Cash", text: "Carry rupiah for Nusa Penida, Gili T and Amed (few ATMs, high fees). Cards work in Seminyak and Ubud." },
+    { icon: "📅", title: "Book early (Christmas week)", text: "Fast boats for Dec 20, 21 and 24, Manta Dive for Dec 22, Uluwatu Kecak tickets, private drivers for every transfer, and the Dec 24 / Dec 25 dinners in Ubud." },
+    { icon: "💵", title: "Cash", text: "Carry rupiah for Nusa Penida and Gili T (few ATMs, high fees). Cards work in Seminyak and Ubud." },
     { icon: "🌧️", title: "December = rainy season", text: "Short, heavy afternoon showers and choppier seas. Pack a light rain jacket and a dry bag; boats can be delayed." },
     { icon: "💊", title: "Health kit", text: "Motion-sickness tablets (3 boat days), mosquito repellent, ORS sachets, reef-safe sunscreen. Drink only bottled or filtered water." },
     { icon: "🔌", title: "Plugs", text: "Type C/F, 230 V. Indian 2-pin plugs fit; 3-pin plugs need an adapter." },
@@ -456,6 +423,6 @@ const TRIP = {
     { icon: "🧳", title: "Luggage", text: "Soft bags are easier on Gili T (no vehicles, sandy paths). Leave space under 20 kg for shopping." },
     { icon: "🛡️", title: "Travel insurance", text: "Get a policy that covers boat delays or cancellations and water activities." },
     { icon: "🛵", title: "Driving permit (only if renting scooters)", text: "Get an International Driving Permit from your RTO by early December. Your Indian DL must have the two-wheeler class. See Driving permit in the menu." },
-    { icon: "🚰", title: "Gili T hotel water", text: "Gili T's mains water was cut on 3 Sept 2026 and no fix had been confirmed by late November. Ask the hotel to confirm in writing (email or WhatsApp) that it has its own water supply or storage tanks for 21–23 Dec. If it can't, switch to Gili Air: same boats, piped water from Lombok, and good for Discover Scuba too." }
+    { icon: "🚰", title: "Gili T hotel water", text: "Gili T's mains water was cut on 3 Sept 2026 and no fix had been confirmed by late November. Ask the hotel to confirm in writing (email or WhatsApp) that it has its own water supply or storage tanks for 21–24 Dec (3 nights on this plan). If it can't, switch to Gili Air: same boats, piped water from Lombok, and good for Discover Scuba too." }
   ]
 };

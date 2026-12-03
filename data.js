@@ -1,4 +1,4 @@
-// Bali 2026: the 3-3-3 plan (also mirrored at 333/)
+// Bali 2026: the 3-3-3 plan
 // Seminyak 3N → Gili Trawangan 3N → Ubud 3N  |  Fri 18 Dec – Sun 27 Dec 2026
 //
 // Place links: write {{🏖️ Place Name}} or {{🏖️ Label|search query}} inside an activity.

@@ -1,0 +1,594 @@
+{
+ "updated": "2026-12-12T12:38:37.452Z",
+ "sources": 13,
+ "alerts": 10,
+ "feeds": {
+  "bali": 91,
+  "alerts-bali": 16,
+  "alerts-lombok": 10,
+  "seminyak": 23,
+  "penida": 9,
+  "gili": 1,
+  "amed": 2,
+  "ubud": 17,
+  "airport": 8,
+  "boats": 0,
+  "balisun": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Persija vs Bali United: Live Score, Lineups, and Intense Battle for the Top of the Table",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51bm42aEFyR0d2bHZOQzE4R2FQa2FibjJkd2xLQzlvTURDUGtxVVotbWIyLWFwTjdzQ2N2eTZuNHBKUTk3Uk1WNlIwSWd1MFVfelBOZ1pSck9wRUhlQ0hQQU5BUUFTTXkxSXRidVlUTFJtaXgyYUdTTw?oc=5",
+   "source": "Aktualita.co",
+   "published": "2026-12-12T12:29:12.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 2,
+   "title": "Persija vs Bali United: where to watch today (12 Dec, 12:00)",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTlZKOU1PQ05tUm5kODZ2cktOd1JlOHJTZjBNV2k3b1ZzdHowTTJHbFVOWW1YMnhIN2hyRHdkWERfTUptSU90LS1OOHZLSlV3bzVoaFB5dDB1R1hGdzRiQmJhLWhGMUcybnV0UHV1Sm1IY3Q5NE95VVlzOUdqSUx0alViRk52eDFiRFNCdHI2Zk91VnBCTzZrR2lVNFVMS0JCY2c?oc=5",
+   "source": "Tu Futbolero",
+   "published": "2026-12-12T11:48:48.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 3,
+   "title": "Susunan Pemain Persija vs Bali United, Amat dan Mamut Jadi Starter",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEdPUTJzcGFSV083ZER5WUhxbEdpRWpCeXJGRF9oN3RYTlJvaEtHekxTNjdQNi1vQjRBU3lfeG5SYld3c2xlNjVsZ1AxR0NqZGV1NXEyUVNqcFd0eXJGS2lUN0EwdUxSamJZVzNaVWh6ME5lZlZOdWd6MktfSUc4NlVydHY5bUVXOS1Fd0pvejV0V3BRUkF3NG53aERoX2M0WWVMel9Wc1Rpdw?oc=5",
+   "source": "BeritaSatu.com",
+   "published": "2026-12-12T11:45:50.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 4,
+   "title": "Russian National Arrested Over Suspected Production of New Narcotic in Bali",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkNKc2tXS1ljZDRHVGVkeXR0bHV4Y1dQTmRIVk13RV9TeXdmaGpuWHdTRGhtMkZLbV9kV0NiN2NjTlRNU2lLRWNULUNPSG4wcjNCWm5aY1RGbWxLMnpBR1Q0akNsbWhCTS1WNTFCajRXeHA2bURrOUtFQm12bmdtMGhiVDJUdjhIcGZUVHVybkJ1ZGRCWjRhLXgtTl93VXZLS25BMTJUNzdod3p6T2VSbERFbmZiSUk?oc=5",
+   "source": "RRI.co.id",
+   "published": "2026-12-12T10:54:00.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 5,
+   "title": "The Tales of Seven Seas 2026 Charts a New Festive Course for Christmas and New Year at Pullman Bali Legian Beach",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM2ZHY2NKWXhOU0xyOWRJRDBRc0JvU1ZiYUF2Mm5VWHNDTVNIZ1dWMkZ3MVVTRTNyLTdXZTZja2FmNjAtWms2X0VaTk5YTnVheWFWd3NtTjh2a2JUbms0ZFdjS3I0VVd3ckhBbnVjSDF6T3hkN2xjNmVnZS02Q185R3pxUDFrQlVqZVVaVTBVQ3ZiLWdlNmVLUVRHVVEzZ1JGWVkxd0NkNHIzdElZT3pkd1BqcjBPakV6WC1RamlGNU0wdk85eHRFZEptOHZWa3RaTGdza3Nn?oc=5",
+   "source": "Bali Ekbis",
+   "published": "2026-12-12T09:47:17.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 6,
+   "title": "Envoyage Worldwide 2027: Bali, 13–16 September",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSWmVRVE1rQkxZUzBMVi1RaE5hcUxYZ2JDQ25oS0M3dmRLZUN4VTNyUjA0VjEydlppRy1sYnJ5enlmWXVjcks0SEQ1Y0lJdmg5a094ZFdBMTdCRWZudnQ1N19pVVVvclpvN2c?oc=5",
+   "source": "Karryon",
+   "published": "2026-12-12T09:22:11.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 7,
+   "title": "Travellers Choice Conference 2027: Bali, 21–24 October",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtbV9CS3hvQ0dscW5jM2s4MkVqTXBZZDZCNi1zWXVOVDdZQXlyeHFIcE12UGhnNWdlcjFaei0xdU1weTExTmMwem9NbC1JbUxZbGliZ3NuVjlrNHVadHBTekh1eVZuMVF3dENTRUpxYmh4cko4dnRj?oc=5",
+   "source": "Karryon",
+   "published": "2026-12-12T09:21:40.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 8,
+   "title": "Is a visit to Bali’s only indoor theme park worth it?",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVFnUTdfQXVDaDhCajltTHJnM0ZHR0JEZVo3dElsdUJYMFVHYVoyRTViYVRXN3NBZENsTHQybEcxQkM0YmZxcUxTQlI3QVJjMXltbVJCejdGRzdDQWtjWUxibnhJNEdsNm0zRmdRdnZ1dGJFYzhrSHFWVGxGbGZrbHd6Z2RSS0JaenFrSWJXMFhWV3ZfLUlv?oc=5",
+   "source": "The West Australian",
+   "published": "2026-12-12T09:10:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 9,
+   "title": "Rescuers Search for Missing Canadian at Bali's Pererenan Beach",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNai1CdW5BVTFxeGN0Ym9SQVRoRGFNOWo5b2gwRF9zZDZfZUVyY3RoR3VCTWt2V1JuWDZsMm00MVlvNTV4eVpjZkY0czdwVFJrdVRIdzNtNFRQVDlNM05xNjN5cHRFNmdVNEFuZjhFcUhLbjFhX2IyaXk0cXN5UU56THYzMGJMQmVncWpnWHJjMWxnS1lhdVE1cE1B?oc=5",
+   "source": "Tempo.co English",
+   "published": "2026-12-12T08:59:14.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 10,
+   "title": "While you sleep Inside Bali's surge in full anaesthesia tattoo tourism | The Guardian - newspaper",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWHBRU0NXZzBlYWkzOUh1bkdhUThHODB2dmJtVE4xSzBEU3VjYUw3MjQ1VkV4VG50R1pXb3VWSDRXakpPc3d6dEM1Yk1pVG0wcEQyVlY2SElTaTk4ZkpZQlpGLUVlSzhfSFV2SGhkMUVFckMxNWNiUTI2VmVmU1JEZGlxR1ZJX1VPLU9CWTEtNXZhNUE5aEdxUjBrQ1dOYTRNdUNDSFctTlQwN1lSTlR3NHFDdVFBeU5WNGl5NW1ORWJkQQ?oc=5",
+   "source": "Magzter",
+   "published": "2026-12-12T08:49:03.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 11,
+   "title": "Persija vs Bali United Tonight, Macan Kemayoran Risks Perfect Home Record",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6cnc2Zk9aX0VQNWl6Zl9faWpCZUdGaVVvYUxieHJTd1dBNXRCQlpnNzRCaC1lUDZwOFg1SXJrNkFXYThMSHoxY3U4QUlORTVPY1RJQzVUMEVRM083OHRmWTM4aFlzd0lfNTBLZDRlZUZKUXNXSWhDUw?oc=5",
+   "source": "Aktualita.co",
+   "published": "2026-12-12T08:21:13.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 12,
+   "title": "Construction Cost Index of Badung Regency, Bali 2025",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT2pXekVQd2gzR2VTMURheTZWMUdJQm9TNWgzSlhZVXc5bHE2bXM4LS1XcXE1Z24wcEEzMU1MZ2tiY2hiTl9aUGRFWlVKdE1SUWhFaVRydTNZdFJZclZ5VmI2U09DcW45LUphYUY0Ums4VGVOZ0tzd25zdTlROTRyVEJzNWV1ek9SOXFrZXJwTTdsdWJjRmJ5VjdXTXp6d3RnU2hvMGs5Z3g1SGdrbGpzTUFNcE45blB2TjBvRUZMdw?oc=5",
+   "source": "Databoks",
+   "published": "2026-12-12T07:49:26.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 13,
+   "title": "Operation Cipta Kondisi Agung 2026 in Bali",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY3NpcjMySm5BdnUyOWRfOWRTbmRlVVdiVjl2Z2VlU2FlMzFIQ3BuWWxOYTdkOEZCb1FFUjJTYnJUMzZEcGNDTjJBYWNRYWNad05CTDFQaWFCdVdCNC10TjZiUVdQaFd0Z2R4ZTk4cFpfNnlOaDJFalhCZ1ljZUN1clR5ZXVodGtoQUHSAY8BQVVfeXFMTlRnYTdpWG50M0FoeDVoVHZaNm5SRVNhbUdBbEEwX0NudG51eEREYlhaVVBZa1FMSTBEeUxNamRkOVZIQVBCX1JOQTc1Vzc5TDJCVFZzeG54WGRvQmkwUEg5aGt4VnJraDdjRkM1RDVpZmI5dEVuMlBGOVEweWtrWUl3eHc1ZXRxNHNuTFh4R1E?oc=5",
+   "source": "ANTARA Foto",
+   "published": "2026-12-12T05:16:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 14,
+   "title": "Nusa Penida Sumbang 80% PAD, Klungkung Siapkan Pemisahan BPKPD",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdF9JX1pVU3A3bWpoTG9wTDY3dHFkNmEyY1p4MHZNSmQ4TUdKU1dnX0RfMENuZF9acTFsSVczcmMtSFozQnIxVHQwcC1nNXN5cFVWTXVaYWZpMUpPMnN4aHRXV2xnV0xpNi1WcFFfQlpIYUdsSnlaRWxzMTdyYVN1cl93RG52UFZUUkNTem8tNDBqLUZBZGlncVRGTXQ?oc=5",
+   "source": "investor.id",
+   "published": "2026-12-12T04:59:26.000Z",
+   "places": [
+    "penida"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 15,
+   "title": "TransNusa Offers Four Weekly Flights To Denpasar From KLIA",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWNzeFNBY1d5NVlBLVNhMDRhcGNvYnFzSnliRjZteUI2MDRVaWF4cFdGYTJBWkwwOFBHT3ljVVd5ZWtVREZteUQ3Y2NDc1FvaUdjR240QVJUbkhQa1dKd3g4NU80REozYkFDUkE3SXNzNUZMNXozOEJ0X2RiNDUxUnRUWVowdjROTEthWTZQcUlhZkNCbFJtR3dxWjZVTnpTSUZld1Rn?oc=5",
+   "source": "BusinessToday Malaysia",
+   "published": "2026-12-12T03:52:34.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 16,
+   "title": "Rizky Ridho Pastikan Persija Siap Bangkit Tundukkan Bali United",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmo2VjQ1Qml0TVh1R1VocVNYeGNxMTFhQlcxMGljUEZTbFlOaEI4ZXN2N0RuWEwzVDZ3dzRfc3lSaVNBUmUySmJjb292UHAtam41OXZMd0FJYzFpUFV2TnpFODAzVWFoRzdCTUpCWnNHUTgyMndJVk1HTmlRUDFEaVdES0pYb0RSY1VZSnZyRmJ3dkIxS3R4NzdZQmxudUw0RWVFcUxsOA?oc=5",
+   "source": "BeritaSatu.com",
+   "published": "2026-12-12T03:35:46.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 17,
+   "title": "Police Raid Boarding House in Legian, Arrest Two Men and Seize 14.55 Grams of Methamphetamine",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaTB1V0k1TFQ0ZGJWVnBJZnJQQWo4N3VnQmZpZU1nRnlNUC1wVmRFMEgzeTBwZ1U2UVZNRzc3a1lJLVg2LVJDanpOTm9nLTNlTUFRTzNtMGptMm1vTW1SbE16NlctdGwxSE5VQm5RdGQwM3ZSQlIzQnhqRVF1bGlsTTJFOURHZkxzeGNCVUE1bU5uVmtzY0MyM19qb2hZY2RZTUhFa1NGYXF2clJhZHhHQkp5aVJndkY3MFpF?oc=5",
+   "source": "BaliNews.id",
+   "published": "2026-12-12T03:11:04.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 18,
+   "title": "Ngurah Rai Airport Police Uncover Drug Case, Arrest Suspected Courier Carrying Marijuana and Methamphetamine",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkVPYjhrcE5iZVNwTzlRRXNwTGdCRXF5czlwRndYRF8yemdpT3M4T1cyOTJBSFcxR3FzU2ZiOHRkekdaZU5qbTF2bG9wd1NLT19Ja0NDNUVCRWh1cEVYRElWUHczcV9SRXViTzM2VVB6YXdNS2FPbXdEZlVrZlZRdUFDUzhBZktqWHZldHBQOU5CVENlQWhocjQwd2xiTHlTTk5JM0RwU05MLXFlRkhvX1ZVUnFfbEZNVmpaUG0zSHF1Zmc2SVRHQ3ZKZE1wdWFv?oc=5",
+   "source": "BaliNews.id",
+   "published": "2026-12-12T03:11:04.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 19,
+   "title": "Six Test Positive for Drugs as Bali Police Raid Nightlife Venues in Denpasar",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0VLb3F1NmVuaFJ4d1RnblVHWG05aDR6NW5DV083bkc1bWx6QjgxVU1oa084UkVZMEVxUEYwNDRPMkZMZWQ2R2h0U2V6eWx0eGZvSlBXY0RidTk4UXdIYUdIYjZWYXpUdC1iSWltLTZEN3hnT1c3SGZiajFaOHFRQ0N0N0JhckpINVJrc0FYX1JIc2R0NHdKNGhtb1c2SEpJQjVIUTQwRQ?oc=5",
+   "source": "BaliNews.id",
+   "published": "2026-12-12T02:39:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 20,
+   "title": "New Penang-Bali alliance targets business events growth",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYWgzWi1RSmRiQ2FabkU5UEZPWGRySUVBa1RkS0NLSUZwRkpwUjA5WGI4MVJyaThqbUdsX2hjVllRRGZTY2tWQVBqOXZUdjFvY0JJM2hIVU9DY1hiT292NGxyRFRnUzFHRnJsWnlVUU9jY2VnbmFQck5Rc1BEdThPaU1EZTdSRlF1SmVtTDl2QUx2MENJMk5lSzNxVUJCamFManhKV1VvTkZVWE1JNGx0ZXEzN1dmdFpyM2daVA?oc=5",
+   "source": "Meetings & Conventions Asia",
+   "published": "2026-12-12T02:06:37.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 21,
+   "title": "Indonesia Expands Tourism Beyond Bali With Direct Flights and ASEAN Partnerships",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRUJoYVl2VUk1eTRjUDhTYlpoSFNWeVkxNjMzN2dmRXlDbnlOVzVENF90YXhtRElXbXlIUnAzUUxXWnB6a1ZzWmR5RnNPV1VBZE9leExveFlQS3VBWUVva1ZCSHRvdTRrZGNTOTFJd0M4MFFwSERpa2p4MTFnamRES1NwcW9YTENTbVo3bDhHbVlSNW12emItbHBQQnB5Q2xQNDBIZ2pkamJDcWtUd2xnTGpMMVI0OHczTjhKM2tmamYydHRoOUpkd3RNZUM3Q1RNcjRabg?oc=5",
+   "source": "Travel And Tour World",
+   "published": "2026-12-12T01:01:09.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 22,
+   "title": "Penang, Bali to pitch together for events",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVRfT0FWSUN1dk5ZT0NrZFFnSHNhVFBoY2F1SURMcEtIWlFhSS1JeUhzeVZTelprUHlUSGEzSVNvbHZEWk9OUVJpaFpUMHpUU2FaVDdFemZfQ2YwVXpMUTIzUUZBZzM0N29nU1pzT0FPaWlOcmxpeEkwOXFrMzljU19HdDNldmF6Z3VNdFJtbVpXOE1DYWdGZFFyWQ?oc=5",
+   "source": "The Star",
+   "published": "2026-12-12T00:24:35.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 23,
+   "title": "How deep is your love? 15m for Singaporean who proposes underwater in Bali, Singapore News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBabUZMeVdMN2hiQi1FNjVFLXlvR1JFWHM0TC1sRmc4bnJvZWVaRWNTLVRIdlpobHBCbDlFdGNVc3YxaUlIRHA2MV9tWDVqLVFGeTNjaVdCX0FoT2JrSVlfMXQ5clJ2Wk5JT0gtdzdLUk5SdzhCckJXMXR3?oc=5",
+   "source": "AsiaOne.com",
+   "published": "2026-12-11T23:30:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 24,
+   "title": "Island wants Aussies, refuses to be next Bali",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSXJ2VERvcUI0cWdITV9FQzZtTXZ5Mzh3Y21fM2J0ZEYxNU5vZ0pqVW9SZHZWT0VUdGhzMU9IUHkyOHg1dVJ0dG85UGR3UVAwZDR6SVhETWcwckFYaE9zaGphOVZyUWhYZ3pCcEgzS0NiU2JfR1pnWUVkTVF5ZzV4M3ZzUEZVWUhKc2FNLVJCZjhaQ1hCeGVMVV84MWVyRVUtbkVKejFLb21Sbk1LNTY3Rm00X2NZZ2tLazZaQURhUVVPcmZNOHVKOENSSEVpbDZWZlFGaUZHcmRfekVZb3VyV0JGcmRwb3AyRmRhNNIB8gFBVV95cUxPUjg2UEx0bUpxUFV1RENvWWVCTFdQdUVoUUNHSmRETWlzVmQwSGhwbDFiUG42QkI1dGxtMGk5NzBjUzJ1TGpXVTlqWnpfam9iRWg3ekJjd1FfTzNxRXNxUXdWbWhsQW9sR2Z6VGxsUnhNalZDdERwWVI2VWJWeGFHRWV2TlBFX1NSeHd4YUZKdWc3ZWZVMDVvWF9VaDNDZHhvMHo4WjM4NmNJRTMxS3kyOGZ4dXdFOFBtMDlTVzZ6a1V0bFlza0VkUUxaYTFMNlRGdk53VVZUazFnZjBXbDBObmtVOTJKeVZ5OTRndmkxVWl1Zw?oc=5",
+   "source": "News.com.au",
+   "published": "2026-12-11T23:19:39.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 25,
+   "title": "Amoke Foundation empowers 1,200 beneficiaries at 31st Kuta End-of-Year Project",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXRUek9yTHRWQ1Fpd281T3lBS2ZQUldrdDAwUmFwa0hqdG5XSEgwRk13TDZBTUx5T1NBcnBRSWc5VGZTb01TTGFzd1NEVDdlVHBlQ25oN3VNNGY1YUVSWnhERWdyTmFzMWpPbmFjQWltWG9ZUUFLZE5JMnJWcjM2TkFXMEZoNFd1T0hEa25sT2c4WXRBUGtJVlI4NlZURHNZbUlnWldySE03ZVU?oc=5",
+   "source": "City People Magazine",
+   "published": "2026-12-11T20:04:28.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 26,
+   "title": "Noszály Sándor says he lives with 3 women in Bali after selling Hungary home",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mQU4tS1JrN2NZZ01CWEdfZW9uZmJQMDRzTzByMHdHYmpHOThuSFpYSnE5LVZRckp5dmlTQ1JNT0dDM3F2b3h2TUdibXEwY2s?oc=5",
+   "source": "懂球帝",
+   "published": "2026-12-11T20:02:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 27,
+   "title": "Persija host Bali United in Super League week 14 after slipping to third",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KcUpONGU0TFNqSlhMZ25DMHh6ck1zcTFSRzhYdU9XbElFU1dkOTdpRUNoQjU3ZmFOalFNeFA1RUJzN1R1d0RadnJTcFlnaVk?oc=5",
+   "source": "懂球帝",
+   "published": "2026-12-11T19:17:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 28,
+   "title": "Ex-Miss Scotland flaunts life in Bali after racially abusing & BITING bouncer",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPODRTWUFickNvVUdmVVRBYUNyVDg4Q0R2OFdmRk40dlF2OGtDUnk3aHF1QzBwV1V1dHJ1Q2dzelllaW5PMjBsRnFJY2FDZDdYcm05aGZIMENGQWgyMmVvcXZRWlMxbzFISUlTbHhORGVWa3JhTDR3N0stTzdCNE1RWmlaOExVSEpFNUVWYVhwMUxTUXpNNEwyX21WTFpqOG92cy1sRHRHQ0E5Tm4x?oc=5",
+   "source": "The Scottish Sun",
+   "published": "2026-12-11T18:58:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 29,
+   "title": "Young man injured by settlers bullet in Sanur and dozens of young men detained south of Jenin - Sada News Agency",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LbTVvSjJBYWVZLUVxczVWNFljNktFYkFkMjFCd0I4Z3FMWDhRQlgweE1BekNrWnVOUFZIV2l0cTBscEdTbW50Tmo5U1Bzd0cwcUF0ZUNR?oc=5",
+   "source": "وكالة صدى نيوز",
+   "published": "2026-12-11T18:35:18.000Z",
+   "places": [
+    "penida"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 30,
+   "title": "Weak mag. 2.7 earthquake - Bali Sea, 13 km northwest of Pulau Panjang Island, West Nusa Tenggara, Indonesia, on Saturday, Dec 12, 2026, at 01:39 am (GMT +8)",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbmxwVHNadzJkVHBHdlFySkdmbW1nc0lVLTZWdkkxYUpIMlM2ZGhPVHBWYzh6ODZRTTItQWN4WkdYNHNwcHA5RGNXbDY2QkNUMzFXRHRTYXN0NUg4cmxTQ044YVU1VThLMEJpMC1BanZwVHBkNUwxMTBXRHZYN09XUFVJRUdmTlZNTWttVVFscXFKQ0tEakp1Z3k5Vm12OEkxeVFvQU44U2hZTXU1YzF3MmE1TFM3OXM?oc=5",
+   "source": "Volcano Discovery",
+   "published": "2026-12-11T18:13:11.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": true,
+   "kind": "news",
+   "detail": "News report: check BMKG / MAGMA for the current official status"
+  },
+  {
+   "id": 31,
+   "title": "M2.7 earthquake strikes near Labuan Lombok, Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPejJSX3ZPc1k2eU9kQlY1ZVM2LWJCLW1aQmhPby0tSEV2bm9NY2RtcXd6aG53VGN3QVVGOEJGUDRTWkRBWkh1ZV9qdTEzRjkzRUlhS25GbkNNRWVlcHp6ZklQODM1WkF6RVYyaVBrSjFoR19KblNZWUZnUWl0UUFqUkdLd1lpTHJMNVB4VGo2S3djb3o5SGtoNw?oc=5",
+   "source": "cedarnews.net",
+   "published": "2026-12-11T18:10:59.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": true,
+   "kind": "news",
+   "detail": "News report: check BMKG / MAGMA for the current official status"
+  },
+  {
+   "id": 32,
+   "title": "Bali in Motion – A Breathtaking Road from Munduk to Ubud, Indonesia (TIMELAPSE)",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0yRjIwdEpFVUFxSHJtR2lwcHJ0bGY0aHhOQ1lybU1aNXZFeVFPUE5GNFZ4MndRazhfcTBnYzk4YnB0UQ?oc=5",
+   "source": "YouTube",
+   "published": "2026-12-11T16:30:20.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 33,
+   "title": "Red Ruby Just Turned Nine on Seminyak's Jalan Petitenget",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VcjdEQndzeGxzLTk3MkVhWDRSRGIxMlQxTzN2QzhyUjJNcjZJVmhud0Q2ODBPV1RyajRyOUR5Zk1oU1JMZ0o4N0FRckU2NnZOcUxoYVNKYk5kV0hBR0pZbWhtRHJKQ3dhV2VLTGxUbVV2aTNXNUE?oc=5",
+   "source": "Loopliner",
+   "published": "2026-12-11T14:33:00.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 34,
+   "title": "Indie App Spotlight: Kuta calls every treadmill speed and incline",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45eVZNM0libDBuNV94azV1Tl85VDE2N3Y0dG9GNllQS0pWc1FOQ3hXVkpubzBmN1lQUDhiRXg0RW85Mlk4UU1NbW9ZZTlJWDE2RkZVTzQ4SWpDVmxzbTliZ3E4MTFlTnYzVlVIYnp4T0I1c3JOTHRibHhB?oc=5",
+   "source": "the5krunner",
+   "published": "2026-12-11T14:07:01.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 35,
+   "title": "THE LAGUNA BALI CELEBRATES 35 YEARS AS AN ICONIC DESTINATION",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdEpTd0lCX0M2YUNQWDFxMFlXS3Ffby1NUTY0dmtERGYta096ekpZNm9RUjhzTVBFMkhEVjFMWjB3YVRicFlod2daR3BFQi0tYmpvWkdZWWg4dWpEZHRmRTZnNVdLUXZlNklRZU9ibzhySE1xdk1CbTZOMGhFOHBLdjF4RU8tUUJOVUZoMEZOdEVfUlJNZTRvQXl3aTRnNElMOEIxVmlUdlBKMkJPcVE?oc=5",
+   "source": "Breaking Travel News",
+   "published": "2026-12-11T02:17:42.000Z",
+   "places": [
+    "penida"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 36,
+   "title": "Fine Dining in Seminyak, Bali: A Seafood Experience Amid the Rice Fields at Sardine",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdjg5bGNNZDc4X0pEQzA4MHNVYVNwUFg5Mlp2Q3dYNXFCaDNpTlpqcUxoWGk1SE10aTdHalUtck5uNGExSlhOSmpwQ0hDT1V2YnBURWFNbDk5RW1NWkJBZWQxNkZCSllQQnctQnNhdXVrcEhFVFZ0d1AwRlVDWk5hX2JIX1RfN1RvUkVTWmpSOW1IZzd0THpMSlMwcGk4bDk1MkE4VmtIRW1rMGx6WXJvNE1KcjduM0JrMkd3aE10LTVweHFubmJEc0o5RFo?oc=5",
+   "source": "Luxury Travel Magazine",
+   "published": "2026-12-11T02:00:12.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 37,
+   "title": "Where to Eat Dinner in Bali: Discover Fine Dining at Akar Ubud",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUEtpMFNIeGN2bEVIcVpJQ2dzcWU2NVR0ZWlES0FtWmduUWtVdVlOVlNtMGgteXNKSXQwRzVvaEs2cDVWbWVhQmtzejFxaEJFX2xvcGp2UVd6WU13TldldGRVTlFxYkJObWNkQ2F0WVNHQzl3R3p0Y01PMjNkeDh6Wl8yaUlVZDItSVNGM0lqb21LdDdwU1NicUdyeVMwRExTXy1UTmFTaTFSa0ZCV1ltNUJ3?oc=5",
+   "source": "Luxury Travel Magazine",
+   "published": "2026-12-11T02:00:12.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 38,
+   "title": "Discovering a New Approach to Villa Living and Wellness in Bali at K Club Ubud",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT1Y3SlNERm5SNmtfOTY4ZGdZeDdtNFE4NDVvaGRWS0NqMU1uT0hhbGVEbUs0MEtKOVU4Q0dxNTN1SndPeDB0MTlpbWk5Um9jaTN0UG82QVc0bjVMZWEtN0JpUFJxSDRodFZ3WmtwTm1qandrRDRWZ0Z0S1lZWldYT2ZCNEhxaEI4WDRYV1BiYUxVV2J0THltdVBzOHUtRkJTTmxhLXFnQlZlZ3ZxX2RCdERYWHZhS00ycTBsbmJJOE5Uckd5R0lIRA?oc=5",
+   "source": "Luxury Travel Magazine",
+   "published": "2026-12-10T22:24:22.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 39,
+   "title": "ITB takes Nusa Penida ocean current power study into the water",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeDRMdHZQV2d1U2szVUNkS0tKdGRjTWkwckZlRkZwRmpSSmZob0U1MjNnWHNNalhTdmxkMld0NjJqVlVTWXpQOEVNSTVDQk5uRVo4SV9EdTU1Zmh1aU4zbnRHV3pnbjRpY3RsSlRwa2EwTXdTdmduSGRhenB1Z0ZjaWVYbnllMVpWc296T2NaaXFyQUUyVXFZSGpwWHhWQ2J5WWJNdQ?oc=5",
+   "source": "Petromindo",
+   "published": "2026-12-10T15:21:23.000Z",
+   "places": [
+    "penida"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 40,
+   "title": "Skip Ubud’s traffic jams for the quiet Bali valley where Kiwis built a sanctuary",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaHc1ZXNkdVhLWFBIb0pNRjlLWUZrT2FVZzJUWEJuWENxLVFaMmdIaXBrVjl4d3AySTA4SEIxMUo0NDBrX3AzbklHeTZlQ3phRldFbkJoN29Pd3pFNEpnTThmU1V5b0JkMUhKd0NSdnBoa0NBeHFXOVd3M2lCdmdiOFpmdHp5bVM4Q2xxQVhFbHhlcWZsbENDaTRmTnZtSEY1WmdRTTNESnQ5dkdNNGtr?oc=5",
+   "source": "Stuff",
+   "published": "2026-12-10T15:00:00.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 41,
+   "title": "M3.6 earthquake: Pusat gempa berada di laut 19 km barat laut Lombok Barat (felt: III Kota Mataram , III Kab. Lombok Barat, II Kab. Lombok Tengah)",
+   "link": "https://www.bmkg.go.id/gempabumi/gempabumi-dirasakan",
+   "source": "BMKG (Indonesian earthquake agency)",
+   "published": "2026-12-10T10:53:29.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": true,
+   "kind": "quake",
+   "detail": "Depth 7 km"
+  },
+  {
+   "id": 42,
+   "title": "Christmas and New Year’s Eve Dinners at Bee Café Overlooking Ubud’s Rice Fields",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaTZweGlHRVdzZVN2Nkt3ejhvWnFpQWdHd1ItN0Y1ajhidWd3MW9IVUVpUHZPLVdNTjRhYWxJTGRCa1J6Zi1sSTBnUk1ZS09paERuLWdtWGFJQ0tsMkFzOEtpaUhEVWYxdVM1OGItWE9Dak44dG5HVkN1Ym12RDY5cGwtOS13bHpicHNkRGNYMEtGcTVvRmp5aW9nZGI3bmY4NUlEN1p3cmVtcklYaUtDeEpPSTY3Zw?oc=5",
+   "source": "Bali.com",
+   "published": "2026-12-10T07:27:53.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 43,
+   "title": "Summer escapes: COMO Uma Ubud and COMO Shambhala Estate",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTkVta012dDBFNDdmUlVTb1ltTTkyVllTRl81X2dMSWtBcVJjT0N3NmxVZE1neWwxWXNlWWZIVTV1dXVaYUM1R25sTU04dmktUDR1Z0d6QWIxMmU1MUprZ0xzUnpMUkI5T3pUMkFCb2pGMEFBOVpZT2dlVV9rUXkyZndGeGxvOThsbU9z?oc=5",
+   "source": "travelweekly.com.au",
+   "published": "2026-12-09T22:50:51.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 44,
+   "title": "Light mag. 3.6 earthquake - 27 km north of Selong, Kabupaten Lombok Timur, West Nusa Tenggara, Indonesia, on Tuesday, Dec 8, 2026, at 05:57 pm (GMT +0)",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVI3TXJuS0w4X1JBS0ljOFpLV19YV0h1c1Jwb1FaRFRUakdUSmthZmgzUHdQRlVxS0lObGYxeDVfZHRDdEdoRXViazluaDJWSi1nNHZlSVBjcTlrZFprYzg0UmVoQ19DWXF0cXZBdGpTT051UzBqeHRIMWoxcWtjeUZOTEI5SDhsdkxPMXBTR2hpRkQ3V3VHd0JjRkQybzdpVHo3a3hUenE4RHRnZG9acGF3aVJsZw?oc=5",
+   "source": "Volcano Discovery",
+   "published": "2026-12-08T21:17:46.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": true,
+   "kind": "news",
+   "detail": "News report: check BMKG / MAGMA for the current official status"
+  },
+  {
+   "id": 45,
+   "title": "Mag. 2.1 quake - Bali Sea, 46 km north of Selong, Indonesia, on Tuesday, Dec 8, 2026, at 05:32 pm (GMT +8) - just now",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2xLcWVBMG04Q0ZkRDZUazhYT0c3SEd4LW14Z1pQaHdlQmI4aUxWSVprbXhiQzFoUUdFVGZqWkZtX3ktOGxVQVNNM2liOHV2bEVfQTUtZVpQRWpZUXd5OXNpcTd2dlFuUnM2RmdfQzRkQ19wY0NubDltYnh2a05FcDJzMkxqTVhaZ0JuTWhNSVpUYkFSa3Z4S3lpZnlwUXpUeG1wYTZhWWptWWFWNkVxbVJBZVJpQQ?oc=5",
+   "source": "Volcano Discovery",
+   "published": "2026-12-08T09:48:17.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news",
+   "detail": "News report: check BMKG / MAGMA for the current official status"
+  },
+  {
+   "id": 46,
+   "title": "Major Rescue Operation at Sea: Ferry Accident Between Bali and Lombok",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOGczdUlzVTF3bHVFQkZnNDRKUk9kMWRfcXBqQlVfMHBPdGhpREpxdXoxWGVtTkRsb2dNeEdUOGxfVk9acG5ZQlVsUERtMHBnakpCbEtqV2pERTU2SHN1cDR4dzlXRzg0Zmthc1Bibmd1VU1kcjJ4S2t1Ymt4N2tVYjE0TFo4aWxuVGhfWDNWeVk5ZldfYWlYTkE1QmtMZVkyS000V2Y2cU5Ja1N6Nmk4?oc=5",
+   "source": "blue News",
+   "published": "2026-12-08T07:51:00.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 47,
+   "title": "M5.3 earthquake: 31 km BaratLaut PULAUPANJANG-NTB",
+   "link": "https://www.bmkg.go.id/gempabumi/gempabumi-dirasakan",
+   "source": "BMKG (Indonesian earthquake agency)",
+   "published": "2026-12-08T01:03:46.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": true,
+   "kind": "quake",
+   "detail": "Depth 10 km · Tidak berpotensi tsunami"
+  },
+  {
+   "id": 48,
+   "title": "Mozaic Celebrates 25 Years with a Festive Full-House Evening in Ubud",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaDJFVVAzUUlaYVV1eHg2eWJNY3Vob0lJZzZieFdLeElEVjR5VlIxQTZRa0VfQ0VGOVo3eFE4SkVzZ2Jqam5zYm52YUhkOEhsZ1M4dEE2QUFLdFBlTzJoaVBkYWFXYi0yZVlFZEtBeTJXUTB3azFQam4xVkZxODlSam5wUEYyRlFRcndjd3RGaHBfbTdYUzRWbjdsdnNtOVNuTEZSamZBUFc2UQ?oc=5",
+   "source": "Bali.com",
+   "published": "2026-12-07T08:00:00.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 49,
+   "title": "This Week in Luxury: Rolls-Royce Motor Cars sees beauty in paper, Kimpton Suntaya Bali Ubud opens, Prada Group reveals new identity and more",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zLWtrTVNxTjJWZXVBQ1dSaTlhUUtOTENlaExueFZiR2JTUkp4a0tvNG5hZ0xiZUsySW16TGw4NFpwTDFLS1A4Z0NPdDRmMDA1c3FpeQ?oc=5",
+   "source": "Robb Report Singapore",
+   "published": "2026-12-06T23:42:46.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 50,
+   "title": "Bangkalan Earthquake Felt in Bali, BMKG Confirms No Tsunami Potential",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vQjhCQ1BPWU0ybjV1OThKUkUwZlNZUEhYY3NWdU5qWlBCaW96dXVlMHNlRDlyNzhCeUs1ak9DZ1FCekxiX1RXT2xDb3lSNVM3eEN2dkNiVzItZnZiVGNyNlNXZFp4N2JtdVNmNXhGTGNPOWM?oc=5",
+   "source": "Aktualita.co",
+   "published": "2026-12-06T13:08:38.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news",
+   "detail": "News report: check BMKG / MAGMA for the current official status"
+  },
+  {
+   "id": 51,
+   "title": "Weak mag. 2.9 earthquake - Kabupaten Bangli, 25 km north of Ubud, Indonesia, on Sunday, Dec 6, 2026, at 12:35 am (GMT +0)",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLTJzN01yMG1zQnd3YlZxZVFNYTJPVXUydUFXODJfaE00bGFWaDlHdVJZOXhLeFFrUnduN1JXZXdzZ0ZQOEM1aGdDSmkxclhzQWFIZUlrdjRmdjVNaFZEZHgtTU81RlVBNjlZcXpnZ1FhVWpmbE1HdnlrSzZSWnlNUndrWmlvWXB6X0R6eTRPVWJ6SjhCM0t0WVYtOVNMWmRDVHJVeGJicjVYb0pmTXhNNmpn?oc=5",
+   "source": "Volcano Discovery",
+   "published": "2026-12-06T12:28:28.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": true,
+   "kind": "news",
+   "detail": "News report: check BMKG / MAGMA for the current official status"
+  }
+ ]
+}

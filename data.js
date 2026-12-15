@@ -31,7 +31,7 @@ const TRIP = {
   days: [
     {
       day: 1, date: "Fri, Dec 18", base: "Seminyak",
-      title: "Touchdown & Tanah Lot sunset",
+      title: "Touchdown, Tanah Lot & Finns",
       photos: [
         { url: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=70", caption: "Welcome to Bali" },
         { url: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=70", caption: "Sunset by the sea" }
@@ -41,10 +41,10 @@ const TRIP = {
         ["10:15 AM - 12:00 PM", "Arrival formalities at {{✈️ Ngurah Rai International Airport}}", "Clear immigration with e-VoA (B213), scan the customs QR code from the All Indonesia Arrival Card, show the Bali Tourist Levy voucher, and collect bags."],
         ["12:00 PM - 01:15 PM", "Private car transfer: DPS Airport to Seminyak hotel", "Settle in, unpack, freshen up, and take a quick rest after the overnight flight."],
         ["03:15 PM - 06:45 PM", "Sunset at {{🌊 Tanah Lot|Tanah Lot Temple}} sea temple", "Private drive from Seminyak to Tanah Lot (17.9 km, ~1 hour 14 minutes). Explore the coastal cliffs and watch the sun set directly behind the offshore rock shrine."],
-        ["07:30 PM - 09:30 PM", "Welcome dinner along {{🍽️ Jalan Kayu Aya (Eat Street)|Jalan Kayu Aya Seminyak}}", "Dine at a casual upscale Indonesian restaurant in central Seminyak."]
+        ["07:30 PM - Late", "Welcome night at {{🏖️ Finns Beach Club|Finns Beach Club Canggu}}", "Drive from Tanah Lot to Finns in Berawa, Canggu (~13 km, ~35–45 minutes). Dinner, drinks and DJs at Bali's biggest beach club. This is the only free evening for Finns: Dec 19 is the Uluwatu Kecak fire dance and Dec 20 is the early Nusa Penida trip. Not keen on Tanah Lot? Skip it and head straight to Finns for the afternoon and sunset."]
       ],
-      tip: "Tanah Lot is one of Bali's busiest sunset spots, and Christmas-week traffic on the way back is slow. Leave Seminyak by 3:15 PM. Visitors can't enter the rock shrine itself, and at high tide you can't walk across to it.",
-      extras: "Late night: {{🎉 La Favela|La Favela Seminyak}} (till ~3 AM) or {{🌮 Motel Mexicola|Motel Mexicola Seminyak}}."
+      tip: "Tanah Lot is one of Bali's busiest sunset spots, and Christmas-week traffic on the way back is slow. Leave Seminyak by 3:15 PM. Visitors can't enter the rock shrine itself, and at high tide you can't walk across to it. Finns gets packed in Christmas week: reserve a table or daybed (they come with a minimum spend) and keep the driver for the ride back to Seminyak (~20–30 minutes).",
+      extras: "Quieter option: dinner along {{🍽️ Jalan Kayu Aya (Eat Street)|Jalan Kayu Aya Seminyak}} instead of Finns. Still going after Finns? {{🎉 La Favela|La Favela Seminyak}} runs till ~3 AM."
     },
     {
       day: 2, date: "Sat, Dec 19", base: "Seminyak",
@@ -60,8 +60,8 @@ const TRIP = {
         ["03:00 PM - 07:30 PM", "{{🛕 Uluwatu Temple}} & Kecak fire dance", "Drive south to the Bukit Peninsula (25.6 km, ~1 hour 10 minutes). Explore Uluwatu Temple on its 70-metre sea cliffs, then watch the Kecak fire dance at 06:00 PM in the open-air cliffside amphitheatre at sunset."],
         ["08:00 PM - 09:30 PM", "Seafood dinner on the sand at {{🐟 Jimbaran Bay|Jimbaran Bay seafood restaurants}}", "Candlelit fresh grilled fish served right on the beach with gentle waves lapping at your feet."]
       ],
-      tip: "Kecak seats sell out in Christmas week, so get tickets early or arrive by ~5 PM. Uluwatu's monkeys snatch sunglasses, hats and phones; keep them in a bag. Sarongs are provided at the gate. Pack a small daypack tonight for Nusa Penida (swimwear, towel, sunscreen, cash, power bank, motion-sickness tablets): the car leaves at 6:30 AM.",
-      extras: "Instead of surfing: {{🏖️ Finns Beach Club|Finns Beach Club Canggu}} (~15 min away)."
+      tip: "The Kecak fire dance is booked for 6:00 PM: arrive by ~5:15 PM to get good seats. Uluwatu's monkeys snatch sunglasses, hats and phones; keep them in a bag. Sarongs are provided at the gate. Pack a small daypack tonight for Nusa Penida (swimwear, towel, sunscreen, cash, power bank, motion-sickness tablets): the car leaves at 6:30 AM.",
+      extras: null
     },
     {
       day: 3, date: "Sun, Dec 20", base: "Seminyak",
@@ -215,7 +215,7 @@ const TRIP = {
           { name: "Ku De Ta", q: "Ku De Ta Seminyak", tag: "Sunset", text: "Classic beachfront sunset spot with relaxed music and cocktails." },
           { name: "La Favela", q: "La Favela Seminyak", tag: "Late (till ~3 AM)", text: "Seminyak's best-known late club: jungle-style rooms, disco and hip-hop." },
           { name: "Motel Mexicola", q: "Motel Mexicola Seminyak", tag: "Dinner → party", text: "Mexican cantina where dinner turns into dancing on tables." },
-          { name: "Finns Beach Club", q: "Finns Beach Club Canggu", tag: "Day & sunset", text: "Huge beach club in Canggu, ~15–20 min away. Pools, bars, festival feel." }
+          { name: "Finns Beach Club", q: "Finns Beach Club Canggu", tag: "Plan: Fri, Dec 18", text: "Huge beach club in Canggu, ~15–20 min away. Pools, bars, festival feel. The only free evening for it: Dec 19 is the Kecak dance and Dec 20 the early Nusa Penida trip." }
         ]
       },
       {
@@ -414,7 +414,7 @@ const TRIP = {
     { icon: "📄", title: "e-VoA (visa)", text: "Apply online on the official Indonesian immigration site (evisa.imigrasi.go.id) before flying: IDR 500,000 (~₹2,650) per person. Some reports mention a fee rise, so check the portal." },
     { icon: "📱", title: "All Indonesia Arrival Card", text: "Fill in online within 72 hours before landing. It replaced the old customs (e-CD) and health forms; you scan its QR on arrival." },
     { icon: "🌴", title: "Bali Tourist Levy", text: "IDR 150,000 per person via the official Love Bali site. Keep the QR voucher on your phone." },
-    { icon: "📅", title: "Book early (Christmas week)", text: "Fast boats for Dec 20, 21 and 24, Manta Dive for Dec 22, Uluwatu Kecak tickets, private drivers for every transfer, and the Dec 24 / Dec 25 dinners in Ubud." },
+    { icon: "📅", title: "Book early (Christmas week)", text: "Fast boats for Dec 20, 21 and 24, Manta Dive for Dec 22, a Finns Beach Club table for Dec 18, private drivers for every transfer, and the Dec 24 / Dec 25 dinners in Ubud." },
     { icon: "💵", title: "Cash", text: "Carry rupiah for Nusa Penida and Gili T (few ATMs, high fees). Cards work in Seminyak and Ubud." },
     { icon: "🌧️", title: "December = rainy season", text: "Short, heavy afternoon showers and choppier seas. Pack a light rain jacket and a dry bag; boats can be delayed." },
     { icon: "💊", title: "Health kit", text: "Motion-sickness tablets (3 boat days), mosquito repellent, ORS sachets, reef-safe sunscreen. Drink only bottled or filtered water." },

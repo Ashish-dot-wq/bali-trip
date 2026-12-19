@@ -1,0 +1,936 @@
+{
+ "updated": "2026-12-19T12:44:09.423Z",
+ "sources": 9,
+ "alerts": 19,
+ "feeds": {
+  "goa": 90,
+  "alerts-goa": 28,
+  "north": 52,
+  "panaji": 36,
+  "south": 38,
+  "gokarna": 11,
+  "alerts-uk": 8,
+  "route": 27,
+  "airport": 40
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Goa Liberation Day Special: 5 Memorable Films Set in Goa",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UTVRmbDdNeHRfMWNxV204TkJ1WHZXd3F1ZHV5WTBIWGcxMzVOOXpnU01TMHRwaW9TSERTUTJMMkY5aEFCMnI1VnVjRF9RZjE5M1lfSFdYR1FFX09DSVhOdDNhRXRRWkRrakZYNzhOQmtfYU1oMmNUdmF4TQ?oc=5",
+   "source": "Digital Studio India",
+   "published": "2026-12-19T11:47:18.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 2,
+   "title": "Goa aims to provide AI training to 50,000 youth in coming year: Khaunte",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1hZDNPb3JObE94TTJ1SklhQm5mOUMxajZ2eWlkNWpIV2k0dy13OHJuT2Ezam44aGpKSDhN?oc=5",
+   "source": "Howl.link",
+   "published": "2026-12-19T11:32:59.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 3,
+   "title": "Goa’s Tourism Paradise Cannot Become a Hunting Ground for Tourists",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN214UXBwZ3RmaFUwSk93TXB1U1NnSFkteGV5Ty1QZ3JWUFYtcy1RM2hwUUlMdlcwR1RYTEdHcUN4YkZZTlY4V3o5Y01DbE9xa2NpRnMzOGY2dHl6dXF4bmhGYmtDTGlVMlY4UTZsTEtCREJ2NVBacU8xaEVfR1lzU0p0dUZLRTV1NFczU05feG5wU1ZV?oc=5",
+   "source": "Goemkarponn",
+   "published": "2026-12-19T11:30:17.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 4,
+   "title": "Sawant Leads 65th Goa Liberation Day Celebrations, Pushes ‘Viksit Goa’ Vision",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNFI3dVdUcGEzOFo2Z2kwZC1oWmdVYlpBWS1USkdEUkhXUklmbDlZNTFaV19LeklfYm1WcE5vZUJTSG84MGotSWxHbUlhSFU2YjVxTzVtcHBsSDYya19FYzhRYnNXTnRuUTJtcERJRkQ0Y3Z2SDg3aWhKT2VSdzdCY0QzQlV1cW00eExHZ0FvTUJDMVFDbEk1V05WX3NEOGlIck56VUtPRC1fTkhLbzg3Vw?oc=5",
+   "source": "Oherald",
+   "published": "2026-12-19T11:25:41.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 5,
+   "title": "Sawant Signals Continued Leadership After Goa Liberation Day Address",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3ItT2tCbndadS1EeWdoLWZlWWdpNlkzYWVBWGdGdkwzeWdkQ1U1UjFzWWFVVVhLVkMyRlVpeDVjT3h0TjhqMHRQUUh1UEZuemVTSFBoeEZUUzZ6ajBlbDBqeEtZcW4wSnYteVZ0LUhaeXNNVlhhSEczcUJXN0J2UWlobEZIbnJhbGtmQzBnOGxmM2dENjFvN1JUbWZOcVlzOFFoanRpTjY?oc=5",
+   "source": "Oherald",
+   "published": "2026-12-19T11:22:28.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 6,
+   "title": "Goa: Rahul Gandhi Arrives At Mopa Airport #Gallery",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOenluX1ZRTG5XSXZSSVluTVFOcjdUUFR3akpSeUthcWJCR1V0b3U5TXpMaUNVSERVcWlybTZCT1FOZXdvcWUtRjlFbGpVUnV6Z1NYQUw0dmlfX3pSSDVQU2VqTXIzUUpxUWdwRXhpUlhpTnhmNFM4THFtUnhrVjhLVmotaFRza1dIakJGa0NOaGPSAZABQVVfeXFMTnp5bl9WUUxuV0l2UklZbk1RTnI3VFBUd2pKUnlLYXFiQkdVdG91OU16TGlDVUhEVXFpcm02Qk9RTmV3b3FlLUY5RWxqVVJ1emdTWEFMNHZpX196Ukg1UFNlak1yM1FKcVFncEV4aVJYaU54ZjRTOExxbVJ4a1Y4S1ZqLWhUc2tXSGpCRmtDTmhj?oc=5",
+   "source": "Social News XYZ",
+   "published": "2026-12-19T11:01:51.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 7,
+   "title": "Tourist bus carrying school students overturns near Honnavar, several injured",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWFJqUGpTMmFONXYzR3Z0ci1Yc3lic2pmTkFOWVFTdzI3dVhCZ1hrZzhTbVE0azVqYkQ3dnBRa29YWWpncE9oT3NETnVZT0k2V3lfZ0VRYy1EQ1VDN20yRlIyaUV5RDFIMmtnZ21hZDZuOEtsLVBLTVRVaTVNdXZqLUpPSmRFYXlzZzlzY0laT0VkbERLaGJqMjc3ZVJzYXJHbFlFNDZBc05ya2RnSjFpTW9JWTBNZjFwMDhGb1NlOHM?oc=5",
+   "source": "Udayavani",
+   "published": "2026-12-19T10:29:31.000Z",
+   "places": [
+    "gokarna"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 8,
+   "title": "Before Goa was freed in 1961, a secret radio station took on Portugal",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORjhqNUdyUmg5LXFjSDFTbDMyUUxFWm1wQnNoMGhUaExpTk1jNndPbExBU3pjM1dmTUpPWE9kemtZalV1cFAtWHQ5d1piSFJZc2VoSk95NkVpOTR6Z0gzWGJUei16RUp0bVpzekpBSFB1cWdvZnk2SWQwYkVEaVByZGpmd1l5RjQxWDlYYVJrS0JWR0lKMk8xbFN1ODZnV2tiVFJFWV9POVpmUmZIQW9jUXJ1Qkh4Zm41Tk0wUEFfYTNpR1FMVFdPaUtTRzNIZkdqakHSAdcBQVVfeXFMT1dBUVBBMkdHUkl5bHJocDU5aWwzRTZQMC1FenJUYkdUUWktQzFGX3dFanZ6WkNnTVVQRWxSazNsT1VvR3BYOHhtSnlDeG1MQTd2R01kaVVmZENjZmZuQmRJV3dOY1AzeTQ0Q05VRjRDX1U2SHIxTU96VEZ4ZG55VmtrWnFQQ2s0ckl3T0o3MUN5aHR2ektUVzgzZ21BdS1EbW5oRVJDVzN0U3JiM0tITk5fbVlkNGNqdDhjZnlFLUQ1VjI1ODlxZ3B4S2pkWG91OWdVcU9GdDQ?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-19T10:28:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 9,
+   "title": "Bajaj Pulsar 125 price in Hubli - December 2026 on road price of Pulsar 125 in Hubli",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VNmJBb0FSeFhjcGVCWVZMNDZwOVJVRlNmaDl4ak9ieFpfUVVzWDNSa0Ewd05Zak1iTmR2Ylg0bmZpOS1YaGxNdnM0bjd0OEoxdXk1WS1EeXJzS2lWekFUVXRvd1Y4YzBvT2hXS216VVc?oc=5",
+   "source": "BikeWale",
+   "published": "2026-12-19T10:22:10.000Z",
+   "places": [
+    "route",
+    "panaji",
+    "north",
+    "south",
+    "gokarna"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 10,
+   "title": "A New Boutique Escape in Anjuna: Kamah Resort & Spa Goa Anjuna Joins Trademark Collection by Wyndham",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWlhnZGNBZ1J3ZHJIRTRrd3hZdkdoSDBSTEJkazEzNEdkbnBvZS1EeDh6Z293Ny1fZlpobFlUYTRCOTd4UTNJdWQzLVEwYThuMklJZXZ5eVI1eUpoZ2tENnZzYWhtem11UlpWOFJEaU1tRkZzVk1LY0lYd2JkUlpsT2p1el93LWp2d2sxZFVSeUtDbU1ORzRYcWNxUk5WdGptMkNHU1BUNTk0TzlyZW5XclZvbzhuNHdLY2FMVW1qanl6RDdETVE?oc=5",
+   "source": "Mena FN",
+   "published": "2026-12-19T10:21:35.000Z",
+   "places": [
+    "north"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 11,
+   "title": "Private sector employees in Goa to get job security: CM Sawant",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTEFkUnFYYWM2QU5hODdXZXQtTWtRZ3FyTFIzWDd1ZHlNek81TXlwcF9BaE96NTZwU1FEX0NzS1J4TjY1TWtjNjZUMVNpbHhUX2xUSzhrc1hoNlRjM1pRamVOcG45d2lOYWxhM1VNTTctWE13LWRGaFJHbkRrbUI4T0R1VHNoMG5YSHhfM0RBV1Q1bzJBTGNmWXEzRHhBRGtRRHd2YWJlMTJ2Zw?oc=5",
+   "source": "The Goan",
+   "published": "2026-12-19T10:18:47.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 12,
+   "title": "Goa Liberation Day - INSIGHTS IAS",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4RHhYSHVVYlpzb3QzTUlLNm1zZjIxZUZFQzIycTJOQXN1cU1aZlBTbUpVNDJMek5TQ0ZiOVJEeDcxWGVtbmdVYVVjdE5tWFBNb3JyRUwtcVVHUEJ3ZEdzcnpTS3N4TVJsS3RZMHVXNUFJQQ?oc=5",
+   "source": "INSIGHTS IAS",
+   "published": "2026-12-19T10:13:09.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 13,
+   "title": "Fire guts three shops at Candolim beach entrance, arson suspected",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4TXdrSFBGVzFBc1MzV2xhbTFrLWdKNXQxMDUwa3MyRmxFeEo2d091RVhSaWR5YUtxMnp3eG9kTjFCUXZ6bEFXS0ZlUTJRNS1pT1YxM20yeVNnUmlVRUw0M1M3TVg?oc=5",
+   "source": "Daijiworld",
+   "published": "2026-12-19T10:02:33.000Z",
+   "places": [
+    "north"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 14,
+   "title": "Goa govt targets secure employment for every youth by next Liberation Day: CM Sawant",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNVpWRTdsN0xLMnVlRXZkcGNtZG5USWpCRlpBWC1lNUtXSDg0M2FrZHRnTnFJNzVvQUdFRWhjVFUwYzRGYkR2bnBMS0RQWHZYa0YwUGV6WktyeGtSRkk5Y2pJSExPTkg5akJzQ05CVkNvNXg5emtNNjc4VVNUM3hscFB0Q21vLV9PUTVFSl9ucEZERWVHbkQ3RGFfWkJzbXQ3d01pTDRCVWJlV1ZuRWd6TG54LWRnMlc4d3U2WFd3dWdIMUNPeWRRUlpGcWp5NmZ2Q05GWGMyZTBkd2U0czRUb3VIR2Jfb29QLVhFNzlxTdIB7wFBVV95cUxQNVpWRTdsN0xLMnVlRXZkcGNtZG5USWpCRlpBWC1lNUtXSDg0M2FrZHRnTnFJNzVvQUdFRWhjVFUwYzRGYkR2bnBMS0RQWHZYa0YwUGV6WktyeGtSRkk5Y2pJSExPTkg5akJzQ05CVkNvNXg5emtNNjc4VVNUM3hscFB0Q21vLV9PUTVFSl9ucEZERWVHbkQ3RGFfWkJzbXQ3d01pTDRCVWJlV1ZuRWd6TG54LWRnMlc4d3U2WFd3dWdIMUNPeWRRUlpGcWp5NmZ2Q05GWGMyZTBkd2U0czRUb3VIR2Jfb29QLVhFNzlxTQ?oc=5",
+   "source": "ET Government",
+   "published": "2026-12-19T09:58:44.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 15,
+   "title": "From Intimate Tasting Menus in Mumbai to Live-Fire Rituals in Goa, Meghalaya’s Culinary Movement Arrives on the West Coast",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOUNyRzlwV0ZDbXVJM1JaSDBMaXdIUGVYQ2tzakdaT3Y0QkxnRENTMG81WmJJdTZGbUlXZ0Q5ejhhejRMQl9SZGNjVXM1d01BNTlWUEQwMmtRNjZ5R2lXeDhRRFp4TF9oQmVOTnJWS1hPbFM3RVBOWjYxeWtRYUIxVW1mSTljU0YtdTZDZjV0bEp4bV9wVE5tN204ZjlRMlU4V3VCSWZ6YlE5S2hKNHhIXzVCY0tveWxETWVFQUtiYm9TQi1zT2l6UmMzS1lyUDNIOGwwdWRtNVZuTmJlTzlZcjBmUVUwNjY2YXJ1Nmhzdm9fN2pqYjRr0gH7AUFVX3lxTFAydkN4QTdKMVMwTE5Xc0F6WnZnQkRpWU9WQ2hLV1Z6WUcwZFEzdkNyNWtfYWJCM3ducGUyUGpKblBPVGhuZTJ4cmxsZ1RTb2lvQ0U2WDllLVlVd2VrMWMtSjJGcU41Z3FLQzVsUWw4b2xVVWZGQmo0VFV3QUVncEhtaE1wZlNZYnVuOWxGU3ZaeGticFVGdWhReWFJSVM3RUxrYzJ3Ynlicnhha3V6ank2Tk1ndEllZmQ0elIxNzVHWHduOTVvdzQwSlQ5WWVHODdFOVlkOUI4Vkxfd0RIeGdlSFZDWFF1NUJteHAwNWtPSVZDQkhWcERRQURr?oc=5",
+   "source": "The Tribune",
+   "published": "2026-12-19T09:58:31.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 16,
+   "title": "Kanhaiya's Dig at Smriti's Goa Visit Sparks War of Words Between Congress and BJP",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTGRyNml5TEFzOUFIWjlsYzNhdUd0TFZqaGltOFhEMG9icXFZb3BxWURrczFaY20xcDR3NUxOdXRPVUtTSHp2VmJMd3FpdUJDcUZMQnN5ZE5GbGxhUkd1X1BfUExPdlg0aldHaUQ2dkQ0TGlpUkxSN0pVd3hvVDFLRVpPVk84VE5RLW5MRlNNdnM2a2U4b3g3Zm0zNnB4ZmV0aVFyN1ZYSzZNN1FLTkZPd09wRXJlemJldEswVW1YVVJrN1pUeTJiSEx3?oc=5",
+   "source": "The Hans India",
+   "published": "2026-12-19T09:57:49.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 17,
+   "title": "Goa Celebrates 65th Liberation Day",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05MGlISkxrejRwcUw2SWhxbzEwczE3b0I1VVA3SVhJQU4zMXRKc0h2UXMyVlNtQUdKc2VELTNfYXVjWHhOc3l4Q1IwUzFFN09sUDRvWTVDcjdFYTd2SlIxSmdBTlhTSkkwclE?oc=5",
+   "source": "GK Today",
+   "published": "2026-12-19T09:41:24.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 18,
+   "title": "Goa casino firing accused arrested in Gwalior: ₹10 crore extortion demanded; gang's main accused linked to ...",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObFBpeElxWTVhSGZFZmZQVkJqRFY1a1JRU2JVeGVETnlVR09vLVp0VTg5OFBwQmx5cWhNclJHOXRacmtPUGROZjRPR3lBVEdPMmoxNW1FUlh1d1gyMkowR3ZDY1dzQ2lMRk5PZy00eDUzRmJ1ZjRfcUFvNVVKem43V1ZIX2J5ckdpekdZSmdzM3FDcV9QMlN5d2lzWV9ZalVCUzZVOVpITHNScjhWZk5kVzA2MHhsN1pkX29VNkxEOHBmeEV2b2ZxQ2VjMDPSAdIBQVVfeXFMUHRaU2duSXJuTXFKM0h2RktNNWtWTl82WDdKbFdGSlFhaDR6VkdWUWYwQUtFcUh2UjNLcEFRRnZMZVJoeGczU3FVWWNFVVRETUNfQWMzUndYeGc4RkNXU1BLRFYtRmZobk1PalJ0ZVZtb1BTa0VMQVhFNGFQR3Q3c1k5ejBkdWh4NkNDSmtXVGZPYmdPR1UyUjJMN2Y3S0RLUXd6TmdVV0dnLXRZazFFaHNycVl0T3ZuREc1eWRXQ29XaFpyX0dUM2RGaVZaOHItb29B?oc=5",
+   "source": "Bhaskar English",
+   "published": "2026-12-19T09:32:32.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 19,
+   "title": "Yuri Alemao Challenges CM Sawant to Hold Debate in Goa Assembly",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnFTWnNhQnpvb21zeDJ3NndxMU83Mmp6djNGaGdTZkxNR1ZfSndITzVqMVRpS2hsV2VmX2JSM1BBZkhCdVJ6cU55RnltMU9GREFnODgzSXFfT01fbTRMQ2xINHF2dFNTSGFJUU1Da1dYZlVGWjBaa0N0WERZRnpzUVF5WVc0UERhRGVQZjgzT1VKR2gtcDFHdjV1cGxraVJvME9MSEF4aDk2SzA?oc=5",
+   "source": "Prudent Media Goa",
+   "published": "2026-12-19T09:30:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 20,
+   "title": "Kanhaiya takes 'fashion week' dig at Smriti's Goa visit, BJP reacts | Smriti beat Rahul in Amethi in 2019 LS polls | Inshorts",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZW53Qmw0dGhJN0pWa3V3Mk55WDBnMkNhZmpabC1mU1B0ZHZla3kya0hCY2o5MnJuVjJxNldDM1Vidm4xa3B1TmpSXzZLX1VHXy11NmFfQmRHZnJMNWtLOEVBYUU3MFBpSlpaT1Jvc2N2eTlpX3g0Uk45WVA4aXdfOTZGblIyZ3JueFRXWEpvVHVtMjE0VC0tamZpVW1HcU1RWlBrRnJYSWhrdndfQXE00gG0AUFVX3lxTFBMWTR5aS1TSVJwbkw2ZGZYeEh1TTk0bnBnMUhHdkg1OHlqbm54TnZ4bmllSmh0ZHlQcGlvWTVCMGlnT1lrUTdjN0RkREdnMzFYWVdDS2YyTHVxSUJRQlpsQlZlVnBKcDYzaF9rTW80bXNZWnh4czloeU1kcGROR2JOd1ZnWGNTazVZYTlRMS0zR1pSMzBGcE5COHJYY2NTYXhIQTQxd1ExUzI2eE5IMTRWTkZmNA?oc=5",
+   "source": "Inshorts",
+   "published": "2026-12-19T09:25:57.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 21,
+   "title": "6-7 shots, 3-month probe: Motive, marksmanship elusive in Goa case | Hindustan Times Lucknow - newspaper",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZGx2UU1JclRvU2YzVFZBNEhjZGJQV3hiTVNJaGFGVUppdlZBeTIzN3BtWmlpX3F4dW9GcUZYWkJjUlRnREw5SV9GSGxDR1Jra2pERHB2cFRQZ29zS01uV0VMMEhoMWRtX0p4dGNGNnB4T1BUcVZVeWJSN2ZqLVdxLXdiV256OHdJTXpOdFRVTGFTMG54NHhsUnB6UGEtMmo2X0F4V2xlNVlWd1dsb1ZqcG1Bdjd4Xzd6TEZIN3ZnaVhTeEQxU2c?oc=5",
+   "source": "Magzter",
+   "published": "2026-12-19T08:56:58.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 22,
+   "title": "Goa Has Become ‘Scam-Purna’, Government Has Failed People: Yuri Alemao",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY0phcUVrQUdweDBsaEQ2N1dLb0NwNzdEei1IUUg4MHFteHpQNUNlNzhJVUV2WEVJdEctMjRkRW1sN2c1dC1IbTk5YmFaZFp1YnN6cE5hWDY3MFdreVVlZGV6RkRHaXhWWjZ2a2twLWRDdTRETTRpNnJqWFV2Z1hNUmVkcFpBT0ROQURNTm1SM3pISTNwLWc?oc=5",
+   "source": "Goemkarponn",
+   "published": "2026-12-19T08:46:35.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 23,
+   "title": "President Murmu, PM Modi, Amit Shah & Rahul Gandhi greet Goa on Liberation Day",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmJURFBoZFQ3RjlVMnlFaWthX3ZpNGFDamVjRUd3RFhPeEhXWUtSVXdTSnBQMXZpOTl0OUhlYXJLVDg2U2w5TlBYekd5YVJHU2hRR2R6V2ZRSUVQYTMya1NMM1VBT2FtaUUzb0FfRVAzQ2lBNjYtbXQxa0dZdUVvZW1OR1pFZVJjX1l0S2JxN3cweWtMSUFaVnB1V1pKQWdP?oc=5",
+   "source": "Goemkarponn",
+   "published": "2026-12-19T08:44:10.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 24,
+   "title": "Congress May Release First List Of 10 Goa Poll Candidates By December 21",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMmxxWFdwUmE5UDU0S1hudklfMHkyd1l5TUlOb0x5ajFHemtKbm51MnFlVVhuRkFtaDVfX2ZDU1BvZThVbVpyVnBTdjhQSmtfa1BBblJJWjhmV1V2VWdJblhtLWV0NU03Z0FmVVJzc1VDaEUySTcxcWZJQWNNM0E2YldDTGRfR1pPMXRCYUVzcWdmMmhKTExvV0pmSUV1dw?oc=5",
+   "source": "Goemkarponn",
+   "published": "2026-12-19T08:41:53.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 25,
+   "title": "‘Is There a Fashion Week in Goa?’ Kanhaiya Kumar’s remark on Smriti Irani sparks row; BJP hits back at Congress!",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2x3SnJwREJBWnNxWjJzajBCQzJJVEFYdkwyTzE1N3NaajIyS3dqUkRudkVFbHdHZVRlSmk5a2w3YjRyMHI3TUNfdUpwYUhxZ3FZeFFGU3llemtoYnlxRFlRdDJ3a3piNWJaVVNBSkJKaF9CYXJFRWdRQTlZY2tNYjFrbWVrV240UHBTU0ZDVjZpNWIxd1RQTGRGNEJqVWN2TGd0MW5aRWNfclZZclJNZ1pDbFp4T3hMbmZmMFpkb3RGd1NyNUkwaUtmU1F2T0hFblZLRW5fUTBJMzFCXzdYNEJPeFBzYjNKeld5Qjhn0gHzAUFVX3lxTE1FMGloVGtmZXgya3VEbTdLMXhPV3Y2YlNyN2JOLUlxT3FHc1N4WExiRDVhbHpNOUkxVVZpWFVDUWlLVUtZczNHMnlHNXlqN21pSjNXLS05LTV0QkFualVCOWJsMzZwbm5mdkZhaVd5S3FjOXppWWxQUmNQcDNLblFMX1pndFBCeUdjb2JJYm83UGI4dzRRMG5zcXhFSGtaa3U1M184WmVpdmNYWmg0Sng4c0E2VEJISlMxcHRuTEM3dmtpUTQ1cFJWTFZadHJqVG4tbzNBaGRoWEpMb013eU02aG5EWDJBUmRTRVJLeTVsM016QQ?oc=5",
+   "source": "The Statesman",
+   "published": "2026-12-19T08:39:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 26,
+   "title": "Goa Notifies Rs 5 And Rs 10 Refundable Deposits For Liquor Containers",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT2QwTUZTZGVFcUcxbXhKQ3BVSjkxeGpwc1Y2UGMyejl0WUhFSTloM1p3cEIxelM0aERLZTJQUGtyYUVkQmZvbFRvbmpwTmZKZEJzcEhyQVN4b091RHdwczU2TVNWN01FSk9Sc1FkdUExS3NScGtPcC0zSENLa2NhZHc4empEV1FXUmRJbU5TR1N3SVVjNXRkcFJR?oc=5",
+   "source": "Goemkarponn",
+   "published": "2026-12-19T08:38:28.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 27,
+   "title": "Jan Seva Camp 8.0 At Old Goa Benefits Over 100 Residents",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWVycmJ5MU9LNm10R2x2MDVFSnBwX19OZS1KMDNsUFluYnN6Ymd4SWMxWEt4Nm1FY3I2ZHhycGdUa0t2SFJrTW5kb3dsTFVwMWMzaTY5VHgtdFROYzNkd1U3ZmxfMnh2SVJWeDk4eVVvdnJOTVJpSER0Mk5SZFhEVWNHd3BoTjZt?oc=5",
+   "source": "Goemkarponn",
+   "published": "2026-12-19T08:34:04.000Z",
+   "places": [
+    "panaji"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 28,
+   "title": "Candolim Panchayat Moves To Enforce High Court Order On Illegal Hoardings",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFlhSEtIaV9TR3ZYS3FrRVFPYUttNDNibmZTUjRzcTBSNmd2MURzN2M5cUNob3pwQWhMZENDODZ5YnhnbTB4WFVnUkxxaUF5WUxsd2ptNHhVdGhZNzRVVTNzWUdvWklyZkhDd29NczROTnY4T1lST2MwTDRwQmpOa0NLNkxyTkpNWWFFdlpTU0x6eWRLNmg2bXA0M3kwZ0U?oc=5",
+   "source": "Goemkarponn",
+   "published": "2026-12-19T08:32:42.000Z",
+   "places": [
+    "north"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 29,
+   "title": "Panaji Traffic Push: Surveillance Upgrades and Fines Hit Casino Corridors",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZXVJT01sZ2VHVjhGNERHb29kNDNadXVVVVo0UktoRFUweUg0bGhBd2ZsOUZkVUhVQjJFSENTeFEyaEJrWUhvRkhZZ0ZydWhDRlJGRkduRXEyaXJ1UmxNX25PWWRacVJTdUFxa2gzdFpvcWxGMEMxd1E5ZlBjNXNvMUgtM2JGLVQ0NkJkS2U3clVrNDNxbXlacVhrU1U0WnFzcXg5cHM5M2M5dXF1RXc?oc=5",
+   "source": "Oherald",
+   "published": "2026-12-19T07:07:14.000Z",
+   "places": [
+    "panaji"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 30,
+   "title": "Ludic Opens First Standalone Store at Anjuna, Goa",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORlBCMVdERHpobFdQcFNXeWp1VE9GYkNYTWdVajZxS1VPaG1qY0FoVFF0UjF2N2FsSkFHS3RrS1VXODVMM3ZiLUo3QUFYWkc3T3NtcE0tYjdheG1KWUtFcEJ6U3FNWjh5eEFhdHUzc0IzZWhZUldlOVc4MVI5LUtSejlDb2RXRkY0?oc=5",
+   "source": "Indian Retailer",
+   "published": "2026-12-19T06:48:51.000Z",
+   "places": [
+    "north"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 31,
+   "title": "Karnataka Under-19s vs Goa Under-19s at Belgaum, Cooch Behar Trophy Elite, 18-21 Dec 2026",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ0hZVklHMnlZMjExX1lrMGVZelVzcG93NUVCVUVDRU50Qi00U1k5S0cwRHo2eHZOWXQtSEpmUDNXcV96T1pBLWZEZVEtZ0NBRFFxZUdSUXJnQkJwVWRKa205c2kzWWxPN3N3ZDZEZ3F2eFRsZTA4MXBMM2l5c2FDdERWTE9mYzE2NDdlbUNZT2lETlIwVlAxMllUamQtbkVDRDg4XzBLVDVoQ3RqY0lIY0liOExNZw?oc=5",
+   "source": "BCCI",
+   "published": "2026-12-19T06:22:00.000Z",
+   "places": [
+    "route"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 32,
+   "title": "TVS Jupiter Price in Margao",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXZMT3BXRG1zXzQySmlFNHFjTVoxRGZqV1RNNkE4TW91WDRidVJUcUc0QzVjVHdUbHItTThCeUFHYk9sTGo0LWtLWUJLd1Q0Vldoa0x2UmxqbThXY0hsQ0ZSSzIyWEUxbjU4?oc=5",
+   "source": "BikeWale",
+   "published": "2026-12-19T05:21:54.000Z",
+   "places": [
+    "south"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 33,
+   "title": "13 youth rescued from Karnataka-Goa border forest",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM2hTWjJ6bElDd1g3SzViYUtmMXRNX05QTjBTMUdyTndMRVRESGY1MGZQT3VScGRERVIwMEdXWUxoalpQS1dMUlp6OS1qY0ZnS2R6bDhfRDVwSVpDNnlaNUQxUkVZcUdoeHU3bkhoeXRSc3VFdDFKYUZhNHJHU2xjN0gtaGdSNll5T3FrQXNTWWtwV0lSM2d2TEpDLUl0amtNaHVwSWJheUxvMjBobFRTMdIBvgFBVV95cUxNbVlkeTRIclZpOXpZb3FkSnRuQy1WUjJxbVBxbVBsUlZ3d1RXN1pFNzgyNXBBWlZxSk1DeDlrbTFtRjktaHRHUkoxci1ySzdGVms4QWhObnhmM0lYa1lDVVJsaUw4b0N5QzlySUNDZUpjWnpYd3M1Q2psRDFERWtIMkNYZUY4OGdkbk8xUVJhSnBxTlR6TU9maGg3dmNZNXkxU1VvNExMWkJFU3pnSHBabXRITTJDRDVTNXZhdW5n?oc=5",
+   "source": "The New Indian Express",
+   "published": "2026-12-19T02:12:08.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 34,
+   "title": "Mopa airport planning area gets final ODP",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPanBhSVQxRDkyRUxwU1hYeGFoX0h1NlJqTkJUNURIcFFKY0NKc3cxOFBaVGxiX213RVR5Wlc0djVSdEZ3dHktVnhoNDhiV0I0eW0wYnRwaFJ5QkFmWlJwZ3QwSElWX3M1c1BBREVYRVBlLWdXeFR3TWNTa29sQnlaMXdtZkkyTlhjaENsS3dvdUN6bnhIZGtiUDR0dEJJdFI1SHI5OUhnU2VmSmUyMkk1NHVB0gG3AUFVX3lxTE14UzV5bTVIU3dHd2hEb2JJenVjYXVvR3BrM2FkUl8tSVF3dk9ydkt1TGhHTlA1R1RrM0Nfc2IyWGlFVGdWSlV3SlNDSkNkYWphQ0pCdnZBWDNUcTJRLWszWVJPSVBMeWdjT1dsclhuWVB3X1JJd1B0NXNzc3hHTU52R2JpaVhMX2hjVUxoSFd3X3J4QWZ1bm1qeGhhdVBmX0p5U0F1ZnFsUnB6OXR0M1Rsa0hFRFhYWQ?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-19T00:19:00.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 35,
+   "title": "Leopard and 3 buffaloes die as train hits them in Karnataka's Kumta",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQblZubmFBb1dvVmxPbldxcmFtR1cyU2dta2g5SEcxWUYxVXg4OHJBaDUyWm1PSFp0SzBZa3FWS2VrRFBEbjhJbTZVRGE3eTVmOXpvNnhucHQwTVNPSUozZUwyUUxtZjFTSE5SSmk4WnhhNFBLRkE5d19lbjdnNmFDYWNXcHRvUzVrTlA2eU55RjZjWVF1UlUwYVVValNnMTBiS0w1OWJzZzZjcGh5SkxFcFV1d0hGaWdzMklR?oc=5",
+   "source": "Deccan Herald",
+   "published": "2026-12-18T23:07:34.000Z",
+   "places": [
+    "gokarna"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 36,
+   "title": "Goa Mopa Airport Guide: India’s Greenfield Beach Gateway",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PZnExeDdUSk1BS1BWd3Q3S3hDcUxiUS03TmdrYXdkSnNRNWxMSlNiTkpzZHJDVEE2Tmlic2Vvd0lSSFVvNFptM2YwNEhiLW1NTTVIRmhfSmhoNFYwQXloX1FB?oc=5",
+   "source": "The Aviation Hub",
+   "published": "2026-12-18T20:23:47.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 37,
+   "title": "Goa Police arrest alleged Bishnoi gang suspect in Calangute shooting",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbTNUU2d0ZlFYaHlUUmlQN0FERllLNUl4MkFZajJOU2V4NThMX3B3S29zYUliMjhiakFkaXhRaFVUcE1GeGw0UEtjSFdwSG1ndXZCVENDNlkyQVE0RTJaZEpvaGJUOUFiYVpLMG9IQzU4b2d5T0hDM1B6alZxTjJxc095SlJZM0lyV1JGRmVxZjFlRHI1aG1MOXd5MnFtUW91cFg5aVAxUXVtVjNwRWl6UVhtaw?oc=5",
+   "source": "NewsBytes",
+   "published": "2026-12-18T17:39:14.000Z",
+   "places": [
+    "north"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 38,
+   "title": "Calangute Police step up probe, arrest Sandeep Chauhan",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTjRYQkh6aFBXemVuVDROdkFMdGc3b0FBMkpzTUgtX3k1SHRzQU9TeXVyZTRtQ2tCdm4tWEk0cEdIMFk4NTNiYnFQOXZ0SGIzeTIyc3JTdWozUlIxLVBfS0txNDBRcm5uTE4zNllxd25MeHJHR3kzWXVTenRILWZCbUFzZVM2YkpPcE5XX1UxN1VveWtU?oc=5",
+   "source": "Oherald",
+   "published": "2026-12-18T15:34:14.000Z",
+   "places": [
+    "north"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 39,
+   "title": "North Goa: Griha Aadhar Scheme Beneficiary Mahasammelan",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc2kzMFROWERzREpWOUNxNDFYeDIxNmFob1hTV0hGXzlMYVNoVW1tRkdvbnhHeWZCMWl6YlIwNGpuc01UeEJJM1lBMHVEaDNkNldSWGpoa0EtXzVzelh2dnBmY01MTThoc1JmTHJfRUxqdmRFdWV4NjA5ZkFyTVozd2FuNEt3SjB4UTlNNFhLdGpuUE5wTmJpYk1Pc1Q0ZXR5ZWdydG1CaXc?oc=5",
+   "source": "Prokerala",
+   "published": "2026-12-18T15:30:01.000Z",
+   "places": [
+    "north"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 40,
+   "title": "Novotel Goa Panjim plans Christmas dining at Nora's Cantina and Food Exchange",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRl9zMVZ6MlJiV2lENV9Dbm1zcG1HSU4xMnA4dTMtYmVUOGljeGVhdDVZMVBXODlnZW96ZWJsaFV5V1FwaGJlMDQ1SVE0amJSZVBXZXRBbjUtd3F5dkF2bUw4ZzU1dzhLQkhWUjQ3SXMxQzNpMFdpdDNIcGxWbHFQMkNJQUlhSmFUcVJzbDhMa3N5aHVXWkFqeWFYVDNrNUV2VHF5RHNVWEhHa0JVaW8wY1IzN2hQZ0hEb2kw?oc=5",
+   "source": "BW Hotelier",
+   "published": "2026-12-18T14:07:55.000Z",
+   "places": [
+    "panaji"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 41,
+   "title": "199 Killed, 470 Injured In 360 Accidents On Mumbai-goa Highway In Three Years:pwd Minister",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeERkLXFMUXJpbU5nOEpWX3dTYThMMmFiaTV0RUpWVGdsTlUzLVA2SmduVGhkekZLWDVoX3otaFpyRTJRNGlqZGd0V0tuRkpudndwS1dxTXBqMHREZ21tOVJVOF9FUHBKZlE5Vk1DRjBEYklxR01fRUx1MkhkOHdnbVBSRDhRQkM5UjU2VHRmMmVQdlIwaWZiMGRMdVE3WWZSTnhsQTJLVGlnOUxQRUFlSG9uTXRIZk5hY25ic01ic29pTXlidzRsclh2bnRFcVlLY01ubjdDd2N1ZWlscjZSNHY1OHVDeUNTbzNRdkY1NDRGODhu0gH6AUFVX3lxTE96SDNvWU1LMVJqSVZxUXpXWkhCNUd3cGR6R0loa01KeDVGYlpseWFGTVA1ck1SMTEyYXk4QlhJS3dBU25DOTJMSnFVVDJQcDRkM0VWQ2NlQTlieE84ZHQ4cS1hSm9rYmRaUXRDUWw5NWxCd0tiNWd5Snh0aXhYa2RRVHk2ZDNaVDhSOUhRcm1aeUZNcWFxZnF1WFlnQ2p1SWdiRllLbmw2WlpuRWlFZ1JYOHhMdUJBZDBTNVlpQ2E2RDg1WGJpem15cEFwMTk2WFB3V0NMU3ltTDlISGtQc09JVU5tT2EzNS1hZS1EeW5IZWhBdkxTdGlkSGc?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-18T14:02:00.000Z",
+   "places": [
+    "route"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 42,
+   "title": "Calangute Casino Firing Accused Sent to Five-Day Police Custody",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY3NsNHN2dTNNMFVFUEhxbC0xNEg4aGpvNW5qT1h3bU1OVEVCVWhnbXYwUzNhZlFXamF0LTktajNHWExLenl1ZUlOc2x3N212cGVqbV9mMTczSk50b0x5cFhhY242eWl1Q0FuRDlXSVA2M0N3UWc2YTl1bVlyLU90NEExODNqcDdmSzVDZVZQZGltZ0oxekdyMWoycEcyUkVVelE?oc=5",
+   "source": "Oherald",
+   "published": "2026-12-18T13:47:24.000Z",
+   "places": [
+    "north"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 43,
+   "title": "Jaali River Sanctuary opens riverside retreat in South Goa",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEVhX1Jqdm5CQS1yNTMwN3VOQTJqRk91X1FrdnN6ZFpsWThJblU5QTV1VXF2YjEzNFNLNHpQeEdQclBhV21mUjl3QkdsUUhWNmZraWMtTVZvbTFlQnZOS0xYUXhCNDJZc1dVdWRwQVFqTFRsYWVVMkxEay10ZzlyblEwbU9WQ3hUb19fXzZfU3BIUm93M1FZOWhKcU9mb1k?oc=5",
+   "source": "Spiritz",
+   "published": "2026-12-18T11:39:03.000Z",
+   "places": [
+    "south"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 44,
+   "title": "ICONIQA Expands into Boutique Hospitality with Maison ICONIQA in South Goa",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTnZscHk4TXBHRTliRWhIMmQ3Q2FHSmFzYXVTVjdJeGpoaURLZ3JINS12SWpJaVlxODB2UWNSb3ZWNFpqZFkwQ1JJY1o2ZEhtNG45eVZvVzZOVWp2dmxPMm1sR3R6azB1c01tdkpKQnQ2RGE4bnJxMEU4Q29kOUpIbzlvem42TnliYVp1czlwRUlkRzhiYzl3X1J0MjFtUUNwcEQ0NlpWZ1hsM08tQWYxMHFRQ1JxdVUzUWQ4Njdyb3JCVUplWExoSlY5dkM?oc=5",
+   "source": "Soul Of Hospitality",
+   "published": "2026-12-18T11:32:49.000Z",
+   "places": [
+    "south"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 45,
+   "title": "ICAR-KVK North Goa Promotes Climate-Resilient Poultry Farming under NICRA",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNkJVUnpGV3k0YzBFTkd1eGFVWC1IY2Z4QU5XNWZTMFVDcWt2RkhQOVdTX2hCTXBQNDhNVzFqRHc0cVBNQVFpWF9nejhlT1dGWUlFNFp6Rnd3blFod0ZzM2hGbUtxZUxQd04yUWI0ek1IR0h1elozQjhoUTRVT3k5UldYTEdsaTIySlUtQXZEMHJVNWlPbGxobG92cFFNbkppUWc?oc=5",
+   "source": "Indian Council of Agricultural Research",
+   "published": "2026-12-18T11:30:15.000Z",
+   "places": [
+    "north"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 46,
+   "title": "Serendipity Arts Festival 2026: Best Places To Eat, Stay And Explore In Panaji",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTXhsVm5QVU40Q3o2WUNteUhuMFdrVUtkVDVBWGVsM2puZGltR19lc0JqUHB6ZWtJX25NTUx4bHh2eG9mWFBOekJ6ekxNaVdNZnNWVFNPMllnV3VfTExaemlNNzUzYnREakRCNXg5YnJkZDdQRGJJN3RGb181R0RkVTR5Ui1PTlZDa2hrenpTSGF2Rng0ZUNNT3YzSTFROG0tZ3VDUmJuSWQzY2RHcnB0eU5xVk9ZLVQxa013eU8zTXZZQjRNWDYtbHJjS0hZZXVaTEhxRVdkMNIB5AFBVV95cUxONGZ1YV8zbVFFT0lBR3BlbTAxQlZQZjBLOUh6OGJBeEthNk85dzhmRjVjMkZvcWNWRWJ1MGpLT3I4Qkp5d0lTSE5qOFVsY3YwNk1SS1ZYc0MwODJRSGcyVnExRVd4MGw4YlV4OE9HV0xOSlowOEZiUlRnSEdBM1lHRmxSeWFubi1JRDlXNFR4Y3QxNlV4SVQ2S3V1ZVJmU1hlNGt6ZUtwWXQ4TEwtb3oyN0p0TURKQzlXSHhtUmlHaG5nb0FoMDVoQXJDdmVzVnZkNDVQNFFKVjh5Nkc2TUJSNjB5T1A?oc=5",
+   "source": "Outlook Traveller",
+   "published": "2026-12-18T08:00:00.000Z",
+   "places": [
+    "panaji"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 47,
+   "title": "CCTV cameras fail to capture waste burning at Comba Black Spot in Margao",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Gb3pCRjg3alhBRUlOd0NqckZYMWZMdTlUOGZiQ1lEck5ZWVVKQ2RhVVdHbmtMdGxxOTBxRGN4b0dLR1NKSUZEYU1PaWRfVDJZRWwwel9RdFZMZGhFN1U2U2o0TFl3clJHUC11d0dOdU5VQmhWYzg4?oc=5",
+   "source": "Daijiworld",
+   "published": "2026-12-18T06:02:51.000Z",
+   "places": [
+    "south"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 48,
+   "title": "Serendipity Arts Festival 2026: Setting the stage for independent music in Panjim",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbWVFclFyNzRWY1NuQnlpbkxUWGR3VlJlYXI0WjcwcTVLb3pYMVNXcFozM2JMV3dGR1FiMnUyUlFta09VdENNcDFOOXhlSVhES180UExrNFMxQThyWXpTUGRlQTkwM1g1b3J4b0tsMGdfM0tRRTd3WmlHLUxpLWo3dVJQeFVRbmR1ZHNOQmlNMXFFZUtxU2swVXA5VEVhRmd1RndNWWxEQ1ZIbk13dVpRQWRIdWU5Ym5DQVNDR1hDOHlER0FiNDZPXzNaV2VLbDhlbVV6NU52cGdoV0RhMlRGSkY4ak1aeGtnT0tacFNIaFB1cUnSAfgBQVVfeXFMUGFiQ0djbDVYT2w0dmxCaXU3SHhZMDF4S2tyUmVJODNDMnZ0TFk3MXZER3VUN1FpYzdjOUc4SWF2Z3N5azBVMmtxazhVclc3SGNwOUpxQUNwbjYtUXhfbUZ1WjhvVE1NOWI1ZVFrUWllMG1tNHRSRk1HRnYydU5ReGdhOXpGM3VXbTdFM0szbEstX0NfSTJzYUdCWTRhRWIxeGZfSUxUcS1sX1NKNXRQTjk1aWIxNHRDclItYjRXMEFPLVJ3WkNpNHIySE5hLWhkaUVfbzk4S21XLTRPaEJ3S2FEbWV1Z0tVUFNQc1dTNGhnX2wwa1l2MTQ?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-18T04:11:56.000Z",
+   "places": [
+    "panaji"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 49,
+   "title": "CCARI, Goa Organises Workshop on Development of Climate-Resilient Green Agro-Eco-Tourism Models at Kumta, Karnataka | Indian Council of Agricultural Research",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14dUZPb1V4X3VQa0tIUGtxYk9fM01xWEhhOUNwM2hnLXdtZ0ZIdzhRMmU0bDFIRUtYcmNydmxWcUdvSVZKeUxsZWN3a1U3RWNCemV1bUp3?oc=5",
+   "source": "Indian Council of Agricultural Research",
+   "published": "2026-12-17T16:00:25.000Z",
+   "places": [
+    "gokarna"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 50,
+   "title": "Digambar Kamat Meets Sharad Pawar in Margao: What’s Behind the Visit?",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObGttazFSZ1A1MUN5ZDZDdm1xOUtTdlRvenNLeF9uZF9hanB3WGMwdXBzc2tReTVNaFRTLWVkRE42Y2dFems0aGx1S1lQTDBhSXVZdkVrQWdZckFkbkUyOGoxUEVzczJvbldIRGJSTERvdHdNY0hOZlcxdkNzUDdMZUdnY3gwYzYtVzBtUWdLeHBUUkNTUndpdjBpZGYtWHZPdll1WmttT3hYTHJmSGYtbg?oc=5",
+   "source": "Prudent Media Goa",
+   "published": "2026-12-17T13:16:20.000Z",
+   "places": [
+    "south"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 51,
+   "title": "Comba residents ask Margao police for more night patrols amid theft concerns",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMGZnOVhCOGxHSmg0R2JqS1NDR0k2WVN4TmphNkk2QWo3U0l2ekJLUk9ZNEd5cnlRSGxBXzVTNWlTenE0QVlXNEFqU0VMeVE2VkdEQzdaa3VYNWJIa1hLcWszbG9mTW0tOUl3WUFxREN3dWFuV1lBY2tpUWpEVlBlcmhLa0JQQUllX3JyQkxWd09Ja3hHMV9IYmx3?oc=5",
+   "source": "NYOOOZ",
+   "published": "2026-12-17T12:35:38.000Z",
+   "places": [
+    "south"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 52,
+   "title": "Forest rights claims reviewed in Kushavati and South Goa districts",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGw1U2tkOUpod1RHQ3RqanZXNTU0NzdjOWhMYmVDeEswX3FUOWdmc2dSaFduVW1pRjRJSHM4S3VMeVoxMW83TTdCSy1kVnRrMVhsTmIxMUh4YktQc0lwbkxJcVdsbkpYV3dRQ0hxSHotSktQU3JzQ0g1UFNRMlBQMGZHS3pWN1p6RG1kd0Q4T2ppYjVjU0E?oc=5",
+   "source": "Goemkarponn",
+   "published": "2026-12-17T11:21:11.000Z",
+   "places": [
+    "south",
+    "route"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 53,
+   "title": "Five arrested in Panaji raid for alleged online matka gambling",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNakd6NEFmeV8wbDV3WVE5VmVFdTFENDdZY0lRdEltMkQ1Y1FkM2xGZUVTMXNrRGFHb09ZR2toOGhsQ0tBNGJRX1dsNEdOdHRLdjhPRks0NnNGQmVDTEtMR3IzUTY2Vl83WEs0UUJ6dlBFRGRLcVlzQXhRc1I5R185bl84THN3cE1QVXVzSWVvOXI?oc=5",
+   "source": "Goemkarponn",
+   "published": "2026-12-17T11:14:07.000Z",
+   "places": [
+    "panaji"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 54,
+   "title": "Electric buses to connect remote Sattari villages with Panaji",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcDN6Tml1dV9vcWE2Z3FGMEJXdFYwZS1CdmVoLTZlMWlMZzA4ZHcwX2dpZVhwWG9EdFFyQ19DMVlqc053NGJxWXIyYzN5MHctZGtyckF4N0s0QzJCZ0dzZi1aSEw?oc=5",
+   "source": "Daijiworld",
+   "published": "2026-12-17T10:48:34.000Z",
+   "places": [
+    "panaji"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 55,
+   "title": "Spirit of Goa Festival 2026 Brings Goan Flavours to Colva",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iSGdoMnZoRm44alA4cFhQQnJKaENJbDlIUFppR3NITmxReDZ0cXRaTFRaZnJ0S1RpbU9OaXdkWmVWcXBJdTM0LW1BWENmMDhEeWlCYmVUMUVjREt0ektBcFdkSm1TcEpkN0E?oc=5",
+   "source": "https://safariindia.com/",
+   "published": "2026-12-17T08:44:52.000Z",
+   "places": [
+    "south"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 56,
+   "title": "Novotel Goa Panjim Appoints New Finance Controller",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZXFXeEhXYXdWRGRjNUtTZlRsSXE5elpiY2ZZZDNqMUNIckxMVmo0WGh6LUpYclRaRVFXM2dWS25kV09FQl9JVTFVRkdHNGtsZXRjVUJyVHZPMmtMbVJfMGFBQzhISG93UjYzZjRvVFlmRE9HekxqSE1ldE1rR2djMA?oc=5",
+   "source": "https://safariindia.com/",
+   "published": "2026-12-17T08:13:03.000Z",
+   "places": [
+    "panaji"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 57,
+   "title": "Two food and cultural festivals to be held in South Goa this December; check more details here",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcTlBUmREQzM5bW5XWGh1ZWdhMFV3Y0NkdFpwclZpb0JkZWpVa3Q0Y0t4MEZIU295U09GMnpRVHJ5MzMxbVJBakJvNGpZUURIVTlJUVI2WVJ5UWwyWlhDdk9KNmx4ZGRoU3VNUHF2T3Rvd1cxSGVVSVZpUXM5WkRjT2I0WEQ0UGlDcDRhWG1TQmo3d0NNakNvU1NoYldXa0RGeDl0NjVwU0poeGxKVGxZaEt4Nk1RamZoUHRIaGhTQVVBc0t3aDNONVFOTVBSdw?oc=5",
+   "source": "Mid-Day",
+   "published": "2026-12-17T07:27:00.000Z",
+   "places": [
+    "south"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 58,
+   "title": "Triumph Trident 800 Price in Kumta",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51U05WWWhXbm5fOEdDV1VqdUJBYTgwaGhCZ2VZZzIxVEVVc1hheWludmlsbmhvMWM2aGpBWFVFdDVCQzY2LXloVFNrd2UwZy1adGhyenlDVHpOZlcwcmVpU2daLVRFUURSUy01Y2IwSkdIVVky?oc=5",
+   "source": "BikeWale",
+   "published": "2026-12-17T05:23:37.000Z",
+   "places": [
+    "gokarna"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 59,
+   "title": "Women brought grievances to an NCW hearing in Panaji — Goa",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa21qY29LX1dfVFFGYW9XbUJLNUlWLWNBd2ZJeGdDYXNwZk9mckFxRTZVLU84eU5VcmZ2N1FVUmlvZzRHUENtX3ZZR04yb2tLQnNmUWNhNHNwb2pOMVVuejR4SzlJaHNOMzdWdTRpRzNvRXR3Q0ZRWHBYYkhfbzJfbEVGbzE3UG1RTzg1X3p2ZVFwVHZo?oc=5",
+   "source": "NYOOOZ",
+   "published": "2026-12-17T03:50:16.000Z",
+   "places": [
+    "panaji"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 60,
+   "title": "Uttar Pradesh: Grand Spiritual Gathering In Sirsi Marks Birth Anniversary Of Imam Ali al-Hadi",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd3FiSmUxNnktZWs0NGdScWh6QTVoQzVCOHFqOE9QUmdMeTUzN0ZhZmVLU2ZhSDFlZ0tUeGszU1ZULUh3WXFPUVFPVEduenZpVUx6UWFwVmFCUmRzWFB2a0VYT0MtbUQyUkxpbGQxSFRlNUhJeHgzejAtUjFfWkVRcDVLRklBTlZUNk9fUEJJejUycmhYSmhyNldZaE4xVzJLMXloaVVmdTBNWkNDaVdKVmIxNUtoTTdYSnp5Zk5sZjZKV3Q4VklnVkQtMjVFbFFaMjNWRtIB2gFBVV95cUxNOW1FTUxOOW1GcGg3bmxJU1VpUnloNlYwMy02ZzkxeF9nTFd2bTdpSTlZRXRhVGpFMzNMbGItb3A0VDJNUFdFV3FtM3huWnVSQ25DLXYzQ29zRWNfNFEyS2ZvNGk2MGpSS0xRUTVhR1ZQVlpnd25pNjJqMGR3REx3SlBKNDhHWlNwam9KNjdqeVlrMUNHYlMzS0xFWllyWUJ5UUFvbUVCalBlS2tYOVd3ZkRuX180cElGemdZRVBuS3l4bzhoQ2JRNDJhWlQybmdlUm1XcXJTZUFYUQ?oc=5",
+   "source": "Free Press Journal",
+   "published": "2026-12-16T19:08:43.000Z",
+   "places": [
+    "route"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 61,
+   "title": "Two die of injuries they suffered in road accident in Belagavi",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRjg3dEh3dlpPbzAzOUJRXzBidzdWcU9tdk95MU50Y05oTEotcjQtNVNUUE1SMmlmdkxxU0pPazRKVGE1eldYMmdhSGpMc2pXdWZSR1ZXTFJNY0cyZGF0TmtQYVJ0c3VRZ2pLdWlQRkdnNDNhXzQ0Q045cHVWdXIxeWhWTjJEUDRwVlBvOHAwNVZueWVTSjN2Y29MckdpQ1ZhbEthZVFjZXo1ak9mdWRINE04VXVoTE85elJIdGVsT2t4TEFJX0NNTHgxONIB0gFBVV95cUxQVHJ1YUJDVGlMM0RZa2ZTeVREZEpqTjhiUkpSU0VoRG5zQ1B5dWhlTEJHSVFiLXA2eXF3Z0E0OUVmQ3J6OFh1UUhOc21jUm82QXVDTW9tQzh1YUdKQ25HNWZzMGlXQjBFbDg1eFJnOHN3UmxPSXdDdVVWeTlmbWtKNXRzdFI2bG9BUUJQbVNzNjZmajZBQzZjTGxBY0FCNE1xOUxkVi1sRG13c044MGUxSzZrV2U2bVliZmJEdHJMRzZpQ3hfNUlmdXZTUk80UEJGVFE?oc=5",
+   "source": "The Hindu",
+   "published": "2026-12-16T13:27:40.000Z",
+   "places": [
+    "route"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 62,
+   "title": "Container truck driver booked for drunk driving in Ponda bus accident; four injured",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWDJLSjhqcU9EelBmZHR0UEw1NmVab3VZZHN1NnY1dkQwVVpNd21TRWFfb1Nzdk1xMXJIVnV4MTQ4NlpzUUxsUkhlNzVmSHR0am9CZmdkYmZTNjQ4MmRsazRTVXU5enlMajFJV3FGUDExVkRrOVVCeHFXN0ZCVnM0MEhBUzVNNGFURWZUcmppcDZ3NDFaTHlmZWpfWVdKVkMteno0NjZQUUxaZw?oc=5",
+   "source": "digitalgoa",
+   "published": "2026-12-16T12:50:00.000Z",
+   "places": [
+    "route"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 63,
+   "title": "Passenger Loses Balance On Moving Escalator At Goa Airport, CISF Jawan's Swift Action Wins Praise",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQal92M1ZkdHNacVJnYl9xcjZpTkd2bC0zaTM1bDdjZThNOHpadVZhbmYxOU9rRU5fLUt2dEJDRUZKTnRNZmdyOWRnaWtUb0FoRXlBUFdIdFdxMDRKSTlhbGxhUlpZRGFINzdpVVlNUHpaMGdSVEtGX21UMmEtQzVJS0tDY2NQTkxMLTNUUUhwbFZEX012TlNNVU9aQW16RFJOTllGV2ZnNG45aTNnRkJyN1hadUh4ejlYMkxjWW5ITEZvbHlzM1dleU4xNEQzWlZ5Z1hPMmlLZFVfbzTSAeABQVVfeXFMT1Z1Nm9tYmhhLTZMQld5UkQyT2tvWFRQaFZJTDJMWV9WWncxa19wa1UyS0RWZ190dDlSRVJ5QTZFczhIOXFKRmJNLW42ZVI2WUY1NHFlZEd3UkhCVFJWRG5QZHg4UFJQbDc0NWpyVGU0a0RvMkhRR0dOaU82aE9sNU5pWk9rV3JJWHRIWTZtUWh4Uk9QalNsMWotdG4tb3RmSEpXY1FtZWRtWklETUkzNEV0bUd0MnlKQmRFT3J0czN0TDQ4RDRqU0dvT2RCQUpkM1lLZU5ZRUZieHJ0LXFNdHo?oc=5",
+   "source": "News18",
+   "published": "2026-12-16T02:30:25.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 64,
+   "title": "KFD concerns rise as 9 monkey carcasses found in Uttara Kannada",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0xPbldKMTBWNlk0WmpUZG5SNlhTY2g4a3JpRG1YOW96VkcyblVHMVJkR3NnWXZKM00yRVZqVUE3ZUNKNGNhMGNsVnY0T05sMkxyb1lFUjMtVU51MTNvZW1ET3pTb29NMFJpNGVBVFRHVGxzR0lITERoYm4tSFJfMXZqMldTQXJQZTgxSF8yTEd6dDFDSm0tcDFPOXhFRlZ5d0JmcFVjYTlrT0VuaHgxcmtjVzk?oc=5",
+   "source": "Deccan Herald",
+   "published": "2026-12-15T16:37:49.000Z",
+   "places": [
+    "gokarna"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 65,
+   "title": "Five IndiGo flights cancelled at Goa airport amid Microsoft Azure outage | India News",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOallDTzlFRFhqbF9BTWNCa3hTV1B1TTZoZG84VkVGQkRIM1BQelB3SWs4a0R1NVBJdGJzY1YzZzJ4bFFwREphLUJKM1RRVW0xRGVLUUFqQmlNTHZfU1Y4SUJhMm1FeS1GWldBSTlIVm12bFhYQVJzYzNiVnNraktPQ2lCVGxWVUhQREp6eGZGcjBQRjNiWWViOUdORFQzWGRqODZpNy1FdF9oNmFlZDlNNzFUMjJpalFwWDlaX0prTHM2THI3XzdWUEg1ZUVfcF9z0gHWAUFVX3lxTE0tZ2xJbVNXMjV4V09WbTFNalBnUF9UZ1I4bjRKUmktbXY5Z1Z6UzFtbHNFTERjUTdBb1cwRC1oQjNsZGM3QnZiN0pwTVJsZi1VTXJMZXVkTmpSZ2U2XzJSZVc4MnZuLWh6Z1FIajFuVEMza0U0X0JmOE52WEJGZGlLcUphbG5fVzJVNG0ybV9SRWFpRXZZcWpKdElQQ3pNQVlwSXpiRkNpUXBkdklxdVhtSVFEUHhiZnlVa1RsYTFQS2syRmdDbDZmQWRrTDlvTW1PbnNjd0E?oc=5",
+   "source": "Hindustan Times",
+   "published": "2026-12-15T14:38:24.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 66,
+   "title": "CISF personnel rescues passenger after he falls backwards on moving escalator at Goa airport | Trending",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSDRpS0FCVi1UUVpKRi1vNjVoXzREcFF0WVZKRG51UjBPc01WWXNvZFQ4aXRZYzQ4c25mX3JJT2ZBZTZ0aFhSbGhKTlJkOUVsemJOWkdTU1ZocFI4ZlpHLXU1UGRPSWwxOGNvMm9KTXAya1JGUF90NkZlaGVmckVBd0ZCUFlQak5tUEEyRjJWSzFlaWtkdG5zSHU1MHphUFZYczBaUXVVRjN4TUpKSWt5NWV6Y0g0QmtnMXZELU9jMDJSXzhqZUg5eGhDQkU0a09fMDY5dzA5enB0UjlFSGZ0OFk0ZTFFdHJS0gHuAUFVX3lxTE1jbTIwdmp4ZnJONkg0Zng4MG9JUDZENU1famVtUFJIUFVpdDBvZ09MYTlEUDJQUm5qaThtVFRISWxEZHBRUW1DLUlxbzBhZ2N3UFJhVXhmLV9RZXZyUU1KaDdOa1duNW94aF8wTGF0WHNiYTJsODFjMlV4OTlIVjlEQy1ZNjRuSGlHUk0zLVM2Y05UdFRjTGdrbkVKX0JESndGdUZLVFpBb28yNGJoZUIycXVXc1BVN3c1dWZYczdwNGdQNHRrWDREYzFzZlY4SFpwZEJsMU5DX2JZMG9lTEhCQkdTU3Z2WFdDdWlONkE?oc=5",
+   "source": "Hindustan Times",
+   "published": "2026-12-15T11:51:20.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 67,
+   "title": "Woman Dies Days After Scooter Accident in Mandrem",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTUlKZUlVd2F0MldhS1pJQk5SMzRSc1N6VlA4aFBza0xBSTVyMHpJVjdiSnVnQm5mUkVnaHNJOEFvcTQ5RkhtX2xJdVNmZHREaEpvNHpNQkRtck1xUjJocUtXb0xpSFNDTU5YTWtFYVRVYlplZU1KOExjVmdPNGg1VW92dmVHQ2xmOTF5Y1hMVmU3VzdEVU1B?oc=5",
+   "source": "Prudent Media Goa",
+   "published": "2026-12-15T09:42:19.000Z",
+   "places": [
+    "north"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 68,
+   "title": "CISF personnel prevent potential accident at Goa Airport escalator",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRmdxTm5ZMTZ2c2hETWN6U3d2WjRCelNhc1ZHV0xGNHFac2psVllYVV95UXp3UzlTb1JYa2g4YjVKNTJSZDU5ZHRtUDR2ZFE5VURPR29EUHJ0S1RMV3kzVUlkamtySzUzNFhYNTJVNzRMaXhoME5CXzhaYWhUbTRORmhkbm1lWnRzUGhoNWtnSEpHWlZhczk0ZDVfdGRBQ0Q3?oc=5",
+   "source": "The News Mill",
+   "published": "2026-12-15T08:18:11.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 69,
+   "title": "Toyota Innova Hycross On Road Price Hubli Dec 2026 - ₹24.53L",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pWkFZd05KX2lZWF9IMXE3S19rQWF6UUQ4MklZU1dBZmNod2JwLThOV2k5QVRhX2M1TVZqWlJQVGFZWlpKeV9mLUMzVFVPcUI3RTRQWWJ2WUVRQWZFd3J6d000c3JLSHVMbmdJSktoZ294M21ua2FBYzRpVTBIdw?oc=5",
+   "source": "ZigWheels.com",
+   "published": "2026-12-15T08:00:00.000Z",
+   "places": [
+    "route",
+    "panaji"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 70,
+   "title": "CISF जवान की मुस्तैदी से टला बड़ा हादसा, देखिए Goa Airport का वीडियो",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlSFlUVTBGajJRa3l6MElvSnJ1aFVITkFRVjZwS2tVUHJ4VlNVVG9SWmVuX25Lb2pTLUJJMFlvYWVQSVR0Sl91S2ZZM2h1UHotZE9oYXJvTUxWdWM5YWJCMGU4ejJITzNsZjNXR0l4bGFlUQ?oc=5",
+   "source": "Prabhat Khabar",
+   "published": "2026-12-15T06:21:39.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 71,
+   "title": "WATCH: Alert CISF Jawan Stops Escalator in Time, Saves Falling Passenger at Goa Airport",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXhtU05aMHMyNzRkM3hBalhvaEc4UG13a21vYVdCX3BPS1BnNDRSaXpvbTZ5NVlfZkY3bVFNOGxPN05ESGJUajBIYXI3ZkpxVEQ1b0F0cU5kX1hxZVpGRnFVS0lyeUFqalFpVFlJbERMSk5JZ2dGQzlrTnE3WHNTdHdwajlFSnhOLU9FOWdNUDZNNFRIVjhkdEV6bzk2U29WRXlBaHNGMUJrRFpSdk5PWVg1ZnpGSm9ZRzYxVmlDcUdadjJLdUhfekJBUHRwQm1EQVZvZ0tCalQyTFhx0gHiAUFVX3lxTE9WQ0pxaGoxVEZWLTdqSUttcHpJNDc3U3ZYb085alV2ckNab0QyZFlxTFpVeGZJQ1JaUk1zQU9Fc2FKXzBpSTh3UmNmZXFFUjJSWWZHeGd4UjNNanBHbndMdUJVR2tmREVXR19CcmtzdEhBTm5DUFotWEtiaVZPZHNBUE9PX2drUzVVa1VjMXJ1cFZSalBsSTk2LUlkd25JVHJlZDNGeTB0QXJUeUpSbWpOcTFDcEdJOWp4aVZObld6WUpITXdNUU4xOGdzZVRDWE11RHJNMmxZVmRKNGVMb2ltY0E?oc=5",
+   "source": "Asianet Newsable",
+   "published": "2026-12-15T06:05:43.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 72,
+   "title": "VIP routes receive priority as dust-covered roads trouble Hubballi-Dharwad residents",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaW1TbXVwZUZ1V1JOa0RsLUF2X2trdW1JaHo4YUt0ck95RVYxXy1TbGRvVkc0ZFlGdk9DZ2hHOGc3MFhnalk1MHlpV21OMHdEaTJVRGhrRWJpV0Nrb1Q5OUphN2NmV1NNemxjcjlPbDJvMjFtMEw0QnBSTVNtVDlpOHBHT1U4TUlpc1ZZbEtDeUJIX2ZmRUJRRU9vcWxUODdWTEY3SzBGbHRXZTZYOWd1SU04bWVYYWZSR25kbU9JVGJZMVY4RTJIWGVFb2ZZZnFlT3c?oc=5",
+   "source": "PropNewsTime",
+   "published": "2026-12-14T18:30:00.000Z",
+   "places": [
+    "route"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 73,
+   "title": "MLAs pull up officials over water supply, road delays in Haveri",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeDFFOVBIWXJGaUNTdEtQM1pWYm9iME5EMXpfbllvT1BzWV9ydUxHNE11ZnJVMXF5VDluWUxMcjdEbmVmSjJhWGlZcDZYSm1QRXlrV0g2aUhzZFBLTWVnSkV0OWlLdHJWSkRYX0RwR0JqWVhVcTc4VWxidzNvdDBFSEhnNHh3cEE1TDFVOVZ1Z1F3WXBHTXNLS2NBNDg1a1lJZzlPd3JVZ2lEbE83Q292bXVTWXhzcUhwWVl5RlB6WWZGbUg0eWZvRk01OTQ2MVlrM19JVtIB2gFBVV95cUxNT0Ftdmd0eVJUVU8xWFFkaWFWbmlUYmNkTTBrak45dW1VeFFNYWxEelFpcWdTclRiWkdKVmhPOGh0Zi11bFo3d1V3VmozNzBVVC1adGtFWWZPc0k0ZnhmTm95a1pqaHVsNFc4bmk3ZE9hdHlGTm9rczExT1ZCb0hHLVNSYS1Cd1ctNllwbHA0UGkxbGdnMmJjd1VzSEJwUWpHeTZ3Ym1wYzFUbDZsQkQ5WlI2Qm5oTlpQVTQ5UFZIakdBOEp1WHpNcjY1bW1XOFo2SkQ4ZnpleUVPZw?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-14T18:08:00.000Z",
+   "places": [
+    "route"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 74,
+   "title": "Advocates Block Road In Hubballi, Protest Murder Of Advocate S.S. Khadri In Vijayapura",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR09jb1RQNlNhdVR3QzZ2SzM2SDQtV0hROHhuT3hJQmNqUXNfaUdNZURFd0hzOTNxM2VvYUVNa1VLUng2MUlBYXB4NGc5VDdXQ2xaeWZIb3d1a0hRVmVfay1JQTRVODI5bXlYS2RybXUtUG03d1VPM3N6WlFncjFUMmJsdS1NckRnb29yVkxpc1NxLWpvN1FaQWJ1ZzV6dG5IS2pubDlHTHJDc3J1aDBFSQ?oc=5",
+   "source": "Hubballi Times",
+   "published": "2026-12-14T12:19:25.000Z",
+   "places": [
+    "route"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 75,
+   "title": "Dabolim flight cancellations disrupt Goa air travel",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XWG1DTW9NMkJrYW02Y3d2RnVtUjRCMC1PaUpWd0ZuSFVPTlYxTi1KREJxaGZVQmhYd0pLbFN5bVJ5VUtfelpKdU95clVhQ1ZlTEMwcXVzT3A3dHA5eGpKemhpRWxmN2MxeHJFaFI2eFd1MGVfbUpaVjJ3?oc=5",
+   "source": "urbanacres.in",
+   "published": "2026-12-14T09:43:53.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 76,
+   "title": "Belagavi accident - The Statesman",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pam5CcjVPUlpOcXl5UmtYX2cxanAzblNfRDFDU0JNNUpocDdOTExMbDlBYjNmY2xSNGNJQThUV1Vpak1ZY0NMQS04dlNPd3ZacGdkbFBxWldxTDUyVWNz?oc=5",
+   "source": "The Statesman",
+   "published": "2026-12-14T06:35:51.000Z",
+   "places": [
+    "route"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 77,
+   "title": "Goa Flight Cancellations Hit 14 IndiGo Services",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wZWNqTkhYdnF2cXpXOWhSYl84QXd1QmdSblJkWDhZTmtiTVBfMjg1dmYyNTFzTWppaVVRY01VNHRwelNUVEI3d3Q4TVpQQU5KZTZNVGFIallxdkJkMldMcVFBcVhxbU1VMVpMQWlBREM5SDFpTDBoNERn?oc=5",
+   "source": "Urban Acres",
+   "published": "2026-12-14T06:22:48.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 78,
+   "title": "Belagavi accident: Eight killed as goods vehicle carrying 30 people collides with canter",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM29aUUNtU29qR1pQV3ZGdjVIM3BXa1JpY2JaNE1LUTg3QmJpQXhRZkZENkcxcUNJdUxhelVCTS1BV2M3dFJwOVJKd3BNMnhyNFItVFpiaFlIX1lwZG1pZmZMb2FCWGpCNndDQU11UnVEZnY0QmNOblg4T3B1WTRnX1NxYTRpZWVxVm9aMEtrRTdXUlhvaHdlTk1MU2F1eVE1bGNIWGdabXNueU83cVRLNkFKYWEwLUljV2NIRVZ6Z3BPV0M5OGN6dmU5eVFmWGs4QTNqSNIB2gFBVV95cUxQSWtkWm9fLUdGRnV6cmhuWmN4Q2NCMjhNX1Rnd3Q3aV9jT094MDBxclpMdENpS2VIekFhR3ZpeVI0TUZtWlZGTnFLUGlqZVVhZkhNeVZQTEFEVHNNeVF4ckIya2dZTEM3TXRBZXJqSktMcTNjZ3cyZlp6UklJM3VxcU00V3FJa1FCUmE3RGs1YjNlb1o4LUN1cGJiSzh4Uk1yZGM3NEJqTVB4XzFoRVotdWROLWliWlp4S2pxcEctdmw3bDZGR3lRNDVsa01BbEk3RnZJdjZTaXZkQQ?oc=5",
+   "source": "The Statesman",
+   "published": "2026-12-14T06:05:00.000Z",
+   "places": [
+    "route"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 79,
+   "title": "Goa Accident: Mumbai Businesswoman Dies After Rented Mahindra Thar Plunges Into Mandovi River",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY2xFYUJ5eTR6Sm5ZUU1DYWJVYnRhNVdXUmRWM19GcldzdmtSRlNsSDNZMGJneHIyUF9BVmJjeHlqc3psdl9LZ3YtMHZyaTBkWnYyUFlvcTlPeERBQURNMzkwdTJJMlBtZlQxSEFVUlhkeXNTMUIzVEx0d3ZxZmRjNzR3?oc=5",
+   "source": "theopenpress.in",
+   "published": "2026-12-14T04:08:00.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 80,
+   "title": "Karnataka Belagavi Accident: 8 Dead, 18 Injured In Mini-Truck Tempo Crash",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZk9tSk1HOUFXcGs2Njlza2E0dWh4YW9uTV9kUUFpS0pUSkVGb1Iyd1JteTRUYllFanVoT0VnTGFxNUdmYzBzdjVLX1VZQzYzaVlUcldrUllYcmQteHlDbkZHeG54dDBKdFYtLUVkWjVfcFV2a21LeHhmOXN0V3k5U1ViNDV6VHRyOXBSTWZNRFFwZm5sT0xBbld4TVJtRUNOUURiaw?oc=5",
+   "source": "Sandesh",
+   "published": "2026-12-14T03:28:31.000Z",
+   "places": [
+    "route"
+   ],
+   "alert": true,
+   "kind": "news"
+  }
+ ]
+}

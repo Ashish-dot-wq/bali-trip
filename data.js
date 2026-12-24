@@ -25,7 +25,7 @@ const TRIP = {
   stays: [
     { place: "Seminyak", nights: 3, dates: "18–21 Dec" },
     { place: "Gili Trawangan", nights: 3, dates: "21–24 Dec" },
-    { place: "Ubud", nights: 3, dates: "24–27 Dec" }
+    { place: "Ubud", nights: 3, dates: "24–27 Dec · Vidya Natha Private Pool Villa, Singakerta" }
   ],
 
   days: [
@@ -144,12 +144,12 @@ const TRIP = {
         ["08:15 AM - 11:30 AM", "Check-out & Eka Jaya catamaran to {{🚗 Padang Bai Harbour|Padang Bai Harbour Bali}}", "Catch the 09:00 AM catamaran back to mainland Bali, arriving at Padang Bai at 11:30 AM."],
         ["11:45 AM - 01:15 PM", "Visit {{🏛️ Tirta Gangga|Tirta Gangga Water Palace}} royal water palace", "Short drive north (30 km, ~55 minutes). Walk across stone stepping-pads laid over lotus ponds full of giant golden koi."],
         ["01:15 PM - 03:45 PM", "Balinese lunch & scenic drive to Ubud", "Traditional Karangasem lunch, then the scenic drive into the central highlands (~63 km, ~2 hours 10 minutes)."],
-        ["03:45 PM - 05:15 PM", "Check in to Ubud jungle resort", "Check in, unpack, and take in the rainforest valley views."],
+        ["03:45 PM - 05:15 PM", "Check in to <a class='place' href='https://maps.app.goo.gl/JaqEFJ9QonzV6MBW9' target='_blank' rel='noopener'>🏡 Vidya Natha Private Pool Villa</a>, Singakerta", "Your Ubud base for 3 nights (Dec 24–27), a private pool villa in Singakerta, just south of central Ubud. Check in, unpack and have a swim."],
         ["05:30 PM - 07:00 PM", "Sunset stroll along {{🌿 Campuhan Ridge Walk|Campuhan Ridge Walk Ubud}}", "Walk the paved hilltop ridge between lush river valleys in the golden evening light."],
-        ["07:30 PM - 10:00 PM", "Christmas Eve dinner in Ubud", "Dine at one of Ubud's celebrated restaurants (e.g. {{🍽️ Locavore NXT|Locavore NXT Ubud}}, {{🍽️ Hujan Locale|Hujan Locale Ubud}}, or {{🦆 Bebek Bengil|Bebek Bengil Ubud}} crispy duck). Reservations recommended."]
+        ["07:30 PM - 10:00 PM", "Christmas Eve dinner for five near the villa (<b>not booked yet</b>)", "Table status for five as checked around 1:35 PM on Dec 24: <b>{{🍕 Basilico|Basilico Pengosekan Ubud}}</b> (first pick): online tables until 10 PM · <b>{{🍛 Kaukau|Kaukau Arkamara Dijiwa Singakerta}}</b>: online tables until 8:15 PM · <b>{{🌾 Bamboo Shoot|Bamboo Shoot Lodtunduh Ubud}}</b>: Christmas dinner from 6 PM, IDR 400,000++ each, WhatsApp them to book five · {{🍽️ Hujan Locale|Hujan Locale Ubud}}: no online table for five."]
       ],
-      tip: "Keep your Bali Tourist Levy QR on your phone; it can be checked at Padang Bai. Have the driver meet you at the harbour. If the boat runs late, skip Tirta Gangga and head straight to Ubud. Book the Christmas Eve dinner now: Locavore NXT fills weeks ahead.",
-      extras: "Short on energy? Skip Campuhan today and do it at sunrise on Dec 25."
+      tip: "Keep your Bali Tourist Levy QR on your phone; it can be checked at Padang Bai. Have the driver meet you at the harbour. If the boat runs late, skip Tirta Gangga and head straight to Ubud. Christmas Eve dinner isn't booked yet: book Basilico (or one of the others below) as soon as you can.",
+      extras: "<b>Restaurants near the villa</b> (straight-line distance from the villa; Google ratings as read on Dec 24):<br>· {{🍕 Basilico|Basilico Pengosekan Ubud}}, Pengosekan: 1.6 km, ★4.9, Italian & Indonesian, veg pizza and nasi goreng, open till 11 PM<br>· {{🍛 Kaukau (Arkamara Dijiwa)|Kaukau Arkamara Dijiwa Singakerta}}, Singakerta: 1 km, ★4.9, Indonesian, veg options, till 10 PM<br>· {{🌾 Bamboo Shoot|Bamboo Shoot Lodtunduh Ubud}}, Lodtunduh: 1.5 km, ★4.9, Asian, rice-field view<br>· {{🥗 Sage|Sage Nyuh Kuning Ubud}}, Nyuh Kuning: 0.8 km, ★4.6, fully vegan, till 9 PM<br>· {{☕ Sacra at Stuja Ubud|Sacra Stuja Ubud Nyuh Kuning}}, Nyuh Kuning: 0.8 km, ★4.8, cafe & pizza, till 11 PM<br>· {{🍲 Sri Annapurna|Sri Annapurna Jl. Nyuh Bojog Ubud}}, Jl. Nyuh Bojog: 1.1 km, ★4.7, Indian & Ayurvedic, veg options, till 9 PM<br>· {{🌾 Laka Leke|Laka Leke Nyuh Kuning Ubud}}, Nyuh Kuning: 1.4 km, ★4.6, Balinese in the rice fields, veg options, till 11 PM<br>· {{🍛 Madhubann|Madhubann Jl. Raya Ubud}}, Jl. Raya Ubud: 3 km, ★4.9, pure-veg Indian, till 11 PM<br>Short on energy? Skip Campuhan today and do it at sunrise on Dec 25."
     },
     {
       day: 8, date: "Fri, Dec 25", base: "Ubud",
@@ -166,7 +166,7 @@ const TRIP = {
         ["01:15 PM - 02:30 PM", "Valley-view lunch near Tegallalang", "Open-air terrace lunch overlooking the deep, palm-lined rice gorge."],
         ["02:45 PM - 04:45 PM", "{{🛕 Tirta Empul Temple|Tirta Empul Temple}} holy water spring", "Visit the 10th-century water temple and take part in the traditional Melukat purification ritual in the stone spring pools."],
         ["05:15 PM - 07:00 PM", "Balinese herbal spa & reflexology", "Relaxing 90-minute traditional herbal massage in central Ubud."],
-        ["07:30 PM - 10:00 PM", "Christmas Day dinner in Ubud", "Festive dinner to celebrate Christmas in the highlands. Book ahead."]
+        ["07:30 PM - 10:00 PM", "Christmas Day dinner in Ubud", "Festive dinner to celebrate Christmas in the highlands. Book ahead; see the restaurants near the villa on <a href=\"#day-7\">Day 7</a>."]
       ],
       tip: "Monkey Forest opens around 9 AM. No food, sunglasses or loose items in your hands; the macaques grab. Tirta Empul: sarong and sash required (rentable at the gate). If you enter the pools, bring a change of clothes and a towel. Pools can close to visitors on ceremony days.",
       extras: null
@@ -182,7 +182,7 @@ const TRIP = {
         ["08:30 AM - 12:30 PM", "{{🌋 Mount Batur caldera & Kintamani|Kintamani Mount Batur viewpoint}}", "Drive north from Ubud (40.8 km, ~1 hour 15 minutes) to the Kintamani rim. Panoramic views of the active Mount Batur crater and Lake Batur, with brunch overlooking the caldera."],
         ["01:00 PM - 03:30 PM", "Jungle waterfalls: {{💦 Tibumana|Tibumana Waterfall}} or {{💦 Kanto Lampo|Kanto Lampo Waterfall}}", "Swim under cool jungle cascades surrounded by mossy canyon walls."],
         ["04:00 PM - 06:30 PM", "{{🛍️ Ubud Art Market}} & downtown stroll", "Browse handwoven rattan bags, batik silks and woodcarvings along Jalan Raya Ubud."],
-        ["07:30 PM - 09:30 PM", "Farewell dinner in Ubud", "Final dinner of the trip; pack bags tonight for the morning flight."]
+        ["07:30 PM - 09:30 PM", "Farewell dinner in Ubud", "Final dinner of the trip (restaurants near the villa are listed on <a href=\"#day-7\">Day 7</a>); pack bags tonight for the morning flight."]
       ],
       tip: "Kintamani is cooler (often around 20 °C) and clouds roll in by late morning, so go early and bring a light layer. Waterfall steps are steep and slippery; after heavy rain the water turns brown and swimming may be closed. Haggle at the Art Market: start around half the first price.",
       extras: null

@@ -640,7 +640,7 @@
   setInterval(tick, 15000);
 
   // Version label in the menu footer (helps spot a stale cached copy)
-  const BUILD = "Updated 15 Dec, 10:39 UTC";
+  const BUILD = "Updated 24 Dec, 05:41 UTC";
   $("#appVer").textContent = BUILD;
 
   // ---------- offline support ----------

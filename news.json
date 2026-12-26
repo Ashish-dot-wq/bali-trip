@@ -1,0 +1,704 @@
+{
+ "updated": "2026-12-26T18:09:24.869Z",
+ "sources": 13,
+ "alerts": 10,
+ "feeds": {
+  "bali": 50,
+  "alerts-bali": 21,
+  "alerts-lombok": 11,
+  "seminyak": 15,
+  "penida": 12,
+  "gili": 5,
+  "amed": 10,
+  "ubud": 14,
+  "airport": 10,
+  "boats": 4,
+  "balisun": 0
+ },
+ "items": [
+  {
+   "id": 1,
+   "title": "Agoda Bali accommodation faces 1.76 million won cancellation fee controversy",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40YUw1blV2NnlMelpIbTJkbnd1RHhoeVI4QVkwTnNUNXRuOGZtcS10bzFEbFhfV1RVaTZqOWdIeEFTU0d0MTFjeVFqSTA1anlZWUlnMGd5UnZYQURMbkw3RllB?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-26T13:35:05.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 2,
+   "title": "Plan a Romantic Valentine's Day 2027 at Viceroy Bali",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ0tMQ3RBUF9mdjFVdURVem9wNl9KSjBXTXh1c2YxTjlsRW15WHJLX0U0YmpmdER6ZGI1VVdJRHNOeFBWT1QyQWpiaV8zQmFUcFJqeS1Qa3NMNUd4bkxFZm1UVWhhRjl1MzhwNTUweUNoZkVfXzNkaWI1NWlpWWtDSVN5LWhIcnJOVjByWTJDYkpNWHExV0VIMGIyTllLMC1xa1JNRA?oc=5",
+   "source": "Luxury Travel Magazine",
+   "published": "2026-12-26T13:07:09.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 3,
+   "title": "A Bali myna chick at England's Chester Zoo weighed 1.2 ounces at its first check. It is the first to fledge there in 10 years, from a species that was down to about 50 wild birds",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPN3l4cFc5QW1TS2Y1dUpvelB5Y2RVc1hCdy1zVVgxb0paZUZlMWp6M1ZESGV4UFFBUU4wMV9VSWN0ZWMyQ2hXSGZwdENxaEdCVng4VUF1Z0hMRkdCdlljR1pCMzl3MnNNd2lORVFma25VLUIyRHZxNTc2bm1ieTI1S1JiSXlQVEtTU2tnU1B6Z0FNWWlBV1QwSkhnT0xtZWJNdXZsX054YktDRXNLR0cyYVpwYjQzdlM0NlJMVHIwUXd0cGJ6SDNUanFmTVNWRmFTVnhmTnlpbEpkSHFpR2Q1MFUxbm9rOHRFUklsbzc3bGlaR1VqWE5JX0VXZWhySkF0ZmNldWVybTVlYkdDTXF1TVJuTXZoT01OY1AzbUxvZFBMRHJDMG83b2ZqX3lIOENxWVI1ZnpNUFRRcHZ0NFln?oc=5",
+   "source": "Futura, le média qui explore le monde",
+   "published": "2026-12-26T12:36:01.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 4,
+   "title": "Indian sports wrap, December 26: Sahaja Yamalapalli storms into ITF Women’s Final, S Mukund wins Doubles title in Bali",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYWlNX2ZQaThEVVhVa1NPZUtwV1NvVWVzdmFRd0ktclZnMmZYanp6UVh0aXRiYzVHeGF1amxkcXEtTHU0U2E1M0VqeVJRQ2xoa1BvQmMySEJtVUxyS1hyNkc3TDdLdmRwYVBZeHdmMFhacGhaN1dFZEc1TEhQbmo3WTgteWozckxXWDJ4UDcyeFBNZS1QcVZpTS1HcnJZZ1J2ZVMwZldkQ1QzZEZPQkdzVWFGM3daQVFaMUVtT0t1d1Njc3d4SV9jX3VCNlZaczFNeEHSAdgBQVVfeXFMUHZTQ1l5Q3ZVajJ5VkVGaU5QTV9lOFFJLUdOUEFyOFJXRjQyQTNGelZ2dHFPdE5paFBmVmc0emlqY0xGRUJvTUVMNWxvdFZWcklZbXdLYklRVnJPUnBZWHRrbEZjU1h2R1UxXzJqLU9weFNlczdEdm92dmQ4SGRLaU42b2RrYWV2NlB2S2VqOU1jbGdTcXBYVmJnQldJWUtLUXJJWkVQcVBWWmtQRHRyTlI3V3czaUYtNWVZcWIwVmRXYmY5ajZMOTBGVjFiaTN4MXpUd0swWnJw?oc=5",
+   "source": "Sportstar",
+   "published": "2026-12-26T09:44:52.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 5,
+   "title": "M3.6 earthquake strikes near BALI SEA, Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU3RnU0ViYWg3eWNGekltcnZWN0tzS2JCS0U3T3NBSDBZcDdCcDRORFNTbUZGa29XUzkxUkJJNF9pMkhGX3BWWDJibU5aOW1UYWhyV0IxMXNQdFVMNXh0blRjc0FoaFk0Y0pjWnVoUk9STlYzYWN2V3pMQzcwLS00ZkxvR1dsem44TUJLTUJLTEpXUQ?oc=5",
+   "source": "cedarnews.net",
+   "published": "2026-12-26T08:50:05.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": true,
+   "kind": "news",
+   "detail": "News report: check BMKG / MAGMA for the current official status"
+  },
+  {
+   "id": 6,
+   "title": "Bali United – Persebaya Surabaya – live · stream · lineups | Liga 1 | All Football",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qOHNDRVZocHgzZzJnQm16am92N1JlTFVDZ2hGb1JURjBKdk9DZDFlRlZqdzNrdnFYZUFPcmh3YjJyZmNaWmlPajRvMEJDeTVl?oc=5",
+   "source": "懂球帝",
+   "published": "2026-12-26T08:30:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 7,
+   "title": "474,000 Passengers in Seven Days as Bali Airport Faces Christmas Rush",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWtyanQ5S2czMXlvcWJpRmN1UFZOcURrWUIySFJ5S0dnSFlGVTFEelRCSU56bGhTa2ZqWHpEaVNmMlpSelRURnMtOUhULS1SMWd3RXBIaWRZOVlVZURtSzI1OFk0WHRGWldsX1VtTUtsdGlxRE5PUnlPcWl1bmlOc0hBS3JWUlk1MnRPVjVONmxDUXBwZlBMRTVnbGROS0xzY0J3MkVKclpld3JNWnI4VTJYQlA?oc=5",
+   "source": "Aviation A2Z",
+   "published": "2026-12-26T08:05:59.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 8,
+   "title": "Bali Durian Festival 2026",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kZXh4UDBNdlRXVGVYUXNhM0NFNDZyQWNkTEpScVFZRC01S3lxS0xmb01KUEVuUW5EWUU2c3QwN0JWRHJQVU9VeC1nLXF2ekx0VDlxN3FVNzBZOXZkZFFrWnl0ZElCQXRXQUotc2VUQ0lVT2_SAXhBVV95cUxPQk9WQWZrcWFPN1lnLVdEYllLSVBqbDhwVkpiX19xaGZNckE5bW5WVThTaU5LVG1McFA2eWx4MnN3a29EZk5ZM0NKeUdsazhTZ3FSN2E3MXpDSXUzSHpzd1F5R2tNQkMzWVo3RmVDYnhWMFZMRXdadlM?oc=5",
+   "source": "ANTARA Foto",
+   "published": "2026-12-26T07:59:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 9,
+   "title": "Bali bombing victim Peter Hughes' amazing transformation",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWXUxVldNZi0zTUxTTEQxUWoyaEZGaGxoMjBERUl1YmpFSFVCaS1tOHM3bUFFWC1uUlpIWDJQdjFUME9vRXlWbExmOV9vRDJBN1hHRkRRcDcyVkg5azQydVFuVG15MHd2R1RsamhtcjJJZGwwS3R1NFZvbEFKYm0wclVYVnVNbFRMM0ZYdTg4WWZodW5fT3gtNUhMbEotSW1URjEzekxDblVaeHBfTi0xQWU0alFtMlV4ZE1YcFlR?oc=5",
+   "source": "Daily Mail",
+   "published": "2026-12-26T07:39:44.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 10,
+   "title": "Fez el-Bali hosts a Souq Semmarine exhibition until 4 January",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUd5TEZ6dW5hVXdDZ0dycE1PVjQ0UjFJMVBCMFZxWFJ0WGxuc3dWeGo3ZFhHeEdYZDV6S1BIMUlhQ2VSSTlDTDhjbjBOZ19wNEF5UVEtMzRpejkxNW5aWmFOYloyc2hjVDZDNDZlNG1HeDhESWRsblZ4MDRaQUFpQWVBWWRyZURMSWpaTnV0bnN5R2FBVmJ5TWx0VTROcmRKN1pHYm1oUVdfVmFLOW9XY1JuanRHVUN1?oc=5",
+   "source": "AD HOC NEWS",
+   "published": "2026-12-26T07:31:44.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 11,
+   "title": "Bali distributes Rp2.3 billion in aid for Tabanan disaster response",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaWNCaDhadVRvWTNoUV9JM2NJUkJkRUsyQU5PSlI0dV8wX2dzeDllWTMtN2J4WlJ4bE53OWpnTXAtVWxRWlE2Q1hFa3RQY2prckl0RkFFQmpJdDhkSUdhZWpuYi1DcGd0MWtseF9NelQ1ZVFtTk0zYUtEb0dUemRfQ0E1LXVOLUZxTDRYUWMybWh3TjNqM20yZUxYZmpEWWQ2OTJBMkdXbVoyd2Nu0gGsAUFVX3lxTE1pY0JoOFp1VG9ZM2hRX0kzY0lSQmRFSzJBTk9KUjR1XzBfZ3N4OWVZMy03YnhaUnhsTnc5amdNcC1VbFFaUTZDWEVrdFBjamtySXRGQUVCakl0OGRJR2Flam5iLUNwZ3Qxa2x4X016VDVlUW1OTTNhS0RvR1R6ZF9DQTUtdU4tRnFMNFhRYzJtaHdOM2ozbTJlTFhmakRZZDY5MkEyR1dtWjJ3Y24?oc=5",
+   "source": "ANTARA News",
+   "published": "2026-12-26T04:59:45.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 12,
+   "title": "Bali cuts sentence for 32 foreigners on Christmas day",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY0o0WUQyMVktNTBLQmIzVVNsUVFRVXlMSm56Ni1aeUJCbzhrekllQzI3N0NSMHFIVThWLTYzaFNwYjR2RGp4SUV5ckx4cFMzNWFacEIwanhzcGE2QXlYWjZNbktmMDZMZHZKTmppNmlHTGFoa09jaUNQM1RLUlk0dERnNEFuRVBNZ3M0UVBnWmphUVE2ak9sMWNqQdIBoAFBVV95cUxQZVpfa2pDbTV4S2F2THIzcHEwcEs4TllhMWI2LTRwRmJkY2l0OTBad3BERE1MVG1OZnJEcXJsRVRDTkYwYU5fX2pvR3hZbFFGSnBmWnkyM3FFVy1nS1JrUkE5SHhSeGFHRDNBQm1fbmowLUJheEVpUjN6WGlPNFhNRkwxcEZjRmhuWXI3dXcyQTYxWmtwS0c1SDRocHMtRE9Y?oc=5",
+   "source": "ANTARA News Bali",
+   "published": "2026-12-26T04:04:43.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 13,
+   "title": "32 foreign nationals among 334 Bali inmates given Christmas remission",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMzRvS2RHSXZCc1hqN2lZY0RCcmg0azRrNEJiTVY0bHlfakxwOGhHcnhxV1FuX1BxS1d6OS1SOWVya21KUFdiUXJEUnM0dkoxNkdlTHl3YU1uV0ZSblZGWEdGUzJCUDBrSjkzeVNaZzg4N3Q5WVBZUXBuQ011cE5mWlFxdVZPS3ZodjNGMnoyTDNYbDNuNE9HRXYtZ3FxaWRkZmpyXzdWRHBSa0nSAbABQVVfeXFMTzV4dmg3MjlMNVBaaTFFcy03OFhoNGpWakRPd0RESml6UmZwUC1pSlpYUlRINGFJT3N3Si1JRnppSXRTWWJ6VmdfdWc3ZXhvOVhTM3NnWUUzQXJhX0h6aV8tRDFnSGs0X3czRkRqdmZudlpMLVRBdG13S0d2cFVxWU5uVVI3bXFIT0s1RXdTY3VxSWxDWnNUUjItY3ZNdzhVZEl3LTJCWGVsQURoU3hDVE8?oc=5",
+   "source": "ANTARA News",
+   "published": "2026-12-26T03:57:15.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 14,
+   "title": "Govt to close hiking trail on Mount Rinjani for three months",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRFRidmw5ekNvMDdXVE9kMzZEaHV5RmYwcHBjUXJ6eHJCdmh5S2xRUzVQSWdHbGJUVUZXTkpvbGl5MFZOTkRkd3BJT1JqbFFiNUdZdkd5T3p6THdaLVNJa1NfeTNUbmZhd0tYT2YxQWFPaE9OU3NqRWVRQ0hyUkRVZ1BqYjNVUUtLTXRyT0dwTG5Rcy1SajZ1M0hPSjFyeEVuanRmU0NHazdtQ3c0b1VsVVdn?oc=5",
+   "source": "The Jakarta Post",
+   "published": "2026-12-26T03:31:49.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 15,
+   "title": "BALI Rejected at $34.01 Resistance, $32.35 Support Next",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV0wySG1aQTF3UzMzdGhLdFBNX1FOaWhpSk1aVjVfOUxHX2h2LURsNnF4RnFMRDRPb0tHNHg5blVoVzB5YnBKcU16RGNJV0piZVNKcnVmS1k0Y3VsVEJwbzdpNHQ0VzZXWTA1RDZTbDEtMnhvWEQ5anRST3N2Qlpodm5Hb3g4NFdveTdTS3o4V0FCRVdBNEdMY0l6LW40Um9hM1dPNWRnNVZpSlZWS25YclVMV042WGNGcWl6MlltMjM?oc=5",
+   "source": "Stock Traders Daily",
+   "published": "2026-12-26T03:10:03.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 16,
+   "title": "The defense intends to appeal the death sentences of Russians in Bali",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTEFXOHFjQWdXZGN3dEotQnJkRVFyY3piOVNLY2tGRjQ1Q0dwMzc3VURjVkI0NjIwV0ZTSTBIR0ZKTklKWnY3cFpiTG0zYkZQc0xuZ19POG9RbEVvRjdRWFQzRTg1d2E5UHdETzZ0aE5QVmdtcUg2bW1WY090ek4yX254Vjg1MHBZTjVKZkp3NnVTTnJjdk5UdU9QcXpaVWZWLTFvQldxcExnNWJr0gGwAUFVX3lxTE40bzUzWDJacWQxZmdibzJ5Y2wxaFFxYkdKbFBVa0RZUUd6MmxrUUlNZEpsT0VrczlZc1YxUlMxR0xuRFpUSllQSER0LXNGbkRIcHl2c1FialY1aV9QRURTcXd5ZEFDWGItd3pHd1ItenNobjVFZVJST2pUdjNlbHdQU2ljVW53TlpIc2dSUUhOMEZpaXl2eEpLbG9HOXAwZ3llUDFXREt6SjVkblBzdHJK?oc=5",
+   "source": "EADaily",
+   "published": "2026-12-26T02:00:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 17,
+   "title": "DJ Mali – Bali Ft. T.I BLAZE",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqbnh5dEFLNjVoRHliRlF4bVNNVGFJa3hpSnQyVnBKYzB5N1lLSFZTTHFWdmhMSGRjOXE4Q0NQRUtpdV9XUUpUNUNHR1ZqTjFPRTNqMUtQNDR3RHhpWDloWkRGMlBpQQ?oc=5",
+   "source": "Val9ja",
+   "published": "2026-12-26T01:05:50.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 18,
+   "title": "Ngurah Rai Airport Serves 474 Thousand Passengers During a Week Nataru PostEnglish: Ngurah Rai Airport Serves 474 Thousand Passengers During a Week Nataru Post",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FRUE4b3BfUGREMnlEZTNOUnpXUllxMllUOGlxd2oxdHhTd01pMmQxTkJ5eHFNWUVGZGQ5NVowT2UxODlJdVZN?oc=5",
+   "source": "VOI.ID",
+   "published": "2026-12-26T00:28:00.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 19,
+   "title": "Bali without travel insurance: A holiday that could cost you everything",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmRnajJrUUlTaVBoSkpqdWxpWjZ2NWNrY3JzMXVOY0VSblNiTV9xOXI2em85bGlkMVNER1BsR0U1WWZuX0JBdzA3b2didzVrTXRBbXFxV3VrV0RhUGo0WXJPaWR0Rnppd0hlNlJSMExFaWQ0RXBoSFFGRW9WMUlkV2g5bi1USlhQQjdfLXJSdFliOWJ2MGtHU1BGRzhhRjNMUl9nbnlmMDJzMFpY?oc=5",
+   "source": "The Times Australia",
+   "published": "2026-12-26T00:25:28.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 20,
+   "title": "Mount Rinjani Closes January 1: Book Treks by December 29",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWJ1T0Z3Ym05UHFnZzJ2UTdsSnYteS0yeHhveXRyZE5xbkdPaC05aVNlMlc4NE1iMjBXcjVXazRUUTc2VWdPenBxd21rcHFFNXV4ZjU5VzBkWnlXVy1kamlSaTA3STA3OEVtSzNhNnNQcjBkbW5iNWVCTTZKQWhGMmxsdlFaZ3Y5NWdacUZsejJlN2J3WVJUSW5n?oc=5",
+   "source": "https://deeparrival.com/",
+   "published": "2026-12-25T21:16:09.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 21,
+   "title": "Pattaya Mayor inspects free public toilets at busy Bali Hai Pier",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1M3OUo0MnluMkwtOEpuM1VGOUNhb2JmNEhPSVRTZFc5S2V3a0tNQzd4Rks5ejdTQ2Y4UklOY2hFeVBYMHVfVGFkWDBaMFJLN0RpbmNNLU5uTlpuN0ZsbGdMZzhJc2R6cFRZWl9SVW9SRW04OXR4ZFBvRHZuN3Zub09Zck5wOTlSMi1CcW9HNF81ZFZKQXhXNXpDSjAzUkJVUWU0Um1zUQ?oc=5",
+   "source": "Pattaya Mail",
+   "published": "2026-12-25T20:58:40.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 22,
+   "title": "Tour guide with no license faces jail after arrest at Pattaya’s Bali Hai Pier",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQy1BeFBab1lMWFNKYnBWRlZPV1NTMjdRQjJoaHdqZlJzRWVrclNRcE81aFczNzdtUXd1a0NRRk93SDd0clpwdllJOWpBVGdpM2NvNzZZODZqMTQ2cl9ZdzA2aXhkV1l4YV80cGRWNkFqU05nYUtxcnB1ZVUyallHT1BxOGNyNFd5OG05V296VnU4LW5XQjVZZTRqX2o0cUU4N0k5Qlh0cno1U0p3UmJMX243SVlFTTg?oc=5",
+   "source": "Pattaya Mail",
+   "published": "2026-12-25T20:22:15.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 23,
+   "title": "Two districts in Karangasem declared red rabies zones due to high number of cases",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUjRHMDVESi10T1B4RUNQMzFObG1ycFh5ZXVYMW9WblBPWkJSQ21yV0tBLThFUWlDcHRHcWEzVmtRc0p4eDA1aUNZcDUyUjdvMVBWSTBEd3VYdElmYWtxVk1ZWDNHS0JOSm54VmV2UjRXYk1SQlFDWWFkWnZieTMtSGNHY2pMcmR5ZzFnY25Kd1FfeWRMcy13RHlYQ3BaMzFFQ2oyUHYxR3RZc0hzakRrX0Z3Yw?oc=5",
+   "source": "Atlas Global de Riesgo",
+   "published": "2026-12-25T18:35:13.000Z",
+   "places": [
+    "amed"
+   ],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 24,
+   "title": "ASDP Catat 171.567 Penumpang Seberangi Jawa-Bali Jelang Natal 2026",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkpFaGhxQUI1UXo5YTRwMlVuaXk0NWQ0eDV0VXR4R0VLV0ktamhiV1J1dDJXdWJwQ0hOSXdBTElqb0JNR3RVYlIzNjVwT2lmSDNvaDBndlU1eTVYQjhweDNhbmJuTExmZG80N2lHNzBrYnFsdlljbHg2MmpVRi1FYVcxOTNabFNIdkpnMnlGYXVvZWtkUEM0RjRnSnZEQjcwSlBaMzZLUzk2d0gtSEJFcm1lbWs?oc=5",
+   "source": "republika.co.id",
+   "published": "2026-12-25T17:15:13.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 25,
+   "title": "Dr CS Rao, Charu Bali Promoted to DGP Rank in Haryana",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zOE9GZEk0NVVEZEFVRklWcWg5U1FlTG1fSG1xWDV6N1VreU9PM3ViOUF6bTdOT0ROZjRFdkZIRTBob0lRQjhpeTVyYWUwWXZfNWd6MzZ2UEZvR3hlTkl4bE9TUnE2N0dTQXREWDdrdEdHSmVBZ3c?oc=5",
+   "source": "Elets eGov",
+   "published": "2026-12-25T16:39:07.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 26,
+   "title": "A week of Christmas and New Year holidays, Ngurah Rai Airport has served 474 thousand passengers",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9fTDdkV1hPRzg4U2ZPcWJ6anByaGlKLUtPMFcxT1hXNW1sTGxLcWVJMy1rU0pwVHZsMkIxUmdkakQ4XzZoSmdV?oc=5",
+   "source": "VOI.ID",
+   "published": "2026-12-25T15:30:00.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 27,
+   "title": "Ahead of the Match Against Persebaya, Bali United Wants to Maintain Consistency on the Field",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aTll3WUlCYnhoU1FtT0NMMjhuUEIwcFlxTnpoT1M5NTJjOFFhTHk2WWRiSVVTN2p5TGhuQVlvRVpSOFlCZHc?oc=5",
+   "source": "VOI.ID",
+   "published": "2026-12-25T14:00:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 28,
+   "title": "The 11 best family-friendly hotels and resorts in Bali that parents will actually love",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTXYtcWpsMTdIdkZXLVowalF4NFFUT0JNUndwUnVZakZ0bWo5YWM5eTA5TzZXc1ZSbUkycUVtX0tYdUY3MWpBTUJsZGstOFozTXR1UXlCUjR3T0RTXzFSNXF4TFhETlJENEFVb1VrR3kxaGZUNFh5bk15UzRqaXd6Wl9HR1BPUzN0bl9XOWpn?oc=5",
+   "source": "Condé Nast Traveller Middle East",
+   "published": "2026-12-25T12:00:00.000Z",
+   "places": [],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 29,
+   "title": "W Bali – Seminyak lays emphasis on India for growing interest from weddings and MICE groups",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmdfTUI1aXNYMmR1OUZLUEJjZFk0UnV5U0hkel9YbTVSaUNMaXR1Y1VlNFp0NTBHRHFXZzFuQmRIRDBLRC1tR1BwcmVBOUVLdEh2RG0xQkNKZmp6QTdrc2JpRTJ2a2JxbWh3TFZFTWFtVk5oT2MyTy1pcm9JQ0hkeHJremNfa2NSX2hXUU5fMGlDQWJwYThYS1g2RE5uR2Y4Q1dkSFZWbGU3a3cxNFVtTld2dEo1TnFZRlRMaVVCU1VOVlE4WjZ5QWJEVQ?oc=5",
+   "source": "TravelBiz Monitor",
+   "published": "2026-12-25T06:30:52.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 30,
+   "title": "Voyager Co-founder Matt Kuta on $160 Million Award from NASA to Build Moon Base",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVY3TWJwVzVsRVBQalp1dGJtUzJ0aENRUFR1M0ROVDBBZlAwbUFTS0RzS05KclA3OGEzTmFzWjdNejFBVWctb1ZtUkctTFp2WWxJX3hLcVA4REZXRk9MSGlyZUF0QlhDaF9GbXZmMzZ5RlpmQTNrTmF4Q1FtVGhPbA?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-24T15:32:01.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 31,
+   "title": "Movement: Inside K-Club Ubud's Four-Pillar Wellness Facility Featuring Gym, Pilates and Yoga in Bali",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOExiZThZUlczSms0WkNMWUU4aDlVdTBWWFR1blpEUFVvUDhLVXh4UE1mbFNMY25qTktrZFhIRk1tNkR3ZWMyOUhwWTQtRDdvMUdNZ243cmVjdnd5TDlGb2MwNnNDcW5tM1hsQk50SC1JMUQ5UDRnV0IxdUl5UnFuNUVJMk1qbmVPcUpqaVJNSVhxY25qUVFOYmhpa2V3V3ZLa3c?oc=5",
+   "source": "Luxury Travel Magazine",
+   "published": "2026-12-24T14:34:59.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 32,
+   "title": "Longevity Wellness Therapies in Bali: Discovering the Longevity Pillar at K-Club Ubud",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM3o0MkFtUWw3VjB5TTM1dUZLN3JNVnIwQXRHOWxVdEVqTHNvcXk2NEQtamx3dllTdEFST1laMlY4NC1FX3AtWHRzTzM5SDd4dk94SlRqSmc5WnkzTXMzak94ZDRiWjRzUkpVcF9WQzJkcGdkNW1zQkphbzdjbHJsQ1FDRmV1WHdVVDNucWxUQ1JPbXFxTEdHZExTNXlvU2M0QUpEb3dyNXB4MENQbzdITkE4d1E2OUhQbG9vRVdTVW1rcjcxQzJ0cE5na1VJaGNM?oc=5",
+   "source": "Luxury Travel Magazine",
+   "published": "2026-12-24T14:34:59.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 33,
+   "title": "Kanva, Luxury Private Adults-Only Lodge with Jungle View at K-Club Ubud",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTzg0VGo5RE41SVpCT2R2TTdYYmRjVnBwNkJQaVpuSlZrM3ZVb1pINS1VR25icFJrUFRvWGI4YmJtT1Y4UkpsQW1IbmtrM2NNOElURDYyM0NkWDJKVWVqamJIYnFwdDlyeEszTVlNa2dQcDRiSngtM2d0bE4zSXlybFI0RlZ6NE1JY0RvczRCMVZIdnA2R0ZIcHBOR3FYX3dScXM3TUFQM0ZnSjlkTVhsMnJYVnhmUUF2RlY0Yjln?oc=5",
+   "source": "Luxury Travel Magazine",
+   "published": "2026-12-24T14:34:59.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 34,
+   "title": "Boat Carrying 10 Tourists Capsizes off Nusa Penida",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeVFJTFZzc28tY3pyT05CQzh6MXBuc0h0ZW5PcFIyYmFpQzZGUHFmc21MU3BQNjBZdVNJTWJ6SmJnTV9LYkIzbzZteVVQdnZON1A5enQyOENWalFRMGM1RXFoeUdHUVZpdXFZZ0pjeHVLcGZDQS12a2VCNEhaeTNjcXc4b3NvV3ZLcUtGY0l5Njc?oc=5",
+   "source": "The Bali Times",
+   "published": "2026-12-24T13:37:38.000Z",
+   "places": [
+    "penida"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 35,
+   "title": "Pendakian Gunung Rinjani Akan Ditutup Selama 3 Bulan, Mulai 1 Januari 2027",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeTZUbUktbHA1bTRoMk1PdjcxQl8yVzRaUVc0akpDT0drMldZNWJPeXJNdHZpbjdDNjdVM0p3TzA5a1U2YktHYTkyWG5GZ0N6dm5aVnQtM2JWemRGckZwcU1zSHNucFRoTC1Hc29wckNDNC0wNEJ3TmJGX1UtSWY3WjMxVnRhZlBLak1wNGdWa2hUWjRWT2JfU0Z3ZW5pNzVEWkwzeW1YNVB5OE1ZS0k1MFlDbG55dWNWdl93NUR1OHIxd2ZENEE?oc=5",
+   "source": "Kompas.com",
+   "published": "2026-12-24T13:32:00.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 36,
+   "title": "Swiss-Belhotel Rainforest Kuta Presents Festive in Candyland",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcHFaWElXOWl1TFFDc2pDQlM4Vmx2NWJDR1JRSl9yUmFQcVhfODkyNDAxeDlfRnBfOVp3cHhXcXNXMHR1ZngwVURUcFE4STRNeTZQX3BQREY4d0VsVUg4RWU5Q0stRzBVSWpQYXNZaEtnS2pXRXV1V3BvOS1CZGJxX29oT0FoR3MtSlJUNWQ1bkVoLVB5YjVaSk51MlcxeExQV3lIMkN6Z0FZRmJyZWtNUExIeVNKMG5YUGROSUF6ODNPTXVsbnBDUl9GWXA1MkYxay10bTZEb2JqUXU3TW9MZ0FvYi1CZjdJUFBUNWhkdkxwTFM2WUpKMUVKWkM?oc=5",
+   "source": "Indonesia Expat",
+   "published": "2026-12-24T10:56:02.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 37,
+   "title": "Ash billows from Bali volcano in fresh volley of activity",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc25DUFN6WlVLN0EzMHJQb0NsTWcxd1JqRkVUYi1KQ04zN0dPbVV6d2hpZXFrNjFfZzIyTHBiODFnZVFISlNZVXk1cm81TEpPaWx2VzFOcmg2Z1luUHRkVlpua3VoSG1fUFpjM2xMTnE0YUNBZDlydl9ScFRLMmtJUmY5ZTREenNkRElUVkpoeUNaaXVqdl9hSVUtRzM?oc=5",
+   "source": "Yeni Safak English",
+   "published": "2026-12-24T10:12:19.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news",
+   "detail": "News report: check BMKG / MAGMA for the current official status"
+  },
+  {
+   "id": 38,
+   "title": "The Sira Lombok Luxury Collection and Local Culture",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZHplalpLVW5iZEROdEdXMTYzVVdFMnh5SzJrbUtzNC1WV2kteDZuWU5sc0VxcXhtN29iTjU4RTdkUTlsal9iSkoySWdSUEN6YlhnSmxuVTJ0WVprTTNQV05Ud0pqS2Jib1o5QzEzVXZjV1h1ekdaRXIzQ0s5WHdRdzFIX1BqSVBKQTJJd0RiajF2Z1NNbHdrblJROVMzYktyTjlFNjk3TzVZV2c2ZFZZZldCdVF5cXVmWlNNT3VUd21wWnFXVElsN3Y4VVpLaU1KV1lsWnRScnBUTXAxNlcyNU9B?oc=5",
+   "source": "Indonesia Expat",
+   "published": "2026-12-24T09:10:28.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 39,
+   "title": "One Room, Two Moods: TONE Introduces a New Dining and Music Destination to Canggu",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaS00eFZPcUozcjRLWnUxUlFrbnJqTnRXbmE5Sm4yRVd6dTQ2QnFncGpJQjF1amVtYnZJQjI0bEZOX21VSlh0Sk8zMW1xd3FlZEJuZldpNVdTVjRMbWx4Y3ZTaXBDVHZXLURITUFMWG9ZMzhKclhSb1F5U3NZdFF2QjZ0b25zVTVJNHZYa2RrTlpvbHB5QU8tSVBGbS1zNXNMMmhNQVI5dGM5UTV5bWdaQ0ZacE1IUGZMdHFvY01vMk5ZUEpna3c?oc=5",
+   "source": "Indonesia Expat",
+   "published": "2026-12-24T09:03:10.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 40,
+   "title": "Karkala: Rs 5,000 fine for dumping waste on roadside in Sanur",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WUHZieUVYbnZya2pNT2dOaEJBZGc5ajhkU1pXSHItd0owbHI0dmwtR2dLSlpMQ3V3amptakJELXp4NXQwSzZ2TUVLdXRESnhVZ2I2SFBteEtiSWhRcHJkZ3FhdDE?oc=5",
+   "source": "Daijiworld",
+   "published": "2026-12-24T08:16:44.000Z",
+   "places": [
+    "penida"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 41,
+   "title": "Paed Thai Sanur: Bringing Authentic Thai Flavours to Bali’s Coastal Dining Scene",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2o0MGVWZzdQc2E5NUpMVlM4aW0ycUduVjFjLXRHLVRrNEQ2NmREWnp4dGZTM3VJR29TVHh5WndqQVhpLTBOaE1RdjJvSUtOVUpzZmNuTWVnano4bER3SFc5czNoM1l5VENCRlpNNUtGTS04eWxuODNneXdJbVZVV2kyVWNzLWRnTnpQZnJmQU43eWhqOHRQTWZybFNJbS1ENmgxRUxJZ0oyLVdGSmxncTh5R1NpQUNGLW0yLVZDMTZmd0Q1?oc=5",
+   "source": "Indonesia Expat",
+   "published": "2026-12-24T03:35:27.000Z",
+   "places": [
+    "penida"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 42,
+   "title": "Denpasar Ngurah Rai International (DPS) (WADD) passenger reviews",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdExOQ2VyOG5BV1BjRnpDUmRYVnk1UG1jQ3JGZ0xkOU9oSHRGSmRfWDg1UTBDRGc2NEszMmVlV29hbHVPREtxU2JQVnJra2RNZkpldktvMzFPM2JEWDBRTS1Pc09PY0VwelNmZGZ1UzBfNzQ5NE55OG1uUHFlbE1xcnhWUWFWRmVycE1LMEFrcllHeFVfV1U4TFlDUGd5UmlVYm0yYmFnSQ?oc=5",
+   "source": "Flightradar24",
+   "published": "2026-12-24T02:24:55.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 43,
+   "title": "Bali's Ngurah Rai Airport Welcomes 6.5 Million International Tourists, Australians Lead Arrivals in 2026",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPejZ1MHoyVFgtSTd2dlJWaWJDSng4OE9KRmNOdmlGclhZci11WE56RDVWaGVxUlM4NTRHQWpjak83WnM5bC1iNmIyRjUyR3FsVGJtX1lEdmZua1B0QnAwamZ2QjlWS2phX0ZuYmdYRmZzWkx0WG1UUnhqdmZqek5WOEk5T0NyMlI4SzctdU1Cc1F1TTllTTFTRTVvcTc5N1QzYzlXZXNJaGdQNHRlc2dHd1RqUjJ2UHFBeXAtOVhuNFJreGVxeWhPVmZSRjRTU3ljMTkzRExaRU1KZWxjdXVqRWRRbHdEZkVQUDR4dTdNRDUxRUowRXRxbkZtY0gwTTA?oc=5",
+   "source": "Indo Bali News",
+   "published": "2026-12-23T20:51:35.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 44,
+   "title": "Cocana Resort, Gili Trawangan: a luxurious escape on Indonesia’s sunset coast",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbGZYSzlFQVg5MmpabVhsdVF3UHQ2UG1rdC1ENXFuWTU3TmFVeUlXTXNDdGFxVjFtNC0xRU9QbUI5STZkczJMZkdLelhwamhvaG1JSGRiMGxkT2QwZldFSm1CNHB0M0RfQzdPWE5fR1ZfSFFWRFp2WWdycEE0LUY0MFNhTWFJcTBLUGFOQ24yZmdzb2U0LXRQNUlyWGxFTjh3b1U1SkFZNnlIZUlMX29na2VXRnY?oc=5",
+   "source": "The Week",
+   "published": "2026-12-23T11:26:09.000Z",
+   "places": [
+    "gili"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 45,
+   "title": "China suspends flights from Bali to China due to volcanic ash",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1loMFpoblFLaVB3NGlsSmZvXzVUZ3F5Z25QTnVIZzktOWlHcWdKRzRlUng5VU1VSnhZcElKY0F2UWcyNWU3dnhVMTNTXzF5eWFXZjRKNjMtdnFZQlRjbmlpMkNncGZMOVc4R3FkZkt4OTNDSmVHY09IOEJ1V3QwY1BPcFNxSTEwRFhXbDRtYk9jc01OakJyQW9qVDR3YXlkQlE?oc=5",
+   "source": "Yeni Safak English",
+   "published": "2026-12-23T07:48:58.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news",
+   "detail": "News report: check BMKG / MAGMA for the current official status"
+  },
+  {
+   "id": 46,
+   "title": "Event: Midnight Masquerade New Year’s Eve 2026 at Pinstripe Bar Ubud",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUlZwR3ZKMkFxZmFJUTdvbGtyLW41Zk5hbHh1VHZTUkQ2MWRtZTJzaUhCVzZEWXc0QUZWZ19qbFNKdm1vRWs2amlsaVlBN051anJwczIxaENKQlpuU0hNcFJZRHh1WEhaSmlvajk5dm9CZEhaR2lRLU1Qdzhqb2hJelRXZU9yT0NtbzBWQlNKMGlpMVIwMm9MbUYwdm5WMTF3dHc?oc=5",
+   "source": "Honeycombers",
+   "published": "2026-12-23T02:58:48.000Z",
+   "places": [
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 47,
+   "title": "Rabies Alert in East Bali as Two Districts Enter Red Zones",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONlI4VmxMenFrZ3JxYWRWeWdZbkd2TjU1Z1NIVE9KWjFkSWZ0TzJ1TkZDdFdySlNrSHlBZzE0R2x3YW5yZGtQYVdCYTU4RFozdlR1LXNuWkRrYWw0a2RseC1UaV9wR1ZNUlBCVDZGMTc5bzNSWDJtZ0pJUWlzSkdjTHdPODE3U3Bub3o4?oc=5",
+   "source": "The Bali Times",
+   "published": "2026-12-23T02:09:26.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 48,
+   "title": "Good Food’s guide to eating in Bali, from Seminyak to Ubud, Uluwatu, Canggu",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTUxVNHdtWDRkRjh0d2xCRnlnTXRZZVdhRmVHc2ppZkNHbHVWZklzNUU2U09jMzEwaXpYNVFLUDVMcVJ0TWM5WjRyTkFrRDdoeWZfWEtENkY1UnBLYUdMMHNscUF1SnhqZFE4YjUzb2JNODVMX0V5eWJyWkFFUUo4dU5VTlBKNHpZODY3R2E5eEt2MVl5WkdTSWVTZlhpMThDSV9UaEVzdl8wd3BWX28xMzJnZHpvSHM?oc=5",
+   "source": "The Age",
+   "published": "2026-12-23T00:31:42.000Z",
+   "places": [
+    "seminyak",
+    "ubud"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 49,
+   "title": "Bali airport prepares for 1.38 million festive season passengers",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQzd0cm9HNm1oZEhReDVIZEwtSnFRYTJPZ09sR042RXJadnoyWUJqeGFBNklLSk5vZ2VveFRjX0NnTjByNWVkcFRmUWd2WVNXcE82ZkxlYm94c190UGJPTURzbmY5dDBhaVNCeG5QaW5yY1dBWWctZ1ZMcnFxSkRSOW1Sc2xiQWszSml4YVl4cEJ4ZXFuSXUyTHFZdWJZRTl6dm5MbQ?oc=5",
+   "source": "Travel Daily News Asia-Pacific",
+   "published": "2026-12-22T17:30:22.000Z",
+   "places": [
+    "airport"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 50,
+   "title": "Transfer of corporate suspects in the environmental destruction of the Gili Trawangan waters",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMjVXdng3UHlUYjNnLVVDSTdGMVN0VFluNHlWYWJNU3p5c1BuNDlQWTRwSkQwUEdlRnJubHNoOEJtQ19WV25ITzZoUFZXTWlzZkZoQ2RLM3N4R3RzYWdrWXdUVVJyZDZJTzZzcFFnOG5hVXQ2QnowT2JRSTZXejNwcm5ickdQZTRhWTRWOFhPZ1RMaWVHM3dSRFE4WFVYSUVGeTduQlZRZWREWXpzUnpLQmU5RjhoN1FDR2xmdDRNcDAyMnpseUM4ZTFCT2nSAdIBQVVfeXFMTnpCMjMyZjhkWmdwUE5VOGxNLTM5elFrcDBxcFV0aUdKX200bGFMdTJnTFpnMFkzNDVwb0ZZakNoOFVYUHo5Y002NUxQMXNhcVI5WWMyTVR3dEJXWnJrbng4UVBiWUI2SDFUdXhJcUNBc1gweGQyZTdWY1plLWNPalBmaWV3dGg1RUVNV2haLXRoYUxxc2dwLW56TElMekY0cEExZXFpSGtDck1kQzdCSTdPYmJXTDhsOGVoMlhWLXJveWZUOTBsaDNHdEtyN3ZxQ25n?oc=5",
+   "source": "ANTARA Foto",
+   "published": "2026-12-22T09:15:00.000Z",
+   "places": [
+    "gili"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 51,
+   "title": "Lombok Excursion Guide: Beaches, Culture, and Cruise Ports",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjhpTndrRTdOM2l6cElyblN0YWRfb3NNdjRhSnQ4LUhpVnA5U0FkTk04bldWWldFczd1dm5ITFdLcW95MDZYaThoV1UtbkpFYm11NllOTFE4VVVRUnR0bGNKYXpkaFQ3dno1MjRkeHJSTzRRenQtdzJEd3I5SlZ2Z1VkbGdFUWpHM2VjajZ5RFRaQXdlclczWlNneVdTSHMwWlZMREc5cmcxTlVONnBnRXlfd0FRd19uRnc?oc=5",
+   "source": "Kompasiana.com",
+   "published": "2026-12-22T04:30:00.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 52,
+   "title": "Tamba by Junsei: Japanese Tea and Cocktails in Sanur | DAMAN",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSUp6VFJnejVGdE8xNFVVNDFJUEt1WlM0Qm1pTElzeXRuQ21XSGRWNUtqWVVXaGlic2JfdHZFdkNrU0t2Y0NFUHRCV0R3S3N3MHJHckFKbmhUOEVGU3liQnFScTNiZjF0M3JSdXcxdXBKeTNpbXRyM1NzSXotYTJIdXJ0T0hkZw?oc=5",
+   "source": "DAMAN Magazine",
+   "published": "2026-12-21T23:56:04.000Z",
+   "places": [
+    "penida"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 53,
+   "title": "Meth Trafficking Operation in Two Locations in Gili Busted, 19 Suspects Arrested",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVE9wc0EzaF8zZmkxcmlpQmtOb1Y5NlBGdVFMZVBRRHdxV3o1ZGQxcldsMGZlRDF6Y3ZlSXpCWkZOY1BfcENEM3g0NVVtOHNGOFhBRWtBLW5WbkZvVTIzMUpzb0o5cHh2S3pFaFQ1WmcxTHctdlZHZ1FEaEVlQXgxVkl6TXBYXzNWQ2podTFyWWxyN1ItRFdFemU0MUw0TjAzeDlJcU01U3FGZGcxeERMSQ?oc=5",
+   "source": "Website Resmi Polri",
+   "published": "2026-12-21T12:14:10.000Z",
+   "places": [
+    "gili"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 54,
+   "title": "Sandy Creek's Kuta Honored as Huskerland's Class D-1 State Champion Coach",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXJ0ZjlKc3FfUTZwc3l5Ml9QY2JrYWU2ajNwZnZVSjhtTmFjenhsZnlHOC1QSWtCNWlEYWFSSGxqbk5YVGpWMHZnUGc5elA4MDVod0pEUnhTb0tSYzNERUtpbUFrUkV0Mi1zMHhwTDlxQVo5Wkh3cE5lWmo1RE1ZNXhHM1d6TXhpbDhXSFp5bUxtSG1xVDdMVm1XcmtIREh1dVdMWWI5XzB6LThwOEJ6amxCNEViM0lpaUQ3Qg?oc=5",
+   "source": "On3",
+   "published": "2026-12-21T11:00:25.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 55,
+   "title": "Indonesia warns of flooding in 24 coastal areas in Bali ahead of supermoon",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOei1nQm4zNGd2TFdaSHFyQnhnVlRnYnlxaUZrb2lpRnFfbm1JdWlTOUVaUzFDV0c0YVFXUWdadFMzcFNxV1czQkYxRW5zTEU4bWZ6TTBwaGdDRzF2M0hxZ2VRNFhYNTNtZGdpZ2dKUlNoUUdBRVpuRE1CcGlBNWxieHM4TnlFcTNGNjRON2NRcnlDbm9DbmNkYU1zajZvbTBsYVFsYkVva0hUNU91OE42d1ZxdGtJVHNRczBVdQ?oc=5",
+   "source": "Big News Network.com",
+   "published": "2026-12-21T04:13:00.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 56,
+   "title": "Mesa Woman Paralyzed in Parts After 40-Foot Bali ATV Fall, Still Stranded",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNclNnYTlobTFwYjFSWUUwcVIwbnJ3d1Nsb0lMOFJ0VnpWSmJRMWhCbnowZF9FejZyWU9hQWdIOGtna3o5TmUzRlR4Z3J1VDFNa1FTbkpYTWc2ZzJYUHh4ZmFwcFFaZmNSOVR4bWtJa3N3aWxDNnRjNm9IZ3p1TkZWNlJWV1BuOVh4N1o3UEx5OG5NalUtTlNfY01VU3pHNXpJZlVDaw?oc=5",
+   "source": "Hoodline",
+   "published": "2026-12-20T18:21:54.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news"
+  },
+  {
+   "id": 57,
+   "title": "Mercure Bali Kuta Galleria Opens in Bali",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xYnUxOWI3dkJhdGRTRjE0WlBSUG9SYXNPR0ZPS2c5clk4X1ktTlhKQkJjRnVCcFdYcDVvTmtOa21wT2NZNElrQ1padkw5dnVnSnNsdU9ubXhhTkhMZkpEUlpfdHFHVUxINVc0enlxdmxQdjA?oc=5",
+   "source": "https://safariindia.com/",
+   "published": "2026-12-20T08:00:00.000Z",
+   "places": [
+    "seminyak"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 58,
+   "title": "MĀUA Nusa Penida by Swiss-Belhotel: Rediscovering the Essence of Eco-Luxury",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXdtbHVLRkhibHhxTG1CSC01ZWs3a1pRTVhabHBpajNWWHZ2ZVhmVURURktmbm5QU3FySm12c3BMc005eHdISVFfR210TjRmSEhsWnFMZUxQeWNHQXU1cWRJMkxMdUhFRWVZekNWc28tVkhvQmc2S0UyajJzV2FOdEVXNnpzMWN3Y1cwamZ6aFFYeEI4WG4tRXVrQ2NLekxLWm5ZZGNvcE1JbXI4?oc=5",
+   "source": "Indonesia Expat",
+   "published": "2026-12-19T06:30:09.000Z",
+   "places": [
+    "penida"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 59,
+   "title": "Magnitude 6.3 earthquake strikes eastern Indonesia, tremors felt in Bali and Lombok",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQTRkaW1jVVhmMHJOS3BxLXRFSHhLUUFObXpmR1RlMDVVSlhPMVNMRXVTdjdGdGd4R3ZnQi1tcVBfQ0QxMGJzdHdLRm9kaHVGWGZHci1USEg0bDJlSFFJRUVLejZfSjZDeG9PT2MtYjRXZ3REMFFiMTMxc1A4UjE5bS1hc3FIbVkyWnRhQlE0cEF4N2FneW1UV2ZxZnhlWGlCZVY2ZGNOUGRuUW9JenZLNWlaTkpTU2FrVEoySEJNRnptTXBnSnJpdnB2azR4VlJjUVHSAdcBQVVfeXFMUFpseHo5YkZIN2swcmdqQVJURDNXMHpyRmpmMWl3OUdsVnppbHlna2M4RXFmdmx4cmQtVjFsZ1JobUhRUFFOVlJUZEtDY3JaSGpvQmhMMk92SUZOdjVEa2RSMFJySkJLZWxoa2hQQzM5Z1d2Ni1tRzR5aG82Z25UemhPa01DYkVCTjBnejNqbEJfdUJxMDJpT01odDRad2t0Skpxd3Z4OHF3dTRZdzUwVmZLa3E3QVJ2dEs0U0JqMHBfdVRqbnpCanZDaFdnVXhPM1Boc3RlNlE?oc=5",
+   "source": "Malay Mail",
+   "published": "2026-12-18T09:37:56.000Z",
+   "places": [
+    "lombok"
+   ],
+   "alert": true,
+   "kind": "news",
+   "detail": "News report: check BMKG / MAGMA for the current official status"
+  },
+  {
+   "id": 60,
+   "title": "Mount Agung continues to spew ash as Lombok airport shuts down",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZU0VINUhJQl9WRTk5UGFIR08xbTU1cDdrRDBsVTAxQk90emxra3NXcjZlWlRqVmxJM3lFb2lVV1gxeTE2b05RSGxLek02WDBsSDZjY1hlUy1pUW95LUE?oc=5",
+   "source": "The Straits Times",
+   "published": "2026-12-17T15:26:00.000Z",
+   "places": [
+    "lombok",
+    "amed"
+   ],
+   "alert": false,
+   "kind": "news"
+  },
+  {
+   "id": 61,
+   "title": "Today's Top 3 News: Serbia Factory Explosions, Bali Braces for Extreme Weather",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnB2a3hrQWItbVRtSDlWSjIxSXFwaTZuOUVvOENSTEJWVTJ4U3p4eWo3QnppRjRXN01fbWNWZDZoWWJBejM2TTlLZ0UxQWF4NTMxUWsyTjNiTDlNSE5VREJoSHdoR0R5WnhkejI0NFM5blZIM0h4YW9pT3FtODJxZFNXeTlXX0JWYXpfTXFnQktmeWpTX09YZ2x4eURweTJ2VlJVZmhCWS00dVdW?oc=5",
+   "source": "Tempo.co English",
+   "published": "2026-12-13T08:00:00.000Z",
+   "places": [],
+   "alert": true,
+   "kind": "news"
+  }
+ ]
+}
